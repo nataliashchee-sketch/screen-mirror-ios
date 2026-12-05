@@ -1,6 +1,6 @@
 name: ScreenMirror
 options:
-  bundleIdPrefix: com.nataliashchee
+  bundleIdPrefix: com.brightcast
   deploymentTarget:
     iOS: "16.0"
   createIntermediateGroups: true
@@ -41,7 +41,7 @@ targets:
           fi
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.nataliashchee.screenmirror
+        PRODUCT_BUNDLE_IDENTIFIER: com.brightcast.screenmirror
         PRODUCT_NAME: ScreenMirror
         TARGETED_DEVICE_FAMILY: "1,2"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
 
 env:
-  BUNDLE_ID: com.nataliashchee.screenmirror
+  BUNDLE_ID: com.brightcast.screenmirror
 
 jobs:
   testflight:
