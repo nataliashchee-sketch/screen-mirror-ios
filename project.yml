@@ -22,7 +22,7 @@ targets:
       - path: ScreenMirror/Resources
     dependencies:
       - package: Firebase
-        product: FirebaseAnalytics
+        product: FirebaseAnalyticsCore
       - package: Firebase
         product: FirebaseCrashlytics
     postBuildScripts:
