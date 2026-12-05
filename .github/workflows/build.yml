@@ -13,6 +13,17 @@ jobs:
       - name: Get the code
         uses: actions/checkout@v4
 
+      - name: Add Firebase config (if the secret exists)
+        env:
+          FIREBASE_PLIST: ${{ secrets.FIREBASE_PLIST }}
+        run: |
+          if [ -n "$FIREBASE_PLIST" ]; then
+            printf '%s' "$FIREBASE_PLIST" > ScreenMirror/Resources/GoogleService-Info.plist
+            echo "Firebase config added"
+          else
+            echo "FIREBASE_PLIST secret not set, building without Firebase config"
+          fi
+
       - name: Install XcodeGen
         run: brew install xcodegen
 
