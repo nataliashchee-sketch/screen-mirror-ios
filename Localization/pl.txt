@@ -296,3 +296,8 @@ Otwórz Dublowanie ekranu.
 Zatrzymuje to, co jest odtwarzane na TV.
 Uruchamianie…
 Otwieranie…
+Wpisz nazwę strony lub wklej link
+U góry wpisz nazwę strony lub wklej link do strony z filmem i stuknij Idź. Uruchom film na stronie. Gdy przycisk TV zmieni kolor na niebieski, stuknij „Odtwórz na TV”. Filmów chronionych przez stronę (np. Netflix lub YouTube) nie można wysłać.
+Wyślij raport o problemie
+Jeśli coś nie działa, wyślij ten raport do twórcy aplikacji. Nie zawiera zdjęć, filmów ani danych osobowych.
+Nie udało się wysłać. Upewnij się, że jesteś w tej samej sieci Wi-Fi co telewizor, i spróbuj ponownie.

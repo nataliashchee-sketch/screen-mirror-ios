@@ -296,3 +296,8 @@
 "Stops what is playing on the TV." = "Para o que está tocando na TV.";
 "Starting…" = "Iniciando…";
 "Opening…" = "Abrindo…";
+"Type a site name or paste a link" = "Digite o nome de um site ou cole um link";
+"Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent." = "No topo, digite o nome do site ou cole o link da página com o vídeo e toque em Ir. Dê play no vídeo na página. Quando o botão da TV ficar azul, toque em “Reproduzir na TV”. Vídeos protegidos pelo site (por exemplo Netflix ou YouTube) não podem ser enviados.";
+"Send a problem report" = "Enviar relatório de problema";
+"If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Se algo não funcionar, envie este relatório ao desenvolvedor. Ele não contém fotos, vídeos nem dados pessoais.";
+"Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Não foi possível enviar. Verifique se você está no mesmo Wi-Fi da TV e tente de novo.";

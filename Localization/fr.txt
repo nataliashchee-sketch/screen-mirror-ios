@@ -296,3 +296,8 @@ Ouvrir la recopie de l’écran.
 Arrête ce qui est lu sur la TV.
 Démarrage…
 Ouverture…
+Saisissez un nom de site ou collez un lien
+En haut, saisissez le nom du site ou collez le lien de la page avec la vidéo, puis touchez Aller. Lancez la vidéo sur la page. Quand le bouton TV devient bleu, touchez « Lire sur la TV ». Les vidéos protégées par le site (par exemple Netflix ou YouTube) ne peuvent pas être envoyées.
+Envoyer un rapport de problème
+Si quelque chose ne fonctionne pas, envoyez ce rapport au développeur. Il ne contient ni photos, ni vidéos, ni données personnelles.
+Envoi impossible. Vérifiez que vous êtes sur le même Wi-Fi que la TV et réessayez.

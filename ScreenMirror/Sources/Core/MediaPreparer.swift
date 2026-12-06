@@ -66,7 +66,11 @@ enum MediaPreparer {
     /// it is re-encoded to H.264 1080p, which every TV can play.
     static func prepareVideo(_ url: URL, compatibility: Bool) async throws -> URL {
         let asset = AVURLAsset(url: url)
-        let preset = compatibility ? AVAssetExportPreset1920x1080 : AVAssetExportPresetPassthrough
+        // iPhone videos are often HEVC and HDR (Dolby Vision). Many TVs show a
+        // black screen for those, so they are always converted to H.264.
+        let needsConversion = await needsConversion(asset)
+        DiagnosticsLog.shared.add("video: convert=\(compatibility || needsConversion)")
+        let preset = (compatibility || needsConversion) ? AVAssetExportPreset1920x1080 : AVAssetExportPresetPassthrough
         guard let export = AVAssetExportSession(asset: asset, presetName: preset) else { return url }
         let output = tempDirectory.appendingPathComponent(UUID().uuidString + ".mp4")
         export.outputURL = output
@@ -76,6 +80,24 @@ enum MediaPreparer {
         if let error = export.error { throw error }
         try? FileManager.default.removeItem(at: url)
         return output
+    }
+
+    /// True when the video is not plain H.264 SDR.
+    static func needsConversion(_ asset: AVAsset) async -> Bool {
+        guard let track = try? await asset.loadTracks(withMediaType: .video).first else { return false }
+        if let characteristics = try? await track.load(.mediaCharacteristics),
+           characteristics.contains(.containsHDRVideo) { return true }
+        guard let formats = try? await track.load(.formatDescriptions), let format = formats.first else { return false }
+        return CMFormatDescriptionGetMediaSubType(format) != kCMVideoCodecType_H264
+    }
+
+    /// A JPEG preview the TV shows while the video loads.
+    static func posterJPEG(for url: URL) async -> Data? {
+        let generator = AVAssetImageGenerator(asset: AVURLAsset(url: url))
+        generator.appliesPreferredTrackTransform = true
+        generator.maximumSize = CGSize(width: 1280, height: 1280)
+        guard let image = try? await generator.image(at: CMTime(seconds: 0.5, preferredTimescale: 600)).image else { return nil }
+        return UIImage(cgImage: image).jpegData(compressionQuality: 0.8)
     }
 
     static func videoTitle(for url: URL) -> String {

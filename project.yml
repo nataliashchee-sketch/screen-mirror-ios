@@ -65,6 +65,7 @@ targets:
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleLocalizations: [en, uk, de, fr, es, it, pt-BR, pl, tr, ja, ko, zh-Hans]
         NSSupportsLiveActivities: true
+        UIBackgroundModes: [audio]
         CFBundleURLTypes:
           - CFBundleURLName: com.brightcast.screenmirror
             CFBundleURLSchemes: [screenmirror]

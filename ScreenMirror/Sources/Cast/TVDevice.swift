@@ -55,6 +55,8 @@ struct PlaybackStatus: Equatable {
     var duration: Double = 0
     var volume: Double = 1
     var isMuted = false
+    /// Why the TV stopped (for example "FINISHED" or "ERROR"), when it reports it.
+    var idleReason: String?
 }
 
 enum CastError: LocalizedError {

@@ -94,13 +94,16 @@ final class HTTPServerTests: XCTestCase {
 }
 
 final class HLSTests: XCTestCase {
-    func testPlaylistNeedsTwoSegments() {
+    func testPlaylistNeedsThreeSegments() {
         let store = HLSSegmentStore(windowSize: 3)
         XCTAssertNil(store.playlist())
         store.setInitialization(Data([1]))
         store.append(Data([2]), duration: 1.0)
+        store.append(Data([3]), duration: 0.9)
         XCTAssertNil(store.playlist())
-        store.append(Data([3]), duration: 1.2)
+        XCTAssertFalse(store.isReady)
+        store.append(Data([4]), duration: 0.8)
+        XCTAssertTrue(store.isReady)
         let playlist = store.playlist()
         XCTAssertNotNil(playlist)
         XCTAssertTrue(playlist!.contains("#EXT-X-MAP:URI=\"init.mp4\""))
@@ -114,8 +117,11 @@ final class HLSTests: XCTestCase {
         for i in 0..<10 { store.append(Data([UInt8(i)]), duration: 1) }
         XCTAssertEqual(store.segmentCount, 3)
         XCTAssertTrue(store.playlist()!.contains("#EXT-X-MEDIA-SEQUENCE:7"))
+        // Recently dropped segments are still served for slow players.
+        XCTAssertEqual(store.segment(sequence: 6), Data([6]))
         XCTAssertNil(store.segment(sequence: 2))
         XCTAssertEqual(store.segment(sequence: 9), Data([9]))
+        XCTAssertFalse(store.playlist()!.contains("seg6.m4s"))
     }
 
     func testSequenceFromPath() {

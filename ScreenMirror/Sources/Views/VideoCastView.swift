@@ -86,7 +86,11 @@ struct VideoCastView: View {
                 return
             }
             let title = String(localized: "Video")
-            if await cast.cast(CastMedia(url: url, contentType: "video/mp4", title: title), as: .video(title)) {
+            var media = CastMedia(url: url, contentType: "video/mp4", title: title)
+            if let poster = await MediaPreparer.posterJPEG(for: prepared) {
+                media.imageURL = MediaServer.shared.publish(data: poster, name: "poster-\(UUID().uuidString.prefix(6)).jpg", contentType: "image/jpeg")
+            }
+            if await cast.cast(media, as: .video(title)) {
                 AppAnalytics.log("video_cast")
             } else {
                 errorText = cast.lastError

@@ -30,8 +30,19 @@ final class CastManager {
     private(set) var connection: ConnectionState = .disconnected
     private(set) var playback = PlaybackStatus()
     private(set) var activity: Activity = .none {
-        didSet { if activity != oldValue { refreshLiveActivity() } }
+        didSet {
+            if activity != oldValue {
+                refreshLiveActivity()
+                updateBackgroundKeeper()
+                DiagnosticsLog.shared.add("activity: \(activity)")
+            }
+        }
     }
+    /// Set by party mode, which needs the iPhone awake even when nothing plays.
+    var keepsAppAwake = false {
+        didSet { updateBackgroundKeeper() }
+    }
+    private var recoveryAttempts = 0
     private(set) var lastError: String?
     private(set) var sleepTimerEnd: Date?
 
@@ -79,8 +90,12 @@ final class CastManager {
         disconnect(stopTV: false)
         self.device = device
         connection = .connecting(device.name)
+        DiagnosticsLog.shared.add("connect: \(device.kind.rawValue)")
         let player: TVPlayer = device.kind == .chromecast ? ChromecastPlayer(device: device) : DLNAPlayer(device: device)
-        player.onStatus = { [weak self] status in self?.playback = status }
+        player.onStatus = { [weak self] status in
+            self?.playback = status
+            self?.recoverIfNeeded(status)
+        }
         player.onDisconnect = { [weak self, weak player] reason in
             guard let self, let player, self.player === player else { return }
             self.connection = reason == nil ? .disconnected : .failed(reason ?? "")
@@ -94,6 +109,7 @@ final class CastManager {
             Feedback.success()
             AppAnalytics.log("tv_connected", ["kind": device.kind.rawValue])
         } catch {
+            DiagnosticsLog.shared.add("connect failed: \(error.localizedDescription)")
             connection = .failed(error.localizedDescription)
             self.player = nil
             Feedback.error()
@@ -136,6 +152,24 @@ final class CastManager {
             lastError = String(localized: "Connect to a TV first.")
             return false
         }
+        DiagnosticsLog.shared.add("cast: \(media.contentType) live=\(media.isLive)")
+        recoveryAttempts = 0
+        // Live streams sometimes need a moment before the TV accepts them: try a few times.
+        let attempts = media.isLive ? 2 : 1
+        for attempt in 1...attempts {
+            do {
+                try await player.load(media)
+                self.activity = activity
+                lastMedia = media
+                lastError = nil
+                DiagnosticsLog.shared.add("cast ok (attempt \(attempt))")
+                return true
+            } catch {
+                DiagnosticsLog.shared.add("cast attempt \(attempt) failed: \(error.localizedDescription)")
+                if case CastError.notConnected = error { break }
+                if attempt < attempts { try? await Task.sleep(for: .milliseconds(1500)) }
+            }
+        }
         do {
             try await player.load(media)
             self.activity = activity
@@ -148,6 +182,7 @@ final class CastManager {
                 await connect(to: device)
                 if let player = self.player, (try? await player.load(media)) != nil {
                     self.activity = activity
+                    lastMedia = media
                     return true
                 }
             }
@@ -155,6 +190,30 @@ final class CastManager {
             Feedback.error()
             return false
         }
+    }
+
+    /// When a live stream (screen or camera) stops on the TV with an error,
+    /// load it again, a few times at most.
+    private func recoverIfNeeded(_ status: PlaybackStatus) {
+        if status.state == .playing { recoveryAttempts = 0; return }
+        guard status.state == .idle, status.idleReason == "ERROR",
+              activity == .mirroring || activity == .camera,
+              let media = lastMedia, media.isLive, recoveryAttempts < 3, let player else { return }
+        recoveryAttempts += 1
+        DiagnosticsLog.shared.add("recover live stream (\(recoveryAttempts))")
+        Task {
+            try? await Task.sleep(for: .seconds(1))
+            try? await player.load(media)
+        }
+    }
+
+    private func updateBackgroundKeeper() {
+        let needed: Bool
+        switch activity {
+        case .none, .mirroring, .photo, .document: needed = keepsAppAwake
+        case .video, .audio, .camera, .web, .frame: needed = true
+        }
+        BackgroundKeeper.shared.setActive(needed)
     }
 
     func play() { player?.play(); Feedback.tap() }

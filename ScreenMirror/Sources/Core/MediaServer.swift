@@ -14,7 +14,10 @@ final class MediaServer {
     private init() {}
 
     func startIfNeeded() {
-        guard server == nil else { return }
+        lock.lock(); defer { lock.unlock() }
+        // iOS can stop the listener while the app is in the background; start a new one then.
+        if let server, !server.hasFailed { return }
+        server?.stop()
         let server = HTTPServer(port: MirrorConstants.mediaPort) { [weak self] request in
             self?.handle(request) ?? .notFound
         }
@@ -62,6 +65,10 @@ final class MediaServer {
             lock.lock(); let entry = pages[name]; lock.unlock()
             guard let entry else { return .notFound }
             return HTTPServer.Response(contentType: entry.type, body: .data(entry.data))
+        }
+        if request.path.hasPrefix("/proxy/"), let ip = NetworkInfo.wifiIPv4Address(),
+           let base = URL(string: "http://\(ip):\(MirrorConstants.mediaPort)") {
+            return WebVideoProxy.shared.handle(request, base: base)
         }
         if let uploadHandler, request.path.hasPrefix("/party") {
             return uploadHandler(request)

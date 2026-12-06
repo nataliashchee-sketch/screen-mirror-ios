@@ -1,3 +1,4 @@
+import AVFoundation
 import XCTest
 import Security
 @testable import ScreenMirror
@@ -115,5 +116,66 @@ final class FeatureLogicTests: XCTestCase {
     func testDeepLinks() {
         XCTAssertEqual(DeepLink.mirror.url.absoluteString, "screenmirror://mirror")
         XCTAssertEqual(DeepLink(rawValue: "remote"), .remote)
+    }
+
+    func testPastedTextWithLink() {
+        let url = BrowserModel.url(from: "Дивись серію https://example.org/series/1?ep=2 тут")
+        XCTAssertEqual(url?.absoluteString, "https://example.org/series/1?ep=2")
+    }
+
+    func testAdsAreIgnoredAndLongVideoWins() {
+        XCTAssertTrue(BrowserModel.isAd(URL(string: "https://pubads.g.doubleclick.net/x.mp4")!))
+        XCTAssertFalse(BrowserModel.isAd(URL(string: "https://cdn.example.com/show/ep1.m3u8")!))
+        let ad = BrowserModel.WebVideo(url: URL(string: "https://cdn.example.com/clip.mp4")!, duration: 20)
+        let episode = BrowserModel.WebVideo(url: URL(string: "https://cdn.example.com/ep1.m3u8")!, duration: 2580)
+        let ranked = BrowserModel.ranked([ad, episode])
+        XCTAssertEqual(ranked.first, episode)
+        let model = BrowserModel()
+        model.videos = ranked
+        XCTAssertEqual(model.mainVideo, episode)
+    }
+
+    func testProxyEncodingAndPlaylistRewrite() {
+        let source = URL(string: "https://cdn.example.com/hls/master.m3u8?token=a+b")!
+        let base = URL(string: "http://192.168.1.5:8898")!
+        let token = WebVideoProxy.encode(source.absoluteString)
+        XCTAssertFalse(token.contains("/"))
+        XCTAssertEqual(WebVideoProxy.decode(token), source.absoluteString)
+        let playlist = "#EXTM3U\n#EXT-X-KEY:METHOD=AES-128,URI=\"key.bin\"\n#EXTINF:4.0,\nseg1.ts\n"
+        let rewritten = WebVideoProxy.rewritePlaylist(playlist, source: source, base: base)
+        let lines = rewritten.components(separatedBy: "\n")
+        XCTAssertTrue(lines[2] == "#EXTINF:4.0,")
+        XCTAssertTrue(lines[3].hasPrefix("http://192.168.1.5:8898/proxy/"))
+        XCTAssertTrue(lines[1].contains("URI=\"http://192.168.1.5:8898/proxy/"))
+        let segmentToken = lines[3].components(separatedBy: "/")[4]
+        XCTAssertEqual(WebVideoProxy.decode(segmentToken), "https://cdn.example.com/hls/seg1.ts")
+    }
+
+    func testSilentAudioBuffer() {
+        let buffer = AudioTrackConverter.sampleBuffer(samples: [Int16](repeating: 0, count: 4410 * 2), at: CMTime(value: 1, timescale: 1))
+        XCTAssertNotNil(buffer)
+        XCTAssertEqual(buffer.map(CMSampleBufferGetNumSamples), 4410)
+    }
+
+    func testAudioConversionFromMono48k() throws {
+        let format = try XCTUnwrap(AVAudioFormat(standardFormatWithSampleRate: 48_000, channels: 1))
+        let input = try XCTUnwrap(AVAudioPCMBuffer(pcmFormat: format, frameCapacity: 4800))
+        input.frameLength = 4800
+        let samples = try XCTUnwrap(AudioTrackConverter().convert(input))
+        // 0.1 s of stereo at 44.1 kHz, give or take the converter's latency.
+        XCTAssertEqual(Double(samples.count) / 2, 4410, accuracy: 200)
+    }
+
+    func testDiagnosticsReportHasHeader() {
+        DiagnosticsLog.shared.add("test line")
+        let report = DiagnosticsLog.shared.report()
+        XCTAssertTrue(report.hasPrefix("Screen Mirror"))
+        XCTAssertTrue(report.contains("test line"))
+    }
+
+    func testSilentWAVIsValid() {
+        let data = BackgroundKeeper.silentWAV()
+        XCTAssertEqual(String(data: data.prefix(4), encoding: .ascii), "RIFF")
+        XCTAssertEqual(data.count, 44 + 16_000)
     }
 }

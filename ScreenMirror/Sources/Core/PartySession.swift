@@ -20,6 +20,7 @@ final class PartySession {
     var autoShow = true
     private var queue: [GuestPhoto] = []
     private var showTask: Task<Void, Never>?
+    @ObservationIgnored private weak var castManager: CastManager?
 
     func start(cast: CastManager, interval: Int) {
         guard !isRunning else { return }
@@ -27,6 +28,8 @@ final class PartySession {
         guard let base = MediaServer.shared.baseURL() else { return }
         pageURL = base.appendingPathComponent("party")
         isRunning = true
+        castManager = cast
+        cast.keepsAppAwake = true
         MediaServer.shared.uploadHandler = { [weak self] request in
             PartySession.handle(request) { data, sender in
                 Task { @MainActor in self?.received(data, sender: sender) }
@@ -54,6 +57,7 @@ final class PartySession {
         showTask?.cancel()
         MediaServer.shared.uploadHandler = nil
         isRunning = false
+        castManager?.keepsAppAwake = false
     }
 
     func show(_ photo: GuestPhoto, cast: CastManager) async {
@@ -63,7 +67,11 @@ final class PartySession {
     }
 
     private func received(_ data: Data, sender: String) {
-        guard let jpeg = MediaPreparer.jpeg(from: data, maxSize: 1920) else { return }
+        guard let jpeg = MediaPreparer.jpeg(from: data, maxSize: 1920) else {
+            DiagnosticsLog.shared.add("party: could not read photo (\(data.count) bytes)")
+            return
+        }
+        DiagnosticsLog.shared.add("party: photo received")
         let file = MediaPreparer.tempDirectory.appendingPathComponent("party-\(UUID().uuidString.prefix(8)).jpg")
         try? jpeg.write(to: file)
         let item = GuestPhoto(file: file, thumbnail: MediaPreparer.thumbnail(from: jpeg, size: 300), sender: sender.isEmpty ? String(localized: "Guest") : sender)
@@ -96,7 +104,12 @@ final class PartySession {
         let title = String(localized: "Send photos to the TV")
         let namePlaceholder = String(localized: "Your name")
         let button = String(localized: "Choose photos")
-        let sent = String(localized: "Sent! They will appear on the TV.")
+        func js(_ text: String) -> String {
+            let data = (try? JSONSerialization.data(withJSONObject: [text])) ?? Data("[\"\"]".utf8)
+            return String(String(decoding: data, as: UTF8.self).dropFirst().dropLast())
+        }
+        let sent = js(String(localized: "Sent! They will appear on the TV."))
+        let failed = js(String(localized: "Could not send. Make sure you are on the same Wi-Fi as the TV and try again."))
         return """
         <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
         <title>\(title)</title>
@@ -106,22 +119,37 @@ final class PartySession {
         h1{font-size:28px;margin:12px 0 24px}.icon{font-size:56px}
         input[type=text]{width:100%;max-width:340px;box-sizing:border-box;font-size:17px;padding:14px;border-radius:12px;border:1px solid #ccc;margin-bottom:16px}
         label.btn{display:inline-block;background:#007aff;color:#fff;font-size:18px;font-weight:600;padding:16px 28px;border-radius:14px}
-        #s{margin-top:20px;font-size:17px;min-height:24px}
+        label.btn.busy{opacity:.5;pointer-events:none}
+        #s{margin-top:24px;font-size:19px;font-weight:600;min-height:24px}
+        #p{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:16px}#p img{width:72px;height:72px;object-fit:cover;border-radius:10px}
         </style></head><body>
         <div class="icon">📺</div><h1>\(title)</h1>
         <input id="n" type="text" placeholder="\(namePlaceholder)" maxlength="30"><br>
-        <label class="btn">\(button)<input id="f" type="file" accept="image/*" multiple hidden></label>
-        <div id="s"></div>
+        <label class="btn" id="b">\(button)<input id="f" type="file" accept="image/*" multiple hidden></label>
+        <div id="s"></div><div id="p"></div>
         <script>
-        const f=document.getElementById('f'),s=document.getElementById('s'),n=document.getElementById('n');
+        const f=document.getElementById('f'),s=document.getElementById('s'),n=document.getElementById('n'),b=document.getElementById('b'),p=document.getElementById('p');
         n.value=localStorage.getItem('n')||'';
-        async function shrink(file){const img=await createImageBitmap(file);const k=Math.min(1,1920/Math.max(img.width,img.height));
-        const c=document.createElement('canvas');c.width=img.width*k;c.height=img.height*k;c.getContext('2d').drawImage(img,0,0,c.width,c.height);
-        return await new Promise(r=>c.toBlob(r,'image/jpeg',0.85));}
-        f.onchange=async()=>{localStorage.setItem('n',n.value);let i=0;
-        for(const file of f.files){i++;s.textContent=i+' / '+f.files.length+' …';
-        try{const b=await shrink(file);await fetch('/party/upload?name='+encodeURIComponent(n.value),{method:'POST',headers:{'Content-Type':'image/jpeg'},body:b});}catch(e){}}
-        s.textContent='✅ \(sent)';f.value='';};
+        async function shrink(file){
+          try{const img=await createImageBitmap(file);const k=Math.min(1,1920/Math.max(img.width,img.height));
+            const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);
+            c.getContext('2d').drawImage(img,0,0,c.width,c.height);
+            const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',0.85));if(blob)return blob;}catch(e){}
+          return file;}
+        async function send(blob){
+          for(let attempt=0;attempt<2;attempt++){
+            try{const ctl=new AbortController();const t=setTimeout(()=>ctl.abort(),30000);
+              const r=await fetch('/party/upload?name='+encodeURIComponent(n.value),{method:'POST',headers:{'Content-Type':blob.type||'application/octet-stream'},body:blob,signal:ctl.signal});
+              clearTimeout(t);if(r.ok)return true;}catch(e){}
+          }
+          return false;}
+        f.onchange=async()=>{localStorage.setItem('n',n.value);const files=[...f.files];if(!files.length)return;
+          b.classList.add('busy');let ok=0;
+          for(let i=0;i<files.length;i++){s.textContent='⏳ '+(i+1)+' / '+files.length;
+            const blob=await shrink(files[i]);
+            if(await send(blob)){ok++;const img=document.createElement('img');img.src=URL.createObjectURL(blob);p.prepend(img);}}
+          b.classList.remove('busy');f.value='';
+          s.textContent=ok>0?('✅ '+\(sent)+(ok<files.length?(' ('+ok+'/'+files.length+')'):'')):('⚠️ '+\(failed));};
         </script></body></html>
         """
     }()

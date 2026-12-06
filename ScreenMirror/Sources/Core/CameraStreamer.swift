@@ -35,7 +35,7 @@ final class CameraStreamer: NSObject {
             phase = .failed(error.localizedDescription)
             return
         }
-        let writer = LiveStreamWriter(config: MirrorConfig(quality: quality, includeAudio: includeMicrophone), store: server.store)
+        let writer = LiveStreamWriter(config: MirrorConfig(quality: quality, includeAudio: includeMicrophone), store: server.store, repeatsFrames: false)
         self.server = server
         self.writer = writer
         WriterBox.shared.writer = writer
@@ -45,7 +45,7 @@ final class CameraStreamer: NSObject {
             for _ in 0..<40 {
                 try? await Task.sleep(for: .milliseconds(250))
                 guard let self, !Task.isCancelled else { return }
-                if server.store.segmentCount >= 2 { break }
+                if server.store.isReady { break }
             }
             guard let self, !Task.isCancelled else { return }
             guard let ip = NetworkInfo.wifiIPv4Address(),

@@ -296,3 +296,8 @@
 "Stops what is playing on the TV." = "TV’de çalan şeyi durdurur.";
 "Starting…" = "Başlatılıyor…";
 "Opening…" = "Açılıyor…";
+"Type a site name or paste a link" = "Site adı yaz veya bağlantı yapıştır";
+"Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent." = "Üstte site adını yaz veya videonun olduğu sayfanın bağlantısını yapıştır ve Git’e dokun. Sayfadaki videoyu başlat. TV düğmesi maviye dönünce “TV’de Oynat”a dokun. Site tarafından korunan videolar (örneğin Netflix veya YouTube) gönderilemez.";
+"Send a problem report" = "Sorun raporu gönder";
+"If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Bir şey çalışmıyorsa bu raporu geliştiriciye gönder. Fotoğraf, video veya kişisel veri içermez.";
+"Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Gönderilemedi. TV ile aynı Wi-Fi’de olduğundan emin ol ve tekrar dene.";

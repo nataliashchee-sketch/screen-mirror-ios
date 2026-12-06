@@ -59,6 +59,7 @@ final class ChromecastPlayer: TVPlayer {
         ], timeout: 20)
         let type = response["type"] as? String ?? ""
         if type != "MEDIA_STATUS" {
+            DiagnosticsLog.shared.add("load failed: \(type) \(response["reason"] as? String ?? "")")
             throw CastError.loadFailed(response["reason"] as? String ?? type)
         }
     }
@@ -126,6 +127,7 @@ final class ChromecastPlayer: TVPlayer {
         // Reuse the player if the TV is already running it.
         let statusResponse = try await request(destination: "receiver-0", namespace: CastNamespace.receiver, payload: ["type": "GET_STATUS"], timeout: 8)
         if let transport = adopt(receiverStatus: statusResponse) { return transport }
+        DiagnosticsLog.shared.add("cast: launching player on TV")
         let response = try await request(destination: "receiver-0", namespace: CastNamespace.receiver, payload: [
             "type": "LAUNCH", "appId": ChromecastPlayer.defaultMediaReceiver
         ], timeout: 20)
@@ -180,6 +182,7 @@ final class ChromecastPlayer: TVPlayer {
         case .ready:
             finishReady(with: nil)
         case .failed(let reason):
+            DiagnosticsLog.shared.add("cast channel failed: \(reason)")
             finishReady(with: CastError.launchFailed(reason))
             failAll(CastError.notConnected)
             DispatchQueue.main.async { self.onDisconnect?(reason) }
@@ -238,11 +241,16 @@ final class ChromecastPlayer: TVPlayer {
         if let id = media["mediaSessionId"] as? Int {
             lock.lock(); mediaSessionId = id; lock.unlock()
         }
+        let previous = status.state
+        status.idleReason = media["idleReason"] as? String
         switch (media["playerState"] as? String ?? "").uppercased() {
         case "PLAYING": status.state = .playing
         case "PAUSED": status.state = .paused
         case "BUFFERING", "LOADING": status.state = .buffering
         default: status.state = .idle
+        }
+        if status.state != previous || status.idleReason != nil {
+            DiagnosticsLog.shared.add("tv: \(status.state.rawValue)\(status.idleReason.map { " (\($0))" } ?? "")")
         }
         if let time = media["currentTime"] as? Double { status.currentTime = time }
         if let info = media["media"] as? [String: Any], let duration = info["duration"] as? Double, duration > 0 {

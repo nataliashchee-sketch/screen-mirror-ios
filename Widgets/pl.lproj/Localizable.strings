@@ -296,3 +296,8 @@
 "Stops what is playing on the TV." = "Zatrzymuje to, co jest odtwarzane na TV.";
 "Starting…" = "Uruchamianie…";
 "Opening…" = "Otwieranie…";
+"Type a site name or paste a link" = "Wpisz nazwę strony lub wklej link";
+"Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent." = "U góry wpisz nazwę strony lub wklej link do strony z filmem i stuknij Idź. Uruchom film na stronie. Gdy przycisk TV zmieni kolor na niebieski, stuknij „Odtwórz na TV”. Filmów chronionych przez stronę (np. Netflix lub YouTube) nie można wysłać.";
+"Send a problem report" = "Wyślij raport o problemie";
+"If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Jeśli coś nie działa, wyślij ten raport do twórcy aplikacji. Nie zawiera zdjęć, filmów ani danych osobowych.";
+"Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Nie udało się wysłać. Upewnij się, że jesteś w tej samej sieci Wi-Fi co telewizor, i spróbuj ponownie.";

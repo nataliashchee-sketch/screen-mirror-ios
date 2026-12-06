@@ -296,3 +296,8 @@
 "Stops what is playing on the TV." = "Зупиняє те, що грає на телевізорі.";
 "Starting…" = "Запуск…";
 "Opening…" = "Відкриваємо…";
+"Type a site name or paste a link" = "Впишіть назву сайту або вставте посилання";
+"Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent." = "Угорі впишіть назву сайту або вставте посилання на сторінку з відео й натисніть «Перейти». Увімкніть відео на сторінці. Коли кнопка ТВ стане синьою, натисніть «Показати на ТВ». Відео, захищені сайтом (наприклад, Netflix чи YouTube), передати не можна.";
+"Send a problem report" = "Надіслати звіт про проблему";
+"If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Якщо щось не працює, надішліть цей звіт розробнику. У ньому немає фото, відео чи особистих даних.";
+"Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Не вдалося надіслати. Переконайтеся, що ви в тій самій мережі Wi-Fi, що й телевізор, і спробуйте ще раз.";

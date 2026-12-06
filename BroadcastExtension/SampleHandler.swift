@@ -4,7 +4,7 @@ import ReplayKit
 /// Receives the iPhone screen from iOS while "Screen Mirroring" broadcast runs
 /// and serves it as a live HLS stream on the Wi-Fi network.
 final class SampleHandler: RPBroadcastSampleHandler {
-    private let store = HLSSegmentStore(windowSize: 6)
+    private let store = HLSSegmentStore()
     private var writer: LiveStreamWriter?
     private var server: HTTPServer?
     private var config = MirrorConfig()
@@ -95,7 +95,7 @@ final class SampleHandler: RPBroadcastSampleHandler {
 
     private func statusResponse() -> HTTPServer.Response {
         lock.lock(); let isConfigured = configured; let failed = writer?.isFailed ?? false; lock.unlock()
-        let status = MirrorStatus(isStreaming: !failed && store.segmentCount >= 2, segmentCount: store.segmentCount, configured: isConfigured)
+        let status = MirrorStatus(isStreaming: !failed && store.isReady, segmentCount: store.segmentCount, configured: isConfigured)
         let data = (try? JSONEncoder().encode(status)) ?? Data()
         return HTTPServer.Response(contentType: "application/json", body: .data(data))
     }

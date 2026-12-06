@@ -95,6 +95,16 @@ struct SettingsView: View {
                     Text("Statistics help us improve the app. They never include your photos, videos or screen.")
                 }
 
+                Section {
+                    ShareLink(item: DiagnosticsLog.shared.report()) {
+                        SettingsLabel("Send a problem report", icon: "ladybug.fill", color: .red)
+                    }
+                } header: {
+                    Text("Help")
+                } footer: {
+                    Text("If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data.")
+                }
+
                 Section("About") {
                     Button { requestReview() } label: { SettingsLabel("Rate the app", icon: "star.fill", color: .yellow) }
                     ShareLink(item: URL(string: "https://apps.apple.com/app/id6843508962")!) {

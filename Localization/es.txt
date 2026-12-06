@@ -296,3 +296,8 @@ Abrir Duplicado de pantalla.
 Detiene lo que se reproduce en la tele.
 Iniciando…
 Abriendo…
+Escribe el nombre de un sitio o pega un enlace
+Arriba, escribe el nombre del sitio o pega el enlace de la página con el vídeo y toca Ir. Reproduce el vídeo en la página. Cuando el botón de TV se ponga azul, toca «Reproducir en la TV». Los vídeos protegidos por el sitio (por ejemplo, Netflix o YouTube) no se pueden enviar.
+Enviar un informe de problema
+Si algo no funciona, envía este informe al desarrollador. No contiene fotos, vídeos ni datos personales.
+No se pudo enviar. Asegúrate de estar en la misma Wi-Fi que la TV e inténtalo de nuevo.

@@ -15,6 +15,8 @@ public final class HTTPServer {
     public enum Body {
         case data(Data)
         case file(URL)
+        /// The response is produced later (for example after a network fetch).
+        case deferred((@escaping (Response) -> Void) -> Void)
     }
 
     public struct Response {
@@ -45,6 +47,8 @@ public final class HTTPServer {
     private let queue = DispatchQueue(label: "http.server", qos: .userInitiated)
 
     public private(set) var isRunning = false
+    /// True when the listener stopped by itself (for example after the app was suspended).
+    public private(set) var hasFailed = false
 
     public init(port: UInt16, handler: @escaping Handler) {
         self.port = port
@@ -62,7 +66,10 @@ public final class HTTPServer {
         listener.stateUpdateHandler = { [weak self] state in
             switch state {
             case .ready: self?.isRunning = true
-            case .failed, .cancelled: self?.isRunning = false
+            case .failed:
+                self?.isRunning = false
+                self?.hasFailed = true
+            case .cancelled: self?.isRunning = false
             default: break
             }
         }
@@ -147,11 +154,21 @@ public final class HTTPServer {
     }
 
     private func respond(to request: Request, on connection: NWConnection) {
-        var response: Response
+        let response: Response
         if request.method == "OPTIONS" {
             response = .text("")
         } else {
             response = handler(request)
+        }
+        send(response, for: request, on: connection)
+    }
+
+    private func send(_ response: Response, for request: Request, on connection: NWConnection) {
+        if case .deferred(let produce) = response.body {
+            produce { [weak self] later in
+                self?.queue.async { self?.send(later, for: request, on: connection) }
+            }
+            return
         }
         var headers = response.extraHeaders
         headers["Content-Type"] = response.contentType
@@ -177,6 +194,8 @@ public final class HTTPServer {
             connection.send(content: out, completion: .contentProcessed { _ in connection.cancel() })
         case .file(let url):
             sendFile(url, request: request, headers: headers, connection: connection)
+        case .deferred:
+            connection.cancel()
         }
     }
 

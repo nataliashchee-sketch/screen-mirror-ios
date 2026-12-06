@@ -296,3 +296,8 @@ Apri Duplicazione schermo.
 Interrompe ciò che è in riproduzione sulla TV.
 Avvio…
 Apertura…
+Scrivi il nome di un sito o incolla un link
+In alto scrivi il nome del sito o incolla il link della pagina con il video e tocca Vai. Avvia il video nella pagina. Quando il pulsante TV diventa blu, tocca “Riproduci sulla TV”. I video protetti dal sito (ad esempio Netflix o YouTube) non possono essere inviati.
+Invia una segnalazione
+Se qualcosa non funziona, invia questa segnalazione allo sviluppatore. Non contiene foto, video o dati personali.
+Invio non riuscito. Assicurati di essere sullo stesso Wi-Fi della TV e riprova.

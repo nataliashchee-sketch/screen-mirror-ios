@@ -2,7 +2,7 @@ import Foundation
 
 /// Serves a LiveStreamWriter's HLS stream over HTTP.
 final class LiveStreamServer {
-    let store = HLSSegmentStore(windowSize: 6)
+    let store = HLSSegmentStore()
     private var server: HTTPServer?
     let port: UInt16
     var extraHandler: ((HTTPServer.Request) -> HTTPServer.Response?)?

@@ -296,3 +296,8 @@ Bildschirmspiegelung öffnen.
 Stoppt, was auf dem Fernseher läuft.
 Wird gestartet …
 Wird geöffnet …
+Website-Namen eingeben oder Link einfügen
+Gib oben den Namen der Website ein oder füge einen Link zur Seite mit dem Video ein und tippe auf „Öffnen“. Starte das Video auf der Seite. Sobald die TV-Taste blau wird, tippe auf „Auf TV abspielen“. Von der Website geschützte Videos (zum Beispiel Netflix oder YouTube) können nicht gesendet werden.
+Problembericht senden
+Wenn etwas nicht funktioniert, sende diesen Bericht an den Entwickler. Er enthält keine Fotos, Videos oder persönlichen Daten.
+Senden fehlgeschlagen. Achte darauf, im selben WLAN wie der Fernseher zu sein, und versuche es erneut.

@@ -296,3 +296,8 @@ Ekran Yansıtma’yı aç.
 TV’de çalan şeyi durdurur.
 Başlatılıyor…
 Açılıyor…
+Site adı yaz veya bağlantı yapıştır
+Üstte site adını yaz veya videonun olduğu sayfanın bağlantısını yapıştır ve Git’e dokun. Sayfadaki videoyu başlat. TV düğmesi maviye dönünce “TV’de Oynat”a dokun. Site tarafından korunan videolar (örneğin Netflix veya YouTube) gönderilemez.
+Sorun raporu gönder
+Bir şey çalışmıyorsa bu raporu geliştiriciye gönder. Fotoğraf, video veya kişisel veri içermez.
+Gönderilemedi. TV ile aynı Wi-Fi’de olduğundan emin ol ve tekrar dene.

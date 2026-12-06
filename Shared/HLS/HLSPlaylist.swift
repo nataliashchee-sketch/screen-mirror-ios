@@ -14,14 +14,29 @@ public final class HLSSegmentStore {
     private var segments: [Segment] = []
     private var nextSequence = 0
     private let windowSize: Int
+    private let minimumSegments: Int
+    /// Segments kept after they leave the playlist, for players that are a little behind.
+    private let extraRetained = 4
 
-    public init(windowSize: Int = 6) {
+    /// - Parameters:
+    ///   - windowSize: segments listed in the playlist.
+    ///   - minimumSegments: segments needed before the playlist is served, so
+    ///     the TV starts with a small buffer instead of stalling right away.
+    public init(windowSize: Int = 10, minimumSegments: Int = 3) {
         self.windowSize = windowSize
+        self.minimumSegments = max(1, minimumSegments)
     }
 
+    /// Segments currently listed in the playlist.
     public var segmentCount: Int {
         lock.lock(); defer { lock.unlock() }
-        return segments.count
+        return min(segments.count, windowSize)
+    }
+
+    /// True once the playlist can be served.
+    public var isReady: Bool {
+        lock.lock(); defer { lock.unlock() }
+        return initSegment != nil && segments.count >= minimumSegments
     }
 
     public func reset() {
@@ -40,8 +55,9 @@ public final class HLSSegmentStore {
         lock.lock(); defer { lock.unlock() }
         segments.append(Segment(sequence: nextSequence, duration: max(duration, 0.1), data: data))
         nextSequence += 1
-        if segments.count > windowSize {
-            segments.removeFirst(segments.count - windowSize)
+        let keep = windowSize + extraRetained
+        if segments.count > keep {
+            segments.removeFirst(segments.count - keep)
         }
     }
 
@@ -58,16 +74,18 @@ public final class HLSSegmentStore {
     /// Builds the live playlist. Returns nil until there is something to play.
     public func playlist() -> String? {
         lock.lock(); defer { lock.unlock() }
-        guard initSegment != nil, segments.count >= 2 else { return nil }
-        return HLSSegmentStore.render(segments: segments)
+        guard initSegment != nil, segments.count >= minimumSegments else { return nil }
+        return HLSSegmentStore.render(segments: Array(segments.suffix(windowSize)))
     }
 
     static func render(segments: [Segment]) -> String {
-        let target = Int((segments.map(\.duration).max() ?? 1).rounded(.up))
+        // The target duration must never change while the stream runs, or
+        // players stall. Segments are about 1 second, so 2 is always safe.
+        let target = max(2, Int((segments.map(\.duration).max() ?? 1).rounded(.up)))
         var lines = [
             "#EXTM3U",
             "#EXT-X-VERSION:7",
-            "#EXT-X-TARGETDURATION:\(max(target, 1))",
+            "#EXT-X-TARGETDURATION:\(target)",
             "#EXT-X-MEDIA-SEQUENCE:\(segments.first?.sequence ?? 0)",
             "#EXT-X-INDEPENDENT-SEGMENTS",
             "#EXT-X-MAP:URI=\"init.mp4\""

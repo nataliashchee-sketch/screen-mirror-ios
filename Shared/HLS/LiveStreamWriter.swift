@@ -19,9 +19,14 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     private var sessionStartTime = CMTime.positiveInfinity
     private var failed = false
 
-    init(config: MirrorConfig, store: HLSSegmentStore) {
+    /// Repeat the last frame when the picture doesn't change (screen mirroring).
+    /// Off for the camera, which sends frames all the time.
+    private let repeatsFrames: Bool
+
+    init(config: MirrorConfig, store: HLSSegmentStore, repeatsFrames: Bool = true) {
         self.config = config
         self.store = store
+        self.repeatsFrames = repeatsFrames
         super.init()
     }
 
@@ -67,7 +72,7 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
                 AVNumberOfChannelsKey: 2,
                 AVEncoderBitRateKey: 128_000
             ]
-            let audio = AVAssetWriterInput(mediaType: .audio, outputSettings: audioSettings)
+            let audio = AVAssetWriterInput(mediaType: .audio, outputSettings: audioSettings, sourceFormatHint: AudioTrackConverter.formatDescription)
             audio.expectsMediaDataInRealTime = true
             if writer.canAdd(audio) {
                 writer.add(audio)
@@ -88,19 +93,72 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     func appendVideo(pixelBuffer: CVPixelBuffer, time: CMTime = CMClockGetTime(CMClockGetHostTimeClock())) {
         queue.async { [self] in
             append(pixelBuffer: pixelBuffer, at: time)
-            lastPixelBuffer = pixelBuffer
+            if repeatsFrames { lastPixelBuffer = pixelBuffer }
             startRepeatTimerIfNeeded()
         }
     }
 
     func appendAudio(_ sampleBuffer: CMSampleBuffer) {
         queue.async { [self] in
-            guard sessionStarted, let audioInput, audioInput.isReadyForMoreMediaData,
-                  writer?.status == .writing else { return }
+            guard sessionStarted, audioInput != nil, writer?.status == .writing else { return }
+            guard let samples = audioTrack.convert(sampleBuffer) else { return }
             let time = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
-            guard time >= sessionStartTime else { return }
-            audioInput.append(sampleBuffer)
+            guard time.isValid else { return }
+            writeAudio(samples, at: time)
         }
+    }
+
+    // MARK: Continuous audio
+    //
+    // Apps play sound only now and then. A live stream with holes in its audio
+    // makes TVs stop and buffer, so every hole is filled with silence and all
+    // audio is converted to one format.
+
+    private let audioTrack = AudioTrackConverter()
+    /// Audio frames written since the session started.
+    private var audioFrames: Int64 = 0
+
+    private var audioCursor: CMTime {
+        CMTimeAdd(sessionStartTime, CMTime(value: audioFrames, timescale: CMTimeScale(AudioTrackConverter.sampleRate)))
+    }
+
+    private func writeAudio(_ samples: [Int16], at time: CMTime) {
+        var samples = samples
+        let gap = CMTimeGetSeconds(CMTimeSubtract(time, audioCursor))
+        if gap > 0.03 {
+            writeSilence(seconds: gap)
+        } else if gap < -0.03 {
+            // Already covered by silence: drop the overlapping start.
+            let overlap = Int(-gap * AudioTrackConverter.sampleRate) * AudioTrackConverter.channels
+            guard overlap < samples.count else { return }
+            samples.removeFirst(overlap)
+        }
+        appendAudioSamples(samples)
+    }
+
+    private func fillAudioGap(now: CMTime) {
+        guard sessionStarted, audioInput != nil, writer?.status == .writing else { return }
+        let behind = CMTimeGetSeconds(CMTimeSubtract(now, audioCursor))
+        if behind > 0.35 { writeSilence(seconds: behind - 0.15) }
+    }
+
+    private func writeSilence(seconds: Double) {
+        var remaining = Int(seconds * AudioTrackConverter.sampleRate)
+        while remaining > 0 {
+            let frames = min(remaining, Int(AudioTrackConverter.sampleRate / 2))
+            appendAudioSamples([Int16](repeating: 0, count: frames * AudioTrackConverter.channels))
+            remaining -= frames
+        }
+    }
+
+    private func appendAudioSamples(_ samples: [Int16]) {
+        let frames = samples.count / AudioTrackConverter.channels
+        guard frames > 0 else { return }
+        if let audioInput, audioInput.isReadyForMoreMediaData,
+           let buffer = AudioTrackConverter.sampleBuffer(samples: samples, at: audioCursor) {
+            audioInput.append(buffer)
+        }
+        audioFrames += Int64(frames)
     }
 
     private func append(pixelBuffer: CVPixelBuffer, at time: CMTime) {
@@ -131,8 +189,10 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         let timer = DispatchSource.makeTimerSource(queue: queue)
         timer.schedule(deadline: .now() + 0.2, repeating: 0.2)
         timer.setEventHandler { [weak self] in
-            guard let self, let buffer = self.lastPixelBuffer, self.lastVideoTime.isValid else { return }
+            guard let self else { return }
             let now = CMClockGetTime(CMClockGetHostTimeClock())
+            self.fillAudioGap(now: now)
+            guard let buffer = self.lastPixelBuffer, self.lastVideoTime.isValid else { return }
             if CMTimeGetSeconds(CMTimeSubtract(now, self.lastVideoTime)) > 0.19 {
                 self.append(pixelBuffer: buffer, at: now)
             }
@@ -168,5 +228,102 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         @unknown default:
             break
         }
+    }
+}
+
+/// Converts any PCM audio to 44.1 kHz stereo 16-bit and builds sample buffers.
+final class AudioTrackConverter {
+    static let sampleRate = 44_100.0
+    static let channels = 2
+    static let format = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: sampleRate, channels: AVAudioChannelCount(channels), interleaved: true)!
+    static let formatDescription: CMAudioFormatDescription? = {
+        var asbd = format.streamDescription.pointee
+        var description: CMAudioFormatDescription?
+        CMAudioFormatDescriptionCreate(allocator: nil, asbd: &asbd, layoutSize: 0, layout: nil, magicCookieSize: 0, magicCookie: nil, extensions: nil, formatDescriptionOut: &description)
+        return description
+    }()
+
+    private var converter: AVAudioConverter?
+
+    /// Returns interleaved stereo samples, or nil if the buffer can't be read.
+    func convert(_ sampleBuffer: CMSampleBuffer) -> [Int16]? {
+        guard let description = CMSampleBufferGetFormatDescription(sampleBuffer),
+              let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(description)?.pointee else { return nil }
+        let frames = AVAudioFrameCount(CMSampleBufferGetNumSamples(sampleBuffer))
+        guard frames > 0 else { return nil }
+        // ReplayKit app audio is often big-endian 16-bit, which AVAudioPCMBuffer can't hold.
+        if asbd.mFormatFlags & kAudioFormatFlagIsBigEndian != 0 {
+            return convertBigEndian(sampleBuffer, asbd: asbd, frames: Int(frames))
+        }
+        let inputFormat = AVAudioFormat(cmAudioFormatDescription: description)
+        guard let input = AVAudioPCMBuffer(pcmFormat: inputFormat, frameCapacity: frames) else { return nil }
+        input.frameLength = frames
+        guard CMSampleBufferCopyPCMDataIntoAudioBufferList(sampleBuffer, at: 0, frameCount: Int32(frames), into: input.mutableAudioBufferList) == noErr else { return nil }
+        return convert(input)
+    }
+
+    private func convertBigEndian(_ sampleBuffer: CMSampleBuffer, asbd: AudioStreamBasicDescription, frames: Int) -> [Int16]? {
+        guard asbd.mBitsPerChannel == 16, asbd.mFormatFlags & kAudioFormatFlagIsNonInterleaved == 0,
+              let block = CMSampleBufferGetDataBuffer(sampleBuffer) else { return nil }
+        let channelCount = Int(asbd.mChannelsPerFrame)
+        let length = CMBlockBufferGetDataLength(block)
+        var bytes = [UInt8](repeating: 0, count: length)
+        guard CMBlockBufferCopyDataBytes(block, atOffset: 0, dataLength: length, destination: &bytes) == noErr,
+              let format = AVAudioFormat(commonFormat: .pcmFormatInt16, sampleRate: asbd.mSampleRate,
+                                         channels: AVAudioChannelCount(channelCount), interleaved: true),
+              let input = AVAudioPCMBuffer(pcmFormat: format, frameCapacity: AVAudioFrameCount(frames)),
+              let target = input.int16ChannelData?[0] else { return nil }
+        let count = min(frames * channelCount, length / 2)
+        for i in 0..<count {
+            target[i] = Int16(bitPattern: UInt16(bytes[2 * i]) << 8 | UInt16(bytes[2 * i + 1]))
+        }
+        input.frameLength = AVAudioFrameCount(count / max(channelCount, 1))
+        return convert(input)
+    }
+
+    func convert(_ input: AVAudioPCMBuffer) -> [Int16]? {
+        if converter == nil || converter?.inputFormat != input.format {
+            converter = AVAudioConverter(from: input.format, to: Self.format)
+            // Mono (the microphone) goes to both speakers.
+            if input.format.channelCount == 1 { converter?.channelMap = [0, 0] }
+        }
+        guard let converter else { return nil }
+        let ratio = Self.sampleRate / input.format.sampleRate
+        let capacity = AVAudioFrameCount(Double(input.frameLength) * ratio) + 64
+        guard let output = AVAudioPCMBuffer(pcmFormat: Self.format, frameCapacity: capacity) else { return nil }
+        var consumed = false
+        var error: NSError?
+        let status = converter.convert(to: output, error: &error) { _, inputStatus in
+            if consumed {
+                inputStatus.pointee = .noDataNow
+                return nil
+            }
+            consumed = true
+            inputStatus.pointee = .haveData
+            return input
+        }
+        guard status != .error, let data = output.int16ChannelData else { return nil }
+        let count = Int(output.frameLength) * Self.channels
+        return Array(UnsafeBufferPointer(start: data[0], count: count))
+    }
+
+    static func sampleBuffer(samples: [Int16], at time: CMTime) -> CMSampleBuffer? {
+        guard let formatDescription else { return nil }
+        let frames = samples.count / channels
+        let length = samples.count * MemoryLayout<Int16>.size
+        var block: CMBlockBuffer?
+        guard CMBlockBufferCreateWithMemoryBlock(allocator: nil, memoryBlock: nil, blockLength: length, blockAllocator: nil,
+                                                 customBlockSource: nil, offsetToData: 0, dataLength: length,
+                                                 flags: kCMBlockBufferAssureMemoryNowFlag, blockBufferOut: &block) == noErr,
+              let block else { return nil }
+        let copied = samples.withUnsafeBytes { raw in
+            CMBlockBufferReplaceDataBytes(with: raw.baseAddress!, blockBuffer: block, offsetIntoDestination: 0, dataLength: length)
+        }
+        guard copied == noErr else { return nil }
+        var buffer: CMSampleBuffer?
+        guard CMAudioSampleBufferCreateReadyWithPacketDescriptions(allocator: nil, dataBuffer: block, formatDescription: formatDescription,
+                                                                   sampleCount: frames, presentationTimeStamp: time,
+                                                                   packetDescriptions: nil, sampleBufferOut: &buffer) == noErr else { return nil }
+        return buffer
     }
 }

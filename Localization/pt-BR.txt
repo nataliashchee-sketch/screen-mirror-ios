@@ -296,3 +296,8 @@ Abrir Espelhamento de tela.
 Para o que está tocando na TV.
 Iniciando…
 Abrindo…
+Digite o nome de um site ou cole um link
+No topo, digite o nome do site ou cole o link da página com o vídeo e toque em Ir. Dê play no vídeo na página. Quando o botão da TV ficar azul, toque em “Reproduzir na TV”. Vídeos protegidos pelo site (por exemplo Netflix ou YouTube) não podem ser enviados.
+Enviar relatório de problema
+Se algo não funcionar, envie este relatório ao desenvolvedor. Ele não contém fotos, vídeos nem dados pessoais.
+Não foi possível enviar. Verifique se você está no mesmo Wi-Fi da TV e tente de novo.
