@@ -161,9 +161,13 @@ final class FeatureLogicTests: XCTestCase {
         let format = try XCTUnwrap(AVAudioFormat(standardFormatWithSampleRate: 48_000, channels: 1))
         let input = try XCTUnwrap(AVAudioPCMBuffer(pcmFormat: format, frameCapacity: 4800))
         input.frameLength = 4800
-        let samples = try XCTUnwrap(AudioTrackConverter().convert(input))
-        // 0.1 s of stereo at 44.1 kHz, give or take the converter's latency.
-        XCTAssertEqual(Double(samples.count) / 2, 4410, accuracy: 200)
+        let converter = AudioTrackConverter()
+        let first = try XCTUnwrap(converter.convert(input))
+        let second = try XCTUnwrap(converter.convert(input))
+        // 2 × 0.1 s of stereo at 44.1 kHz. The resampler keeps a few hundred
+        // frames inside and hands them out with the next buffer.
+        XCTAssertEqual(Double(first.count + second.count) / 2, 8820, accuracy: 450)
+        XCTAssertGreaterThan(second.count, first.count)
     }
 
     func testDiagnosticsReportHasHeader() {
