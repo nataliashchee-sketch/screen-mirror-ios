@@ -62,16 +62,8 @@ enum ClientCertificate {
             ]
         ]
         var error: Unmanaged<CFError>?
-        guard let privateKey = SecKeyCreateRandomKey(attributes as CFDictionary, &error),
-              let publicKey = SecKeyCopyPublicKey(privateKey),
-              let publicDER = SecKeyCopyExternalRepresentation(publicKey, nil) as Data? else { throw RemoteError.certificate }
-
-        let tbs = tbsCertificate(publicKeyPKCS1: publicDER)
-        guard let signature = SecKeyCreateSignature(privateKey, .rsaSignatureMessagePKCS1v15SHA256, tbs as CFData, &error) as Data? else {
-            throw RemoteError.certificate
-        }
-        let certificateDER = DER.sequence([tbs, sha256WithRSA, DER.bitString(signature)])
-        guard let certificate = SecCertificateCreateWithData(nil, certificateDER as CFData) else { throw RemoteError.certificate }
+        guard let privateKey = SecKeyCreateRandomKey(attributes as CFDictionary, &error) else { throw RemoteError.certificate }
+        let certificate = try selfSignedCertificate(privateKey: privateKey)
         let status = SecItemAdd([
             kSecClass as String: kSecClassCertificate,
             kSecValueRef as String: certificate,
@@ -79,6 +71,20 @@ enum ClientCertificate {
             kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly
         ] as CFDictionary, nil)
         guard status == errSecSuccess || status == errSecDuplicateItem else { throw RemoteError.certificate }
+    }
+
+    /// Builds and signs the X.509 certificate for a private key (no keychain needed).
+    static func selfSignedCertificate(privateKey: SecKey) throws -> SecCertificate {
+        var error: Unmanaged<CFError>?
+        guard let publicKey = SecKeyCopyPublicKey(privateKey),
+              let publicDER = SecKeyCopyExternalRepresentation(publicKey, &error) as Data? else { throw RemoteError.certificate }
+        let tbs = tbsCertificate(publicKeyPKCS1: publicDER)
+        guard let signature = SecKeyCreateSignature(privateKey, .rsaSignatureMessagePKCS1v15SHA256, tbs as CFData, &error) as Data? else {
+            throw RemoteError.certificate
+        }
+        let certificateDER = DER.sequence([tbs, sha256WithRSA, DER.bitString(signature)])
+        guard let certificate = SecCertificateCreateWithData(nil, certificateDER as CFData) else { throw RemoteError.certificate }
+        return certificate
     }
 
     static let sha256WithRSA = DER.sequence([DER.oid([0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 0x01, 0x01, 0x0B]), DER.null])

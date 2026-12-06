@@ -1,4 +1,5 @@
 import XCTest
+import Security
 @testable import ScreenMirror
 
 @MainActor
@@ -29,7 +30,34 @@ final class RemoteProtocolTests: XCTestCase {
         XCTAssertNil(Data(hexString: "ZZ"))
     }
 
+    func testSelfSignedCertificateParses() throws {
+        let attributes: [String: Any] = [
+            kSecAttrKeyType as String: kSecAttrKeyTypeRSA,
+            kSecAttrKeySizeInBits as String: 2048
+        ]
+        let privateKey = try XCTUnwrap(SecKeyCreateRandomKey(attributes as CFDictionary, nil))
+        let certificate = try ClientCertificate.selfSignedCertificate(privateKey: privateKey)
+        let key = try XCTUnwrap(SecCertificateCopyKey(certificate))
+        let components = try ClientCertificate.rsaComponents(of: key)
+        XCTAssertEqual(components.modulus.count, 256)
+        XCTAssertEqual(components.exponent, Data([0x01, 0x00, 0x01]))
+        let expected = try ClientCertificate.rsaComponents(of: XCTUnwrap(SecKeyCopyPublicKey(privateKey)))
+        XCTAssertEqual(components.modulus, expected.modulus)
+    }
+
     func testClientCertificateIsValid() throws {
+        // Unsigned simulator builds (CI) have no keychain entitlement.
+        let probe: [String: Any] = [
+            kSecClass as String: kSecClassGenericPassword,
+            kSecAttrAccount as String: "keychain-probe",
+            kSecValueData as String: Data([1])
+        ]
+        SecItemDelete(probe as CFDictionary)
+        let probeStatus = SecItemAdd(probe as CFDictionary, nil)
+        SecItemDelete(probe as CFDictionary)
+        if probeStatus == errSecMissingEntitlement {
+            throw XCTSkip("Keychain is not available in an unsigned simulator build.")
+        }
         let identity = try ClientCertificate.identity()
         var certificate: SecCertificate?
         XCTAssertEqual(SecIdentityCopyCertificate(identity, &certificate), errSecSuccess)
