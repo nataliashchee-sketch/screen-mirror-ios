@@ -48,20 +48,10 @@ def call(method, path, body=None):
 
 def main():
     bundle_id = os.environ["BUNDLE_ID"]
+    for extra in os.environ.get("EXTRA_BUNDLE_IDS", "").split():
+        ensure_bundle_id(extra, "Screen Mirror Broadcast")
+    ensure_bundle_id(bundle_id, "Screen Mirror")
     q = urllib.parse.quote(bundle_id)
-
-    found = call("GET", f"/bundleIds?filter[identifier]={q}")["data"]
-    found = [b for b in found if b["attributes"]["identifier"] == bundle_id]
-    if found:
-        print(f"Bundle ID {bundle_id} is already registered.")
-    else:
-        call("POST", "/bundleIds", {
-            "data": {
-                "type": "bundleIds",
-                "attributes": {"identifier": bundle_id, "name": "Screen Mirror", "platform": "IOS"},
-            }
-        })
-        print(f"Registered bundle ID {bundle_id}.")
 
     apps = call("GET", f"/apps?filter[bundleId]={q}")["data"]
     if not apps:
@@ -70,6 +60,22 @@ def main():
               f"choose the bundle ID {bundle_id}, then run this workflow again.")
         sys.exit(1)
     print(f"App record found: {apps[0]['attributes']['name']} (id {apps[0]['id']}).")
+
+
+def ensure_bundle_id(bundle_id, name):
+    q = urllib.parse.quote(bundle_id)
+    found = call("GET", f"/bundleIds?filter[identifier]={q}")["data"]
+    found = [b for b in found if b["attributes"]["identifier"] == bundle_id]
+    if found:
+        print(f"Bundle ID {bundle_id} is already registered.")
+    else:
+        call("POST", "/bundleIds", {
+            "data": {
+                "type": "bundleIds",
+                "attributes": {"identifier": bundle_id, "name": name, "platform": "IOS"},
+            }
+        })
+        print(f"Registered bundle ID {bundle_id}.")
 
 
 if __name__ == "__main__":

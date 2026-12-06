@@ -6,6 +6,7 @@ on:
 
 env:
   BUNDLE_ID: com.brightcast.screenmirror
+  EXTRA_BUNDLE_IDS: com.brightcast.screenmirror.broadcast
 
 jobs:
   testflight:

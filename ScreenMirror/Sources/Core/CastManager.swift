@@ -1,0 +1,169 @@
+import Foundation
+import Observation
+import UIKit
+
+/// The one place that knows which TV is connected and what it plays.
+@MainActor
+@Observable
+final class CastManager {
+    enum ConnectionState: Equatable {
+        case disconnected
+        case connecting(String)
+        case connected
+        case failed(String)
+    }
+
+    enum Activity: Equatable {
+        case none
+        case mirroring
+        case photo(String)
+        case video(String)
+        case audio(String)
+        case document(String)
+        case camera
+        case web(String)
+        case frame
+    }
+
+    let discovery = DeviceDiscovery()
+    private(set) var device: TVDevice?
+    private(set) var connection: ConnectionState = .disconnected
+    private(set) var playback = PlaybackStatus()
+    private(set) var activity: Activity = .none
+    private(set) var lastError: String?
+    private(set) var sleepTimerEnd: Date?
+
+    private var player: TVPlayer?
+    private var sleepTask: Task<Void, Never>?
+    private var autoReconnectTask: Task<Void, Never>?
+    private var lastMedia: CastMedia?
+
+    var isConnected: Bool { connection == .connected }
+
+    // MARK: Devices
+
+    func startDiscovery() {
+        discovery.start()
+        scheduleAutoReconnect()
+    }
+
+    func connect(to device: TVDevice) async {
+        if self.device == device, isConnected { return }
+        disconnect(stopTV: false)
+        self.device = device
+        connection = .connecting(device.name)
+        let player: TVPlayer = device.kind == .chromecast ? ChromecastPlayer(device: device) : DLNAPlayer(device: device)
+        player.onStatus = { [weak self] status in self?.playback = status }
+        player.onDisconnect = { [weak self, weak player] reason in
+            guard let self, let player, self.player === player else { return }
+            self.connection = reason == nil ? .disconnected : .failed(reason ?? "")
+            self.player = nil
+        }
+        self.player = player
+        do {
+            try await player.connect()
+            connection = .connected
+            AppSettings.shared.lastDeviceID = device.id
+            Feedback.success()
+            AppAnalytics.log("tv_connected", ["kind": device.kind.rawValue])
+        } catch {
+            connection = .failed(error.localizedDescription)
+            self.player = nil
+            Feedback.error()
+        }
+    }
+
+    func disconnect(stopTV: Bool = true) {
+        if stopTV { player?.stopPlayback() }
+        player?.disconnect()
+        player = nil
+        if device != nil { connection = .disconnected }
+        activity = .none
+        playback = PlaybackStatus()
+        cancelSleepTimer()
+    }
+
+    /// Re-connects to the last used TV as soon as it shows up.
+    private func scheduleAutoReconnect() {
+        guard AppSettings.shared.autoReconnect, let lastID = AppSettings.shared.lastDeviceID else { return }
+        autoReconnectTask?.cancel()
+        autoReconnectTask = Task { [weak self] in
+            for _ in 0..<20 {
+                try? await Task.sleep(for: .milliseconds(500))
+                guard let self, !Task.isCancelled else { return }
+                if self.isConnected || self.connection != .disconnected && self.device != nil { return }
+                if let device = self.discovery.device(withID: lastID) {
+                    await self.connect(to: device)
+                    return
+                }
+            }
+        }
+    }
+
+    // MARK: Playback
+
+    /// Sends media to the connected TV. Returns false and sets `lastError` on failure.
+    @discardableResult
+    func cast(_ media: CastMedia, as activity: Activity) async -> Bool {
+        guard let player, isConnected else {
+            lastError = String(localized: "Connect to a TV first.")
+            return false
+        }
+        do {
+            try await player.load(media)
+            self.activity = activity
+            lastMedia = media
+            lastError = nil
+            return true
+        } catch {
+            if let device, case CastError.notConnected = error {
+                // The TV closed the connection: connect again once and retry.
+                await connect(to: device)
+                if let player = self.player, (try? await player.load(media)) != nil {
+                    self.activity = activity
+                    return true
+                }
+            }
+            lastError = error.localizedDescription
+            Feedback.error()
+            return false
+        }
+    }
+
+    func play() { player?.play(); Feedback.tap() }
+    func pause() { player?.pause(); Feedback.tap() }
+    func togglePlayPause() { playback.state == .playing ? pause() : play() }
+    func seek(to seconds: Double) { player?.seek(to: seconds) }
+    func setVolume(_ level: Double) { player?.setVolume(level); playback.volume = level }
+
+    func stopCasting() {
+        player?.stopPlayback()
+        activity = .none
+        playback = PlaybackStatus()
+        cancelSleepTimer()
+        Feedback.tap()
+    }
+
+    func clearError() { lastError = nil }
+
+    // MARK: Sleep timer
+
+    func startSleepTimer(minutes: Int) {
+        cancelSleepTimer()
+        guard minutes > 0 else { return }
+        let end = Date().addingTimeInterval(TimeInterval(minutes * 60))
+        sleepTimerEnd = end
+        sleepTask = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(minutes * 60))
+            guard !Task.isCancelled else { return }
+            self?.stopCasting()
+            self?.sleepTimerEnd = nil
+        }
+    }
+
+    func cancelSleepTimer() {
+        sleepTask?.cancel()
+        sleepTask = nil
+        sleepTimerEnd = nil
+    }
+}
