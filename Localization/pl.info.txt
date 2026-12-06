@@ -1,0 +1,6 @@
+Screen Mirror szuka telewizorów w Twojej sieci Wi-Fi, aby pokazywać na nich ekran, zdjęcia i filmy.
+Wybierz zdjęcia i filmy do pokazania na telewizorze.
+Pokazuj obraz z aparatu na żywo na telewizorze.
+Wysyłaj dźwięk z mikrofonu na telewizor razem z obrazem z aparatu.
+Pokazuje lokalną pogodę na ramce na zdjęcia. Lokalizacja jest używana raz i nigdy nie jest zapisywana.
+Screen Mirror wysyła Twój ekran na telewizor przez Wi-Fi.

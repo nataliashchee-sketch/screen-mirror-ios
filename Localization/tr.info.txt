@@ -1,0 +1,6 @@
+Screen Mirror, ekranını, fotoğraflarını ve videolarını göstermek için Wi-Fi’ndeki TV’leri arar.
+TV’de gösterilecek fotoğraf ve videoları seç.
+Kameranı TV’de canlı göster.
+Mikrofon sesini kamerayla birlikte TV’ye gönder.
+Fotoğraf çerçevesinde yerel hava durumunu gösterir. Konumun bir kez kullanılır ve asla kaydedilmez.
+Screen Mirror ekranını Wi-Fi üzerinden TV’ye gönderir.

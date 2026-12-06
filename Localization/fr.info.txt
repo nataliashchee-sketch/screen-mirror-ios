@@ -1,0 +1,6 @@
+Screen Mirror recherche les téléviseurs sur votre Wi-Fi pour y afficher votre écran, vos photos et vidéos.
+Choisissez des photos et vidéos à afficher sur votre TV.
+Affichez votre caméra en direct sur la TV.
+Envoyez le son du micro à la TV avec la caméra.
+Afficher la météo locale sur le cadre photo. Votre position est utilisée une fois et jamais enregistrée.
+Screen Mirror envoie votre écran à la TV via votre réseau Wi-Fi.

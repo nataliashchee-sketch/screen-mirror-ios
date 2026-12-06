@@ -1,0 +1,6 @@
+Screen Mirror sucht Fernseher in deinem WLAN, um darauf deinen Bildschirm, Fotos und Videos zu zeigen.
+Wähle Fotos und Videos, die auf dem Fernseher gezeigt werden sollen.
+Zeige deine Kamera live auf dem Fernseher.
+Sende den Ton des Mikrofons zusammen mit der Kamera an den Fernseher.
+Zeigt das lokale Wetter auf dem Bilderrahmen. Dein Standort wird einmal genutzt und nie gespeichert.
+Screen Mirror sendet deinen Bildschirm über dein WLAN an den Fernseher.

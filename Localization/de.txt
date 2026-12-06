@@ -1,0 +1,298 @@
+Stoppen
+Pause
+Google Cast
+Smart-TV (DLNA)
+Der Fernseher ist nicht verbunden.
+Der Fernseher hat nicht rechtzeitig geantwortet.
+Der Fernseher konnte den Player nicht öffnen (%@).
+Der Fernseher konnte das nicht abspielen (%@).
+Bildschirmspiegelung starten
+Öffnet die Bildschirmspiegelung, damit du deinen Bildschirm auf dem Fernseher zeigen kannst.
+Fotos auf dem Fernseher zeigen
+Bilderrahmen starten
+Bildschirm spiegeln
+Fotos auf dem TV
+Bilderrahmen
+Übertragung stoppen
+Automatisch
+Hell
+Dunkel
+Erlaube den Kamerazugriff in den Einstellungen, um die Kamera auf dem Fernseher zu zeigen.
+Dein iPhone ist nicht mit dem WLAN verbunden.
+Kamera
+Der Fernseher konnte den Stream nicht öffnen.
+Bildschirmspiegelung
+Verbinde dich zuerst mit einem Fernseher.
+Video
+iPhone-Bildschirm
+Von %@
+Gast
+Fotos an den Fernseher senden
+Dein Name
+Fotos auswählen
+Gesendet! Sie erscheinen gleich auf dem Fernseher.
+Der Fernseher hat die Kopplung abgelehnt (%lld).
+Der Fernseher hat einen Fehler gemeldet.
+Der Sicherheitsschlüssel für die Fernbedienung konnte nicht erstellt werden.
+Der Fernseher ist nicht erreichbar (%@).
+Der Code ist falsch. Prüfe den Fernseher und versuche es erneut.
+Kopple die Fernbedienung zuerst mit deinem Fernseher.
+Übertragen
+Anleitung
+Einstellungen
+Suchen oder Website eingeben
+Videos von Websites
+Öffne eine Website mit einem Video und starte die Wiedergabe. Sobald das Video gefunden wurde, tippe auf „Auf dem TV abspielen“. Geschützte Videos (z. B. Netflix oder YouTube) können nicht gesendet werden.
+Noch kein Video
+Auf dem TV abspielen
+Browser
+Videos auf dieser Seite
+Zeige deine Kamera live auf dem Fernseher
+Mikrofon
+Kamera starten
+Kamera wechseln
+Tipps anzeigen
+Zugriff auf lokales Netzwerk erlauben
+Screen Mirror braucht ihn, um Fernseher zu finden. Öffne die Einstellungen und aktiviere „Lokales Netzwerk“.
+Einstellungen öffnen
+Suche nach Fernsehern in deinem WLAN …
+Fernseher in der Nähe
+iPhone und Fernseher müssen im selben WLAN sein.
+Trennen
+Fernseher nicht gefunden?
+Fernseher wählen
+Fertig
+Erneut suchen
+Dokumente und Präsentationen
+Zeige PDF-, PowerPoint-, Word-, Excel-Dateien und Bilder Seite für Seite auf dem Fernseher. Zeichne auf Folien und nutze einen Laserpointer.
+Datei auswählen
+Dokumente
+Diese Datei konnte nicht geöffnet werden.
+Weiter
+Bewegen
+Stift
+Marker
+Laser
+Farbe
+Zeichnung löschen
+Hier beginnen
+Deine Medien übertragen
+Hilfe
+Mit dem Fernseher verbinden
+Bildschirm spiegeln
+Fotos und Diashows
+Videos abspielen
+Fragen und Antworten
+Dauert 10 Sekunden
+Dein ganzer Bildschirm, mit Ton
+Erinnerungen auf dem großen Bildschirm
+Mit Pause und Zurückspulen
+Schnelle Lösungen, die immer helfen
+Verzögerung, Ton, Datenschutz und mehr
+Gleiches WLAN
+Verbinde dein iPhone mit demselben WLAN wie den Fernseher.
+Fernseher einschalten
+Smart-TVs und Chromecast werden nur gefunden, wenn sie eingeschaltet sind.
+Auf den TV-Button tippen
+Tippe im Tab „Übertragen“ auf „Mit Fernseher verbinden“ und wähle deinen Fernseher aus der Liste.
+Fertig!
+Ein grünes Häkchen bedeutet, dass du verbunden bist. Beim nächsten Mal verbindet sich die App von selbst.
+Mit Fernseher verbinden
+Wähle zuerst deinen Fernseher.
+Bildschirmspiegelung öffnen
+Tippe auf die große Karte „Bildschirmspiegelung“ und dann auf „Spiegelung starten“.
+Übertragung starten
+iOS öffnet ein Fenster. Achte darauf, dass Screen Mirror ausgewählt ist, und tippe auf „Übertragung starten“.
+Beliebige App nutzen
+In wenigen Sekunden zeigt der Fernseher deinen Bildschirm. Öffne eine beliebige App – sie wird mit Ton gespiegelt.
+Tippe auf die rote Anzeige oben auf dem Bildschirm oder in der App auf „Spiegelung beenden“.
+Fotos öffnen
+Tippe im Tab „Übertragen“ auf „Fotos“ und wähle Bilder aus deiner Mediathek.
+Zum Anzeigen tippen
+Tippe auf ein Foto, um es auf dem Fernseher zu zeigen.
+Diashow
+Tippe auf „Diashow“. Tempo, Zufall und Wiederholen änderst du in den Einstellungen.
+Video auswählen
+Tippe im Tab „Übertragen“ auf „Videos“ und wähle ein Video aus deiner Mediathek.
+Steuern
+Pausiere, spule 10 Sekunden zurück oder ziehe den Regler an eine beliebige Stelle.
+Lautstärke
+Ändere die Lautstärke des Fernsehers mit dem Regler in der App.
+So nutzt du Screen Mirror
+Kurze, einfache Schritte. In weniger als einer Minute schaust du auf dem großen Bildschirm.
+Gleiches WLAN
+Prüfe, ob iPhone und Fernseher im selben WLAN sind. Gastnetzwerke und manche Router verhindern, dass Geräte sich sehen.
+Lokales Netzwerk erlauben
+Öffne iPhone-Einstellungen → Screen Mirror und aktiviere „Lokales Netzwerk“.
+Fernseher neu starten
+Schalte den Fernseher aus und wieder ein. 10 Sekunden vom Strom trennen hilft noch besser.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL und Chromecast funktionieren sofort. Bei manchen Fernsehern einmal die App „Chromecast built-in“ öffnen.
+Samsung und LG
+Aktiviere in den TV-Einstellungen die Medienfreigabe (DLNA / „Inhalte teilen“ / „Geräteverbindungsmanager“).
+VPN ausschalten
+Ein VPN auf dem iPhone kann den Fernseher verbergen. Schalte es beim Übertragen aus.
+Ziehe die Liste nach unten, um erneut zu suchen.
+Außerdem in deinem Netzwerk: %@
+iPhone-Einstellungen öffnen
+Ist die App wirklich kostenlos?
+Ja. Keine Abos, keine Käufe und keine Werbung.
+Warum ist der Fernseher ein paar Sekunden hinterher?
+Spiegeln über WLAN nutzt einen Live-Videostream. 2–4 Sekunden Verzögerung sind normal und stören bei Fotos, Videos und Präsentationen nicht.
+Kein Ton auf dem Fernseher
+Aktiviere „Ton aus Apps“ unter Bildschirmspiegelung. Manche Apps (z. B. Streamingdienste) blockieren die Aufnahme und zeigen Schwarz oder spielen ohne Ton.
+Sehen andere meine Mitteilungen?
+iOS zeigt Mitteilungen im gespiegelten Bild. Aktiviere vorher „Nicht stören“ oder einen Fokus, um sie auszublenden.
+Werden mobile Daten verbraucht?
+Nein. Alles läuft direkt über dein WLAN zu Hause.
+Welche Fernseher werden unterstützt?
+Android TV, Google TV und alle Fernseher mit Chromecast built-in (Xiaomi, Sony, Philips, TCL, Hisense u. a.), Chromecast-Sticks sowie viele Samsung- und LG-Fernseher über DLNA.
+Auf den Fernseher
+Fotos
+Bilder und Diashows
+Videos
+Aus deiner Mediathek
+Live vom iPhone
+PDF, Folien, Laserpointer
+Musik
+Songs mit Cover
+Für besondere Momente
+Partymodus
+Gäste senden Fotos per QR
+Fernbedienung
+Für Android TV und Google TV
+Uhr und Wetter auf dem TV
+Screen Mirror
+Verbunden
+Verbinde mit %@ …
+Verbindung fehlgeschlagen
+Verbunden · Zum Ändern tippen
+Einen Moment
+Tippe, um es erneut zu versuchen
+Suche in deinem WLAN …
+Fernseher in der Nähe: %lld
+Dein Bildschirm ist auf dem Fernseher
+Zeige deinen ganzen iPhone-Bildschirm auf dem Fernseher, mit Ton
+Wähle zuerst deinen Fernseher
+Komm dann zurück und starte die Spiegelung.
+Wählen
+Spiegelung starten
+Spiegelung beenden
+Tippe im Fenster auf „Übertragung starten“. Zum Beenden tippe oben auf die rote Anzeige oder komm hierher zurück.
+Qualität
+Sparsam
+Ausgewogen
+Hoch
+Ton aus Apps
+Schlaftimer
+Mitteilungen vor dem Fernseher verbergen
+Aktiviere vor dem Spiegeln „Nicht stören“ im Kontrollzentrum, damit keine Nachrichten auf dem großen Bildschirm erscheinen.
+Das Bild auf dem Fernseher ist 2–4 Sekunden hinter dem iPhone. Das ist beim Spiegeln über WLAN normal und ideal für Fotos, Videos und Präsentationen.
+Bereit zum Spiegeln
+Nicht verbunden
+Tippe auf „Übertragung starten“
+Stream wird gestartet …
+Spiegelung ist an
+Etwas ist schiefgelaufen
+TV: %@
+Wähle einen Fernseher, um zu beginnen
+Wähle Screen Mirror in der Liste und starte.
+Der Fernseher zeigt deinen Bildschirm in wenigen Sekunden.
+Öffne eine beliebige App. Alles auf deinem Bildschirm erscheint auf dem Fernseher.
+Aus
+%lld Min.
+%lld Std.
+Nichts wird abgespielt
+Songs aus „Dateien“ wählen
+Songs hinzufügen
+Songs
+Füge MP3-, M4A-, WAV- oder andere Musikdateien aus der App „Dateien“ hinzu. Songs aus Apple Music sind geschützt und können nicht gesendet werden.
+Jetzt auf dem TV
+TV-Lautstärke
+Dein iPhone auf dem großen Bildschirm
+Spiegle deinen Bildschirm, zeige Fotos und Videos auf dem Fernseher. Kostenlos und ohne Werbung.
+Gleiches WLAN, das ist alles
+Halte iPhone und Fernseher im selben WLAN. Keine Kabel, keine Zusatzgeräte.
+Funktioniert mit deinem Fernseher
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast und viele Samsung- und LG-Fernseher.
+Im nächsten Schritt fragt iOS, ob Geräte im Netzwerk gesucht werden dürfen. Tippe auf „Erlauben“, damit die App deinen Fernseher findet.
+Los geht’s
+Weiter
+Überspringen
+Gäste scannen diesen Code mit der Handykamera
+Sie müssen im selben WLAN sein. Gesendete Fotos erscheinen auf dem Fernseher.
+Neue Fotos automatisch zeigen
+Party beenden
+Freunde senden Fotos von ihren Handys an deinen Fernseher. Keine App nötig: Sie scannen nur einen QR-Code.
+Party starten
+Vorschau dessen, was der Fernseher zeigt
+Fotos auswählen
+Fotos: %lld
+Foto wechseln alle
+Uhr
+Wetter
+Einheiten
+Für das Wetter wird einmal dein ungefährer Standort genutzt. Er wird nie gespeichert oder geteilt.
+Bilderrahmen beenden
+Fotos auf dem Fernseher
+Wähle Fotos aus deiner Mediathek. Tippe auf eines, um es zu zeigen, oder starte eine Diashow.
+%lld s
+Zufällig
+Wiederholen
+Foto %lld von %lld
+Gekoppelt
+Zum Koppeln tippen
+Suche nach Android TV und Google TV …
+Android TV und Google TV
+Funktioniert mit Xiaomi, Sony, TCL, Philips, Hisense und Chromecast mit Google TV. Der Fernseher muss im selben WLAN sein.
+Code vom Fernseher eingeben
+Auf %@ wird jetzt ein 6-stelliger Code angezeigt.
+Code
+Koppeln
+OK
+Design
+Akzentfarbe
+Darstellung
+Rückmeldung
+Vibration
+Töne
+Weniger Animationen
+„Nicht stören“-Erinnerung
+„Sparsam“ eignet sich für langsames WLAN. „Hoch“ ist auf großen Fernsehern schärfer.
+Diashow-Tempo
+Full HD
+Fotoqualität
+Maximale Kompatibilität
+Wandelt Videos in ein Format um, das jeder Fernseher abspielt. Der Start dauert etwas länger.
+Verbindung
+Automatisch verbinden
+iPhone wach halten
+Anonyme Statistiken teilen
+Sprache und Berechtigungen
+Datenschutz
+Statistiken helfen uns, die App zu verbessern. Sie enthalten nie deine Fotos, Videos oder deinen Bildschirm.
+Info
+App bewerten
+Mit Freunden teilen
+Anleitung
+Willkommensbildschirme zeigen
+Version
+Alle Einstellungen zurücksetzen
+Für immer kostenlos. Keine Abos, keine Käufe, keine Werbung.
+Alle Einstellungen zurücksetzen?
+Zurücksetzen
+Wähle ein Video, um es auf dem Fernseher abzuspielen
+Video wird vorbereitet …
+Video auswählen
+Anderes Video auswählen
+Wenn der Fernseher schwarz bleibt oder kein Ton kommt, aktiviere „Maximale Kompatibilität“ unter Einstellungen → Videos.
+Stream konnte nicht gestartet werden. Bitte versuche es erneut.
+Der Schlaftimer hat die Spiegelung beendet.
+Bildschirmspiegelung beendet.
+Spiegeln oder Fotos und Videos mit einem Tipp übertragen.
+Zum Starten tippen
+Spiegeln
+Bildschirmspiegelung öffnen.
+Stoppt, was auf dem Fernseher läuft.
+Wird gestartet …
+Wird geöffnet …

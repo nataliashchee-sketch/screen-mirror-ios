@@ -1,0 +1,298 @@
+Durdur
+Duraklat
+Google Cast
+Akıllı TV (DLNA)
+TV bağlı değil.
+TV zamanında yanıt vermedi.
+TV oynatıcıyı açamadı (%@).
+TV bunu oynatamadı (%@).
+Ekran Yansıtmayı Başlat
+Ekranını TV’de göstermen için Ekran Yansıtma’yı açar.
+Fotoğrafları TV’de Göster
+Fotoğraf Çerçevesini Başlat
+Ekranı Yansıt
+TV’de Fotoğraflar
+Fotoğraf Çerçevesi
+Yayını Durdur
+Otomatik
+Açık
+Koyu
+Kamerayı TV’de göstermek için Ayarlar’da kamera erişimine izin ver.
+iPhone’un Wi-Fi’ye bağlı değil.
+Kamera
+TV yayını açamadı.
+Ekran Yansıtma
+Önce bir TV’ye bağlan.
+Video
+iPhone Ekranı
+Gönderen: %@
+Misafir
+Fotoğrafları TV’ye gönder
+Adın
+Fotoğraf seç
+Gönderildi! TV’de görünecekler.
+TV eşleştirmeyi reddetti (%lld).
+TV bir hata bildirdi.
+Kumanda için güvenlik anahtarı oluşturulamadı.
+TV’ye ulaşılamadı (%@).
+Kod doğru değil. TV ekranını kontrol edip tekrar dene.
+Önce kumandayı TV’nle eşleştir.
+Yayınla
+Rehber
+Ayarlar
+Ara veya web sitesi gir
+Web sitelerinden videolar
+Videolu bir site aç ve oynat’a bas. Video bulununca “TV’de Oynat”a dokun. Site tarafından korunan videolar (örneğin Netflix veya YouTube) gönderilemez.
+Henüz video yok
+TV’de Oynat
+Tarayıcı
+Bu sayfadaki videolar
+Kameranı TV’de canlı göster
+Mikrofon
+Kamerayı Başlat
+Kamerayı değiştir
+İpuçlarını göster
+Yerel Ağ erişimine izin ver
+Screen Mirror TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.
+Ayarlar’ı Aç
+Wi-Fi’nde TV aranıyor…
+Yakındaki TV’ler
+iPhone’un ve TV’n aynı Wi-Fi ağında olmalı.
+Bağlantıyı Kes
+TV bulunamadı mı?
+TV Seç
+Bitti
+Tekrar ara
+Belgeler ve sunumlar
+PDF, PowerPoint, Word, Excel dosyalarını ve resimleri TV’de sayfa sayfa göster. Slaytlara çiz ve lazer işaretçi kullan.
+Dosya Seç
+Belgeler
+Bu dosya açılamadı.
+Sonraki
+Taşı
+Kalem
+İşaretleyici
+Lazer
+Renk
+Çizimi temizle
+Buradan başla
+Medyanı yayınla
+Yardım
+TV’ne bağlan
+Ekranını yansıt
+Fotoğraflar ve slayt gösterileri
+Video oynat
+Sorular ve cevaplar
+10 saniye sürer
+Tüm ekran, sesli
+Anılar büyük ekranda
+Duraklatma ve geri sarma ile
+Her zaman işe yarayan hızlı çözümler
+Gecikme, ses, gizlilik ve daha fazlası
+Aynı Wi-Fi’ye katıl
+iPhone’unu TV ile aynı Wi-Fi ağına bağla.
+TV’yi aç
+Akıllı TV’ler ve Chromecast yalnızca açıkken bulunur.
+TV düğmesine dokun
+Yayınla sekmesinde “Bir TV’ye bağlan”a dokun ve listeden TV’ni seç.
+Tamam!
+Yeşil onay işareti bağlı olduğun anlamına gelir. Bir dahaki sefere uygulama kendiliğinden bağlanır.
+Bir TV’ye bağlan
+Önce TV’ni seç.
+Ekran Yansıtma’yı aç
+Büyük Ekran Yansıtma kartına, ardından “Yansıtmayı Başlat”a dokun.
+Yayını Başlat
+iOS bir pencere açar. Screen Mirror’ın seçili olduğundan emin ol ve “Yayını Başlat”a dokun.
+Herhangi bir uygulamayı kullan
+Birkaç saniye içinde TV ekranını gösterir. Herhangi bir uygulamayı aç, sesiyle birlikte yansıtılır.
+Ekranın üstündeki kırmızı göstergeye veya uygulamadaki “Yansıtmayı Durdur”a dokun.
+Fotoğraflar’ı aç
+Yayınla sekmesinde Fotoğraflar’a dokun ve arşivinden resim seç.
+Göstermek için dokun
+TV’de göstermek için herhangi bir fotoğrafa dokun.
+Slayt gösterisi
+Slayt Gösterisi’ne dokun. Hız, karıştırma ve tekrarı Ayarlar’dan değiştir.
+Bir video seç
+Yayınla sekmesinde Videolar’a dokun ve arşivinden bir video seç.
+Kontrol et
+Duraklat, 10 saniye geri sar veya kaydırıcıyı sürükleyerek istediğin yere atla.
+Ses
+TV’nin sesini değiştirmek için uygulamadaki ses kaydırıcısını kullan.
+Screen Mirror nasıl kullanılır
+Kısa ve basit adımlar. Bir dakikadan kısa sürede büyük ekranda izleyeceksin.
+Aynı Wi-Fi
+iPhone ve TV’nin aynı Wi-Fi ağını kullandığını kontrol et. Misafir ağları ve bazı modemler cihazların birbirini görmesini engeller.
+Yerel Ağ’a izin ver
+iPhone Ayarlar → Screen Mirror’ı aç ve Yerel Ağ’ı aç.
+TV’yi yeniden başlat
+TV’yi kapatıp aç. 10 saniye fişten çekmek daha da çok yardımcı olur.
+Dahili Chromecast
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL ve Chromecast hemen çalışır. Bazı TV’lerde Chromecast built-in uygulamasını bir kez aç.
+Samsung ve LG
+TV ayarlarından medya paylaşımını (DLNA / “İçerik paylaşımı” / “Cihaz bağlantı yöneticisi”) aç.
+VPN’i kapat
+iPhone’daki VPN TV’yi gizleyebilir. Yayın sırasında kapat.
+Tekrar aramak için TV listesini aşağı çek.
+Ağında ayrıca görülenler: %@
+iPhone Ayarlarını Aç
+Uygulama gerçekten ücretsiz mi?
+Evet. Abonelik yok, satın alma yok, reklam yok.
+TV neden birkaç saniye geride?
+Wi-Fi üzerinden yansıtma canlı video yayını kullanır. 2–4 saniyelik gecikme normaldir ve fotoğraf, video ve sunumlar için önemli değildir.
+TV’de ses yok
+Ekran Yansıtma’da “Uygulama sesi”ni aç. Bazı uygulamalar (örneğin yayın servisleri) ekran kaydını engeller, bu yüzden siyah görünür veya ses gelmez.
+İnsanlar bildirimlerimi görecek mi?
+iOS bildirimleri yansıtılan görüntüde gösterir. Gizlemek için yansıtmadan önce Rahatsız Etme’yi veya bir Odak’ı aç.
+Mobil veri kullanır mı?
+Hayır. Her şey doğrudan ev Wi-Fi’n üzerinden gider.
+Hangi TV’ler destekleniyor?
+Android TV, Google TV ve dahili Chromecast’li her TV (Xiaomi, Sony, Philips, TCL, Hisense ve daha fazlası), Chromecast cihazları ve DLNA ile birçok Samsung ve LG TV.
+TV’ye Yayınla
+Fotoğraflar
+Resimler ve slayt gösterileri
+Videolar
+Galerinden
+iPhone’undan canlı
+PDF, slaytlar, lazer işaretçi
+Müzik
+Kapak resimli şarkılar
+Özel anlar için
+Parti Modu
+Misafirler QR ile fotoğraf gönderir
+Kumanda
+Android TV ve Google TV için
+TV’de saat ve hava durumu
+Screen Mirror
+Bağlandı
+%@ cihazına bağlanılıyor…
+Bağlantı başarısız
+Bağlandı · Değiştirmek için dokun
+Bir saniye
+Tekrar denemek için dokun
+Wi-Fi’n taranıyor…
+Yakında bulunan TV’ler: %lld
+Ekranın TV’de
+Tüm iPhone ekranını TV’de sesli göster
+Önce TV’ni seç
+Sonra buraya dön ve yansıtmayı başlat.
+Seç
+Yansıtmayı Başlat
+Yansıtmayı Durdur
+Açılan pencerede “Yayını Başlat”a dokun. Durdurmak için ekranın üstündeki kırmızı göstergeye dokun veya buraya dön.
+Kalite
+Tasarruf
+Dengeli
+Yüksek
+Uygulama sesi
+Uyku zamanlayıcısı
+Bildirimleri TV’den gizle
+Yansıtmadan önce Denetim Merkezi’nde Rahatsız Etme’yi aç, böylece mesajlar büyük ekranda görünmez.
+TV’deki görüntü telefondan 2–4 saniye geridedir. Wi-Fi yansıtma için bu normaldir ve fotoğraf, video ve sunumlar için harikadır.
+Yansıtmaya hazır
+Bağlı değil
+“Yayını Başlat”a dokun
+Yayın başlatılıyor…
+Yansıtma açık
+Bir şeyler ters gitti
+TV: %@
+Başlamak için bir TV seç
+Listeden Screen Mirror’ı seç ve başlat.
+TV birkaç saniye içinde ekranını gösterecek.
+Herhangi bir uygulamayı aç. Ekranındaki her şey TV’de gösterilir.
+Kapalı
+%lld dk
+%lld sa
+Hiçbir şey çalmıyor
+Dosyalar’dan şarkı seç
+Şarkı Ekle
+Şarkılar
+Dosyalar uygulamasından MP3, M4A, WAV veya diğer müzik dosyalarını ekle. Apple Music şarkıları korumalıdır ve gönderilemez.
+Şimdi TV’de
+TV sesi
+iPhone’un büyük ekranda
+Ekranını yansıt, fotoğraf göster ve TV’nde video oynat. Ücretsiz ve reklamsız.
+Aynı Wi-Fi, hepsi bu
+iPhone’unu ve TV’ni aynı Wi-Fi’de tut. Kablo yok, ek cihaz yok.
+TV’nle çalışır
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast ve birçok Samsung ve LG TV.
+Sonraki adımda iOS ağındaki cihazları bulmak için izin isteyecek. Uygulamanın TV’ni görebilmesi için “İzin Ver”e dokun.
+Başla
+Devam
+Atla
+Misafirler bu kodu telefon kamerasıyla tarar
+Aynı Wi-Fi’de olmaları gerekir. Gönderdikleri fotoğraflar TV’de görünür.
+Yeni fotoğrafları otomatik göster
+Partiyi Bitir
+Arkadaşların telefonlarından TV’ne fotoğraf gönderir. Uygulama gerekmez: sadece bir QR kod tararlar.
+Partiyi Başlat
+TV’nin gösterdiğinin önizlemesi
+Fotoğraf Seç
+Fotoğraflar: %lld
+Fotoğrafı değiştirme sıklığı
+Saat
+Hava durumu
+Birimler
+Hava durumu yaklaşık konumunu bir kez kullanır. Asla kaydedilmez veya paylaşılmaz.
+Fotoğraf Çerçevesini Durdur
+Fotoğrafları TV’de göster
+Arşivinden fotoğraf seç. Göstermek için birine dokun veya slayt gösterisi başlat.
+%lld sn
+Karıştır
+Tekrarla
+Fotoğraf %lld / %lld
+Eşleştirildi
+Eşleştirmek için dokun
+Android TV ve Google TV aranıyor…
+Android TV ve Google TV
+Xiaomi, Sony, TCL, Philips, Hisense ve Google TV’li Chromecast ile çalışır. TV aynı Wi-Fi’de olmalı.
+TV’deki kodu gir
+%@ üzerinde şimdi 6 karakterli bir kod gösteriliyor.
+Kod
+Eşleştir
+Tamam
+Tema
+Vurgu rengi
+Görünüm
+Geri bildirim
+Titreşim
+Sesler
+Animasyonları azalt
+Rahatsız Etme hatırlatıcısı
+Tasarruf yavaş Wi-Fi’de en iyi çalışır. Yüksek büyük TV’lerde daha net görünür.
+Slayt gösterisi hızı
+Full HD
+Fotoğraf kalitesi
+Maksimum uyumluluk
+Videoları her TV’nin oynatabileceği bir biçime dönüştürür. Başlaması biraz daha uzun sürer.
+Bağlantı
+Otomatik yeniden bağlan
+iPhone’u uyanık tut
+Anonim istatistikleri paylaş
+Dil ve izinler
+Gizlilik
+İstatistikler uygulamayı geliştirmemize yardımcı olur. Asla fotoğraflarını, videolarını veya ekranını içermez.
+Hakkında
+Uygulamayı değerlendir
+Arkadaşlarınla paylaş
+Nasıl kullanılır
+Karşılama ekranlarını göster
+Sürüm
+Tüm Ayarları Sıfırla
+Sonsuza kadar ücretsiz. Abonelik yok, satın alma yok, reklam yok.
+Tüm ayarlar sıfırlansın mı?
+Sıfırla
+TV’de oynatmak için bir video seç
+Video hazırlanıyor…
+Video Seç
+Başka Video Seç
+TV siyah ekran gösteriyor veya ses yoksa Ayarlar → Videolar’da “Maksimum uyumluluk”u aç.
+Yayın başlatılamadı. Lütfen tekrar dene.
+Uyku zamanlayıcısı ekran yansıtmayı sonlandırdı.
+Ekran yansıtma durduruldu.
+Tek dokunuşla yansıtmayı başlat veya fotoğraf ve video yayınla.
+Başlamak için dokun
+Yansıt
+Ekran Yansıtma’yı aç.
+TV’de çalan şeyi durdurur.
+Başlatılıyor…
+Açılıyor…

@@ -1,0 +1,298 @@
+Interrompi
+Pausa
+Google Cast
+Smart TV (DLNA)
+La TV non è connessa.
+La TV non ha risposto in tempo.
+La TV non ha potuto aprire il lettore (%@).
+La TV non può riprodurre questo contenuto (%@).
+Avvia duplicazione schermo
+Apre la duplicazione dello schermo per mostrare lo schermo sulla TV.
+Mostra foto sulla TV
+Avvia cornice digitale
+Duplica schermo
+Foto sulla TV
+Cornice digitale
+Interrompi trasmissione
+Automatico
+Chiaro
+Scuro
+Consenti l’accesso alla fotocamera in Impostazioni per mostrarla sulla TV.
+Il tuo iPhone non è connesso al Wi-Fi.
+Fotocamera
+La TV non ha potuto aprire lo streaming.
+Duplicazione schermo
+Collegati prima a una TV.
+Video
+Schermo di iPhone
+Da %@
+Ospite
+Invia foto alla TV
+Il tuo nome
+Scegli foto
+Inviate! Appariranno sulla TV.
+La TV ha rifiutato l’abbinamento (%lld).
+La TV ha segnalato un errore.
+Impossibile creare la chiave di sicurezza per il telecomando.
+Impossibile raggiungere la TV (%@).
+Il codice non è corretto. Controlla lo schermo della TV e riprova.
+Abbina prima il telecomando alla TV.
+Trasmetti
+Guida
+Impostazioni
+Cerca o inserisci un sito web
+Video dai siti web
+Apri un sito con un video e premi play. Quando il video viene trovato, tocca “Riproduci sulla TV”. I video protetti dal sito (ad esempio Netflix o YouTube) non possono essere inviati.
+Nessun video
+Riproduci sulla TV
+Browser
+Video in questa pagina
+Mostra la fotocamera dal vivo sulla TV
+Microfono
+Avvia fotocamera
+Cambia fotocamera
+Mostra suggerimenti
+Consenti accesso alla rete locale
+Screen Mirror ne ha bisogno per trovare le TV. Apri Impostazioni e attiva Rete locale.
+Apri Impostazioni
+Ricerca di TV sul tuo Wi-Fi…
+TV nelle vicinanze
+iPhone e TV devono essere sulla stessa rete Wi-Fi.
+Disconnetti
+TV non trovata?
+Scegli TV
+Fine
+Cerca di nuovo
+Documenti e presentazioni
+Mostra file PDF, PowerPoint, Word, Excel e immagini sulla TV, pagina per pagina. Disegna sulle slide e usa un puntatore laser.
+Scegli file
+Documenti
+Impossibile aprire questo file.
+Avanti
+Sposta
+Penna
+Evidenziatore
+Laser
+Colore
+Cancella disegno
+Inizia qui
+Trasmetti i tuoi contenuti
+Aiuto
+Collegati alla TV
+Duplica lo schermo
+Foto e presentazioni
+Riproduci video
+Domande e risposte
+Bastano 10 secondi
+Tutto lo schermo, con audio
+I ricordi sul grande schermo
+Con pausa e riavvolgimento
+Soluzioni rapide che aiutano sempre
+Ritardo, audio, privacy e altro
+Usa lo stesso Wi-Fi
+Collega l’iPhone alla stessa rete Wi-Fi della TV.
+Accendi la TV
+Smart TV e Chromecast vengono trovati solo se sono accesi.
+Tocca il pulsante TV
+Nella scheda Trasmetti tocca “Collegati a una TV” e scegli la tua TV dall’elenco.
+Fatto!
+Il segno verde indica che sei connesso. La prossima volta l’app si collegherà da sola.
+Collegati a una TV
+Scegli prima la tua TV.
+Apri Duplicazione schermo
+Tocca la grande scheda Duplicazione schermo, poi “Avvia duplicazione”.
+Avvia trasmissione
+iOS apre una finestra. Verifica che sia selezionato Screen Mirror e tocca “Avvia trasmissione”.
+Usa qualsiasi app
+In pochi secondi la TV mostra il tuo schermo. Apri qualsiasi app: viene duplicata con l’audio.
+Tocca l’indicatore rosso in alto sullo schermo o “Interrompi duplicazione” nell’app.
+Apri Foto
+Nella scheda Trasmetti tocca Foto e scegli le immagini dalla libreria.
+Tocca per mostrare
+Tocca una foto per mostrarla sulla TV.
+Presentazione
+Tocca Presentazione. Cambia velocità, ordine casuale e ripetizione in Impostazioni.
+Scegli un video
+Nella scheda Trasmetti tocca Video e scegli un video dalla libreria.
+Controllalo
+Metti in pausa, torna indietro di 10 secondi o trascina il cursore per saltare ovunque.
+Volume
+Usa il cursore del volume nell’app per cambiare il volume della TV.
+Come usare Screen Mirror
+Passi brevi e semplici. In meno di un minuto guarderai sul grande schermo.
+Stesso Wi-Fi
+Verifica che iPhone e TV usino la stessa rete Wi-Fi. Le reti ospiti e alcuni router impediscono ai dispositivi di vedersi.
+Consenti la rete locale
+Apri Impostazioni di iPhone → Screen Mirror e attiva Rete locale.
+Riavvia la TV
+Spegni e riaccendi la TV. Staccarla dalla corrente per 10 secondi aiuta ancora di più.
+Chromecast integrato
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL e Chromecast funzionano subito. Su alcune TV apri una volta l’app Chromecast built-in.
+Samsung e LG
+Attiva la condivisione multimediale della TV (DLNA / “Condividi contenuti” / “Gestione connessione dispositivi”) nelle impostazioni della TV.
+Disattiva la VPN
+Una VPN sull’iPhone può nascondere la TV. Disattivala durante la trasmissione.
+Trascina giù l’elenco delle TV per cercare di nuovo.
+Visti anche sulla tua rete: %@
+Apri Impostazioni di iPhone
+L’app è davvero gratuita?
+Sì. Nessun abbonamento, nessun acquisto e nessuna pubblicità.
+Perché la TV è indietro di qualche secondo?
+La duplicazione via Wi-Fi usa uno streaming video dal vivo. Un ritardo di 2–4 secondi è normale e non conta per foto, video e presentazioni.
+Non c’è audio sulla TV
+Attiva “Audio dalle app” in Duplicazione schermo. Alcune app (ad esempio i servizi di streaming) bloccano la registrazione dello schermo e mostrano nero o niente audio.
+Le persone vedranno le mie notifiche?
+iOS mostra le notifiche nell’immagine duplicata. Attiva Non disturbare o una Full immersion prima di duplicare per nasconderle.
+Usa i dati mobili?
+No. Tutto passa direttamente dal Wi-Fi di casa.
+Quali TV sono supportate?
+Android TV, Google TV e ogni TV con Chromecast integrato (Xiaomi, Sony, Philips, TCL, Hisense e altre), le chiavette Chromecast e molte TV Samsung e LG tramite DLNA.
+Trasmetti alla TV
+Foto
+Immagini e presentazioni
+Video
+Dalla tua galleria
+Dal vivo dal tuo iPhone
+PDF, slide, puntatore laser
+Musica
+Brani con copertina
+Per i momenti speciali
+Modalità festa
+Gli ospiti inviano foto tramite QR
+Telecomando
+Per Android TV e Google TV
+Orologio e meteo sulla TV
+Screen Mirror
+Connesso
+Connessione a %@…
+Connessione non riuscita
+Connesso · Tocca per cambiare
+Un momento
+Tocca per riprovare
+Ricerca nel tuo Wi-Fi…
+TV trovate nelle vicinanze: %lld
+Il tuo schermo è sulla TV
+Mostra tutto lo schermo dell’iPhone sulla TV, con audio
+Prima scegli la tua TV
+Poi torna qui e avvia la duplicazione.
+Scegli
+Avvia duplicazione
+Interrompi duplicazione
+Nella finestra che si apre tocca “Avvia trasmissione”. Per interrompere tocca l’indicatore rosso in alto o torna qui.
+Qualità
+Risparmio
+Bilanciata
+Alta
+Audio dalle app
+Timer di spegnimento
+Nascondi le notifiche dalla TV
+Attiva Non disturbare nel Centro di Controllo prima di duplicare, così i messaggi non appaiono sul grande schermo.
+L’immagine sulla TV è 2–4 secondi indietro rispetto al telefono. È normale per la duplicazione via Wi-Fi ed è ottima per foto, video e presentazioni.
+Pronto a duplicare
+Non connesso
+Tocca “Avvia trasmissione”
+Avvio dello streaming…
+Duplicazione attiva
+Qualcosa è andato storto
+TV: %@
+Scegli una TV per iniziare
+Scegli Screen Mirror nell’elenco e avvia.
+La TV mostrerà il tuo schermo tra pochi secondi.
+Apri qualsiasi app. Tutto ciò che è sullo schermo viene mostrato sulla TV.
+No
+%lld min
+%lld h
+Niente in riproduzione
+Scegli brani da File
+Aggiungi brani
+Brani
+Aggiungi file MP3, M4A, WAV o altri file musicali dall’app File. I brani di Apple Music sono protetti e non possono essere inviati.
+Ora sulla TV
+Volume TV
+Il tuo iPhone sul grande schermo
+Duplica lo schermo, mostra foto e riproduci video sulla TV. Gratis, senza pubblicità.
+Stesso Wi-Fi, tutto qui
+Tieni iPhone e TV sullo stesso Wi-Fi. Niente cavi, niente scatole extra.
+Funziona con la tua TV
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast e molte TV Samsung e LG.
+Al prossimo passo iOS chiederà di trovare dispositivi sulla rete. Tocca “Consenti” così l’app potrà vedere la TV.
+Inizia
+Continua
+Salta
+Gli ospiti scansionano questo codice con la fotocamera del telefono
+Devono essere sullo stesso Wi-Fi. Le foto che inviano appaiono sulla TV.
+Mostra automaticamente le nuove foto
+Termina festa
+Gli amici inviano foto dal loro telefono alla tua TV. Nessuna app necessaria: basta scansionare un codice QR.
+Avvia festa
+Anteprima di ciò che mostra la TV
+Scegli foto
+Foto: %lld
+Cambia foto ogni
+Orologio
+Meteo
+Unità
+Il meteo usa una volta la tua posizione approssimativa. Non viene mai salvata né condivisa.
+Interrompi cornice digitale
+Mostra foto sulla TV
+Scegli le foto dalla libreria. Toccane una per mostrarla o avvia una presentazione.
+%lld s
+Casuale
+Ripeti
+Foto %lld di %lld
+Abbinato
+Tocca per abbinare
+Ricerca di Android TV e Google TV…
+Android TV e Google TV
+Funziona con Xiaomi, Sony, TCL, Philips, Hisense e Chromecast con Google TV. La TV deve essere sullo stesso Wi-Fi.
+Inserisci il codice dalla TV
+Su %@ ora è visibile un codice di 6 caratteri.
+Codice
+Abbina
+OK
+Tema
+Colore principale
+Aspetto
+Feedback
+Vibrazione
+Suoni
+Riduci animazioni
+Promemoria Non disturbare
+Risparmio funziona meglio con Wi-Fi lento. Alta è più nitida sulle TV grandi.
+Velocità presentazione
+Full HD
+Qualità foto
+Massima compatibilità
+Converte i video in un formato che ogni TV può riprodurre. L’avvio richiede un po’ più di tempo.
+Connessione
+Riconnetti automaticamente
+Mantieni iPhone attivo
+Condividi statistiche anonime
+Lingua e permessi
+Privacy
+Le statistiche ci aiutano a migliorare l’app. Non includono mai foto, video o schermo.
+Info
+Valuta l’app
+Condividi con gli amici
+Come si usa
+Mostra schermate di benvenuto
+Versione
+Ripristina tutte le impostazioni
+Gratis per sempre. Nessun abbonamento, nessun acquisto, nessuna pubblicità.
+Ripristinare tutte le impostazioni?
+Ripristina
+Scegli un video da riprodurre sulla TV
+Preparazione del video…
+Scegli video
+Scegli un altro video
+Se la TV mostra uno schermo nero o non c’è audio, attiva “Massima compatibilità” in Impostazioni → Video.
+Impossibile avviare lo streaming. Riprova.
+Il timer di spegnimento ha terminato la duplicazione.
+Duplicazione dello schermo interrotta.
+Avvia la duplicazione o trasmetti foto e video con un tocco.
+Tocca per iniziare
+Duplica
+Apri Duplicazione schermo.
+Interrompe ciò che è in riproduzione sulla TV.
+Avvio…
+Apertura…

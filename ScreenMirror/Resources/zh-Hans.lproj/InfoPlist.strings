@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror 会在你的 Wi-Fi 中查找电视，以便在电视上显示你的屏幕、照片和视频。";
+"NSPhotoLibraryUsageDescription" = "选择要在电视上显示的照片和视频。";
+"NSCameraUsageDescription" = "在电视上实时显示相机画面。";
+"NSMicrophoneUsageDescription" = "将麦克风声音与相机画面一起发送到电视。";
+"NSLocationWhenInUseUsageDescription" = "在电子相框上显示本地天气。你的位置只会使用一次，绝不会被保存。";

@@ -1,0 +1,6 @@
+O Screen Mirror procura TVs no seu Wi-Fi para mostrar nelas sua tela, fotos e vídeos.
+Escolha fotos e vídeos para mostrar na TV.
+Mostre sua câmera ao vivo na TV.
+Envie o som do microfone para a TV junto com a câmera.
+Mostra o clima local no porta-retratos. Sua localização é usada uma vez e nunca é salva.
+O Screen Mirror envia sua tela para a TV pelo seu Wi-Fi.

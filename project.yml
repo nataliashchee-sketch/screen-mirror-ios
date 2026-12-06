@@ -63,7 +63,7 @@ targets:
         CFBundleDisplayName: Screen Mirror
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        CFBundleLocalizations: [en, uk]
+        CFBundleLocalizations: [en, uk, de, fr, es, it, pt-BR, pl, tr, ja, ko, zh-Hans]
         NSSupportsLiveActivities: true
         CFBundleURLTypes:
           - CFBundleURLName: com.brightcast.screenmirror

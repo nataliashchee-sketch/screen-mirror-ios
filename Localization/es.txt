@@ -1,0 +1,298 @@
+Detener
+Pausa
+Google Cast
+Smart TV (DLNA)
+El televisor no está conectado.
+El televisor no respondió a tiempo.
+El televisor no pudo abrir el reproductor (%@).
+El televisor no pudo reproducir esto (%@).
+Iniciar duplicado de pantalla
+Abre el duplicado de pantalla para mostrar tu pantalla en el televisor.
+Mostrar fotos en la tele
+Iniciar marco de fotos
+Duplicar pantalla
+Fotos en la tele
+Marco de fotos
+Detener transmisión
+Automático
+Claro
+Oscuro
+Permite el acceso a la cámara en Ajustes para mostrarla en la tele.
+Tu iPhone no está conectado a Wi-Fi.
+Cámara
+El televisor no pudo abrir la transmisión.
+Duplicado de pantalla
+Conéctate primero a un televisor.
+Vídeo
+Pantalla del iPhone
+De %@
+Invitado
+Envía fotos a la tele
+Tu nombre
+Elegir fotos
+¡Enviado! Aparecerán en la tele.
+El televisor rechazó la vinculación (%lld).
+El televisor informó de un error.
+No se pudo crear la clave de seguridad del mando.
+No se pudo conectar con el televisor (%@).
+El código no es correcto. Revisa la pantalla del televisor e inténtalo de nuevo.
+Vincula primero el mando con tu televisor.
+Transmitir
+Guía
+Ajustes
+Buscar o escribir sitio web
+Vídeos de sitios web
+Abre un sitio con un vídeo y dale a reproducir. Cuando se encuentre el vídeo, toca «Ver en la tele». Los vídeos protegidos (por ejemplo, Netflix o YouTube) no se pueden enviar.
+Aún no hay vídeo
+Ver en la tele
+Navegador
+Vídeos en esta página
+Muestra tu cámara en directo en la tele
+Micrófono
+Iniciar cámara
+Cambiar cámara
+Mostrar consejos
+Permitir acceso a la red local
+Screen Mirror lo necesita para encontrar televisores. Abre Ajustes y activa «Red local».
+Abrir Ajustes
+Buscando televisores en tu Wi-Fi…
+Televisores cercanos
+Tu iPhone y el televisor deben estar en la misma red Wi-Fi.
+Desconectar
+¿No encuentras el televisor?
+Elegir televisor
+OK
+Buscar de nuevo
+Documentos y presentaciones
+Muestra PDF, PowerPoint, Word, Excel e imágenes en la tele, página a página. Dibuja en las diapositivas y usa un puntero láser.
+Elegir archivo
+Documentos
+No se pudo abrir este archivo.
+Siguiente
+Mover
+Bolígrafo
+Rotulador
+Láser
+Color
+Borrar dibujo
+Empieza aquí
+Transmite tu contenido
+Ayuda
+Conéctate a tu televisor
+Duplica tu pantalla
+Fotos y presentaciones
+Reproduce vídeos
+Preguntas y respuestas
+Solo 10 segundos
+Toda tu pantalla, con sonido
+Tus recuerdos en pantalla grande
+Con pausa y retroceso
+Soluciones rápidas que siempre ayudan
+Retraso, sonido, privacidad y más
+La misma Wi-Fi
+Conecta tu iPhone a la misma red Wi-Fi que el televisor.
+Enciende el televisor
+Los Smart TV y Chromecast solo aparecen si están encendidos.
+Toca el botón del televisor
+En la pestaña Transmitir, toca «Conectar a un televisor» y elige el tuyo de la lista.
+¡Listo!
+Una marca verde significa que estás conectado. La próxima vez la app se conectará sola.
+Conectar a un televisor
+Elige primero tu televisor.
+Abre Duplicado de pantalla
+Toca la tarjeta grande de Duplicado de pantalla y luego «Empezar a duplicar».
+Iniciar transmisión
+iOS abre una ventana. Asegúrate de que Screen Mirror está seleccionado y toca «Iniciar transmisión».
+Usa cualquier app
+En pocos segundos la tele muestra tu pantalla. Abre cualquier app y se duplicará con sonido.
+Toca el indicador rojo de la parte superior o «Dejar de duplicar» en la app.
+Abre Fotos
+En la pestaña Transmitir, toca Fotos y elige imágenes de tu fototeca.
+Toca para mostrar
+Toca cualquier foto para mostrarla en la tele.
+Presentación
+Toca Presentación. La velocidad, el orden aleatorio y la repetición se cambian en Ajustes.
+Elige un vídeo
+En la pestaña Transmitir, toca Vídeos y elige un vídeo de tu fototeca.
+Contrólalo
+Pausa, retrocede 10 segundos o arrastra la barra a cualquier punto.
+Volumen
+Usa el control de volumen de la app para cambiar el volumen de la tele.
+Cómo usar Screen Mirror
+Pasos cortos y sencillos. En menos de un minuto estarás viendo en pantalla grande.
+La misma Wi-Fi
+Comprueba que el iPhone y la tele usan la misma Wi-Fi. Las redes de invitados y algunos routers impiden que los dispositivos se vean.
+Permite la red local
+Abre Ajustes del iPhone → Screen Mirror y activa «Red local».
+Reinicia el televisor
+Apaga y enciende la tele. Desenchufarla 10 segundos ayuda aún más.
+Chromecast integrado
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL y Chromecast funcionan al instante. En algunos televisores abre una vez la app Chromecast built-in.
+Samsung y LG
+Activa el uso compartido de contenido (DLNA / «Compartir contenido» / «Administrador de conexión») en los ajustes de la tele.
+Desactiva la VPN
+Una VPN en el iPhone puede ocultar la tele. Desactívala mientras transmites.
+Desliza la lista hacia abajo para buscar de nuevo.
+También en tu red: %@
+Abrir Ajustes del iPhone
+¿La app es gratis de verdad?
+Sí. Sin suscripciones, sin compras y sin anuncios.
+¿Por qué la tele va unos segundos por detrás?
+Duplicar por Wi-Fi usa una transmisión de vídeo en directo. Un retraso de 2–4 segundos es normal y no importa para fotos, vídeos y presentaciones.
+No hay sonido en la tele
+Activa «Sonido de las apps» en Duplicado de pantalla. Algunas apps (por ejemplo, de streaming) bloquean la grabación y muestran negro o no tienen sonido.
+¿Verán otros mis notificaciones?
+iOS muestra las notificaciones en la imagen duplicada. Activa No molestar o un modo de concentración antes de duplicar para ocultarlas.
+¿Gasta datos móviles?
+No. Todo va directamente por tu Wi-Fi.
+¿Qué televisores son compatibles?
+Android TV, Google TV y cualquier tele con Chromecast integrado (Xiaomi, Sony, Philips, TCL, Hisense y más), dispositivos Chromecast y muchos televisores Samsung y LG mediante DLNA.
+En la tele
+Fotos
+Imágenes y presentaciones
+Vídeos
+De tu fototeca
+En directo desde el iPhone
+PDF, diapositivas, láser
+Música
+Canciones con portada
+Para momentos especiales
+Modo fiesta
+Los invitados envían por QR
+Mando
+Para Android TV y Google TV
+Reloj y tiempo en la tele
+Screen Mirror
+Conectado
+Conectando con %@…
+Error de conexión
+Conectado · Toca para cambiar
+Un momento
+Toca para reintentar
+Buscando en tu Wi-Fi…
+Televisores cercanos: %lld
+Tu pantalla está en la tele
+Muestra toda la pantalla del iPhone en la tele, con sonido
+Primero, elige tu televisor
+Después vuelve y empieza a duplicar.
+Elegir
+Empezar a duplicar
+Dejar de duplicar
+En la ventana que se abre, toca «Iniciar transmisión». Para detener, toca el indicador rojo de arriba o vuelve aquí.
+Calidad
+Ahorro
+Equilibrada
+Alta
+Sonido de las apps
+Temporizador
+Oculta las notificaciones en la tele
+Activa No molestar en el centro de control antes de duplicar para que los mensajes no aparezcan en la pantalla grande.
+La imagen en la tele va 2–4 segundos por detrás. Es normal al duplicar por Wi-Fi y perfecto para fotos, vídeos y presentaciones.
+Listo para duplicar
+No conectado
+Toca «Iniciar transmisión»
+Iniciando transmisión…
+Duplicado activado
+Algo salió mal
+Tele: %@
+Elige un televisor para empezar
+Elige Screen Mirror en la lista e inicia.
+La tele mostrará tu pantalla en unos segundos.
+Abre cualquier app. Todo lo que hay en tu pantalla se ve en la tele.
+No
+%lld min
+%lld h
+No se reproduce nada
+Elige canciones de Archivos
+Añadir canciones
+Canciones
+Añade archivos MP3, M4A, WAV u otros desde la app Archivos. Las canciones de Apple Music están protegidas y no se pueden enviar.
+Ahora en la tele
+Volumen de la tele
+Tu iPhone en la pantalla grande
+Duplica tu pantalla y muestra fotos y vídeos en tu tele. Gratis y sin anuncios.
+La misma Wi-Fi, nada más
+Mantén el iPhone y la tele en la misma Wi-Fi. Sin cables ni aparatos extra.
+Funciona con tu tele
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast y muchos televisores Samsung y LG.
+En el siguiente paso, iOS pedirá permiso para buscar dispositivos en tu red. Toca «Permitir» para que la app vea tu tele.
+Empezar
+Continuar
+Omitir
+Los invitados escanean este código con la cámara del móvil
+Deben estar en la misma Wi-Fi. Las fotos que envíen aparecerán en la tele.
+Mostrar fotos nuevas automáticamente
+Terminar fiesta
+Tus amigos envían fotos desde sus móviles a tu tele. Sin app: solo escanean un código QR.
+Empezar fiesta
+Vista previa de lo que muestra la tele
+Elegir fotos
+Fotos: %lld
+Cambiar foto cada
+Reloj
+Tiempo
+Unidades
+El tiempo usa una vez tu ubicación aproximada. Nunca se guarda ni se comparte.
+Detener marco de fotos
+Fotos en la tele
+Elige fotos de tu fototeca. Toca una para mostrarla o inicia una presentación.
+%lld s
+Aleatorio
+Repetir
+Foto %lld de %lld
+Vinculado
+Toca para vincular
+Buscando Android TV y Google TV…
+Android TV y Google TV
+Funciona con Xiaomi, Sony, TCL, Philips, Hisense y Chromecast con Google TV. La tele debe estar en la misma Wi-Fi.
+Introduce el código de la tele
+Ahora se muestra un código de 6 caracteres en %@.
+Código
+Vincular
+OK
+Tema
+Color de acento
+Apariencia
+Respuesta
+Vibración
+Sonidos
+Reducir animaciones
+Recordatorio de No molestar
+Ahorro va mejor con Wi-Fi lenta. Alta se ve más nítida en teles grandes.
+Velocidad de la presentación
+Full HD
+Calidad de las fotos
+Máxima compatibilidad
+Convierte los vídeos a un formato que cualquier tele puede reproducir. Tarda un poco más en empezar.
+Conexión
+Reconectar automáticamente
+Mantener el iPhone activo
+Compartir estadísticas anónimas
+Idioma y permisos
+Privacidad
+Las estadísticas nos ayudan a mejorar la app. Nunca incluyen tus fotos, vídeos ni tu pantalla.
+Información
+Valorar la app
+Compartir con amigos
+Cómo se usa
+Mostrar pantallas de bienvenida
+Versión
+Restablecer todos los ajustes
+Gratis para siempre. Sin suscripciones, sin compras, sin anuncios.
+¿Restablecer todos los ajustes?
+Restablecer
+Elige un vídeo para verlo en la tele
+Preparando vídeo…
+Elegir vídeo
+Elegir otro vídeo
+Si la tele muestra la pantalla en negro o no hay sonido, activa «Máxima compatibilidad» en Ajustes → Vídeos.
+No se pudo iniciar la transmisión. Inténtalo de nuevo.
+El temporizador terminó el duplicado de pantalla.
+Duplicado de pantalla detenido.
+Duplica, envía fotos y vídeos a la tele con un toque.
+Toca para empezar
+Duplicar
+Abrir Duplicado de pantalla.
+Detiene lo que se reproduce en la tele.
+Iniciando…
+Abriendo…

@@ -1,0 +1,298 @@
+Zatrzymaj
+Pauza
+Google Cast
+Smart TV (DLNA)
+Telewizor nie jest połączony.
+Telewizor nie odpowiedział na czas.
+Telewizor nie mógł otworzyć odtwarzacza (%@).
+Telewizor nie może tego odtworzyć (%@).
+Rozpocznij dublowanie ekranu
+Otwiera dublowanie ekranu, aby pokazać ekran na telewizorze.
+Pokaż zdjęcia na TV
+Uruchom ramkę na zdjęcia
+Dubluj ekran
+Zdjęcia na TV
+Ramka na zdjęcia
+Zatrzymaj przesyłanie
+Automatyczny
+Jasny
+Ciemny
+Zezwól na dostęp do aparatu w Ustawieniach, aby pokazać go na TV.
+Twój iPhone nie jest połączony z Wi-Fi.
+Aparat
+Telewizor nie mógł otworzyć strumienia.
+Dublowanie ekranu
+Najpierw połącz się z telewizorem.
+Wideo
+Ekran iPhone’a
+Od %@
+Gość
+Wyślij zdjęcia na TV
+Twoje imię
+Wybierz zdjęcia
+Wysłano! Pojawią się na telewizorze.
+Telewizor odrzucił parowanie (%lld).
+Telewizor zgłosił błąd.
+Nie udało się utworzyć klucza bezpieczeństwa pilota.
+Nie można połączyć się z telewizorem (%@).
+Kod jest nieprawidłowy. Sprawdź ekran telewizora i spróbuj ponownie.
+Najpierw sparuj pilota z telewizorem.
+Przesyłaj
+Poradnik
+Ustawienia
+Szukaj lub wpisz adres strony
+Filmy ze stron internetowych
+Otwórz stronę z filmem i naciśnij odtwarzanie. Gdy film zostanie znaleziony, stuknij „Odtwórz na TV”. Filmów chronionych przez stronę (np. Netflix lub YouTube) nie można wysłać.
+Brak filmów
+Odtwórz na TV
+Przeglądarka
+Filmy na tej stronie
+Pokaż obraz z aparatu na żywo na TV
+Mikrofon
+Uruchom aparat
+Przełącz aparat
+Pokaż wskazówki
+Zezwól na dostęp do sieci lokalnej
+Screen Mirror potrzebuje go do znajdowania telewizorów. Otwórz Ustawienia i włącz Sieć lokalną.
+Otwórz Ustawienia
+Szukanie telewizorów w Twojej sieci Wi-Fi…
+Telewizory w pobliżu
+iPhone i telewizor muszą być w tej samej sieci Wi-Fi.
+Rozłącz
+Nie znaleziono TV?
+Wybierz TV
+Gotowe
+Szukaj ponownie
+Dokumenty i prezentacje
+Pokazuj pliki PDF, PowerPoint, Word, Excel i obrazy na TV, strona po stronie. Rysuj na slajdach i używaj wskaźnika laserowego.
+Wybierz plik
+Dokumenty
+Nie można otworzyć tego pliku.
+Dalej
+Przesuń
+Pióro
+Zakreślacz
+Laser
+Kolor
+Wyczyść rysunek
+Zacznij tutaj
+Przesyłaj swoje multimedia
+Pomoc
+Połącz się z telewizorem
+Dubluj swój ekran
+Zdjęcia i pokazy slajdów
+Odtwarzaj filmy
+Pytania i odpowiedzi
+Zajmuje 10 sekund
+Cały ekran, z dźwiękiem
+Wspomnienia na dużym ekranie
+Z pauzą i przewijaniem
+Szybkie rozwiązania, które zawsze pomagają
+Opóźnienie, dźwięk, prywatność i więcej
+Połącz z tym samym Wi-Fi
+Połącz iPhone’a z tą samą siecią Wi-Fi co telewizor.
+Włącz telewizor
+Smart TV i Chromecast są wykrywane tylko wtedy, gdy są włączone.
+Stuknij przycisk TV
+Na karcie Przesyłaj stuknij „Połącz z telewizorem” i wybierz swój telewizor z listy.
+Gotowe!
+Zielony znacznik oznacza połączenie. Następnym razem aplikacja połączy się sama.
+Połącz z telewizorem
+Najpierw wybierz telewizor.
+Otwórz Dublowanie ekranu
+Stuknij dużą kartę Dublowanie ekranu, a potem „Rozpocznij dublowanie”.
+Rozpocznij transmisję
+iOS otworzy okno. Upewnij się, że wybrano Screen Mirror, i stuknij „Rozpocznij transmisję”.
+Używaj dowolnej aplikacji
+Po kilku sekundach telewizor pokaże Twój ekran. Otwórz dowolną aplikację: jest dublowana z dźwiękiem.
+Stuknij czerwony wskaźnik u góry ekranu lub „Zatrzymaj dublowanie” w aplikacji.
+Otwórz Zdjęcia
+Na karcie Przesyłaj stuknij Zdjęcia i wybierz zdjęcia z biblioteki.
+Stuknij, aby pokazać
+Stuknij dowolne zdjęcie, aby pokazać je na TV.
+Pokaz slajdów
+Stuknij Pokaz slajdów. Szybkość, losową kolejność i powtarzanie zmienisz w Ustawieniach.
+Wybierz film
+Na karcie Przesyłaj stuknij Filmy i wybierz film z biblioteki.
+Steruj nim
+Wstrzymaj, cofnij o 10 sekund lub przeciągnij suwak, aby przeskoczyć w dowolne miejsce.
+Głośność
+Użyj suwaka głośności w aplikacji, aby zmienić głośność telewizora.
+Jak używać Screen Mirror
+Krótkie, proste kroki. W mniej niż minutę będziesz oglądać na dużym ekranie.
+To samo Wi-Fi
+Sprawdź, czy iPhone i telewizor są w tej samej sieci Wi-Fi. Sieci dla gości i niektóre routery blokują widoczność urządzeń.
+Zezwól na sieć lokalną
+Otwórz Ustawienia iPhone’a → Screen Mirror i włącz Sieć lokalną.
+Uruchom ponownie TV
+Wyłącz i włącz telewizor. Odłączenie go od zasilania na 10 sekund pomaga jeszcze bardziej.
+Wbudowany Chromecast
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL i Chromecast działają od razu. Na niektórych telewizorach otwórz raz aplikację Chromecast built-in.
+Samsung i LG
+Włącz udostępnianie multimediów w telewizorze (DLNA / „Udostępnianie treści” / „Menedżer połączeń urządzeń”) w ustawieniach TV.
+Wyłącz VPN
+VPN na iPhonie może ukryć telewizor. Wyłącz go podczas przesyłania.
+Przeciągnij listę telewizorów w dół, aby szukać ponownie.
+Widoczne także w Twojej sieci: %@
+Otwórz Ustawienia iPhone’a
+Czy aplikacja jest naprawdę darmowa?
+Tak. Bez subskrypcji, bez zakupów i bez reklam.
+Dlaczego obraz na TV jest opóźniony o kilka sekund?
+Dublowanie przez Wi-Fi to strumień wideo na żywo. Opóźnienie 2–4 sekund jest normalne i nie przeszkadza przy zdjęciach, filmach i prezentacjach.
+Brak dźwięku na telewizorze
+Włącz „Dźwięk z aplikacji” w Dublowaniu ekranu. Niektóre aplikacje (np. serwisy streamingowe) blokują nagrywanie ekranu, więc pokazują czarny obraz lub nie mają dźwięku.
+Czy inni zobaczą moje powiadomienia?
+iOS pokazuje powiadomienia na dublowanym obrazie. Włącz Nie przeszkadzać lub tryb skupienia przed dublowaniem, aby je ukryć.
+Czy aplikacja używa danych komórkowych?
+Nie. Wszystko idzie bezpośrednio przez domowe Wi-Fi.
+Jakie telewizory są obsługiwane?
+Android TV, Google TV i każdy telewizor z wbudowanym Chromecastem (Xiaomi, Sony, Philips, TCL, Hisense i inne), przystawki Chromecast oraz wiele telewizorów Samsung i LG przez DLNA.
+Przesyłaj na TV
+Zdjęcia
+Obrazy i pokazy slajdów
+Filmy
+Z Twojej galerii
+Na żywo z iPhone’a
+PDF, slajdy, wskaźnik laserowy
+Muzyka
+Utwory z okładkami
+Na wyjątkowe chwile
+Tryb imprezy
+Goście wysyłają zdjęcia przez kod QR
+Pilot
+Do Android TV i Google TV
+Zegar i pogoda na TV
+Screen Mirror
+Połączono
+Łączenie z %@…
+Nie udało się połączyć
+Połączono · Stuknij, aby zmienić
+Chwileczkę
+Stuknij, aby spróbować ponownie
+Szukanie w Twojej sieci Wi-Fi…
+Znalezione telewizory w pobliżu: %lld
+Twój ekran jest na telewizorze
+Pokaż cały ekran iPhone’a na TV, z dźwiękiem
+Najpierw wybierz telewizor
+Potem wróć tutaj i rozpocznij dublowanie.
+Wybierz
+Rozpocznij dublowanie
+Zatrzymaj dublowanie
+W oknie, które się otworzy, stuknij „Rozpocznij transmisję”. Aby zatrzymać, stuknij czerwony wskaźnik u góry ekranu lub wróć tutaj.
+Jakość
+Oszczędna
+Zrównoważona
+Wysoka
+Dźwięk z aplikacji
+Wyłącznik czasowy
+Ukryj powiadomienia przed TV
+Włącz Nie przeszkadzać w Centrum sterowania przed dublowaniem, aby wiadomości nie pojawiały się na dużym ekranie.
+Obraz na telewizorze jest 2–4 sekundy za telefonem. To normalne przy dublowaniu przez Wi-Fi i świetnie sprawdza się przy zdjęciach, filmach i prezentacjach.
+Gotowe do dublowania
+Brak połączenia
+Stuknij „Rozpocznij transmisję”
+Uruchamianie strumienia…
+Dublowanie włączone
+Coś poszło nie tak
+TV: %@
+Wybierz telewizor, aby zacząć
+Wybierz Screen Mirror z listy i rozpocznij.
+Telewizor pokaże Twój ekran za kilka sekund.
+Otwórz dowolną aplikację. Wszystko na ekranie jest pokazywane na TV.
+Wył.
+%lld min
+%lld godz.
+Nic nie jest odtwarzane
+Wybierz utwory z Plików
+Dodaj utwory
+Utwory
+Dodaj pliki MP3, M4A, WAV lub inne pliki muzyczne z aplikacji Pliki. Utwory z Apple Music są chronione i nie można ich wysłać.
+Teraz na TV
+Głośność TV
+Twój iPhone na dużym ekranie
+Dubluj ekran, pokazuj zdjęcia i odtwarzaj filmy na telewizorze. Za darmo, bez reklam.
+To samo Wi-Fi, to wszystko
+Trzymaj iPhone’a i telewizor w tej samej sieci Wi-Fi. Bez kabli i dodatkowych urządzeń.
+Działa z Twoim telewizorem
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast oraz wiele telewizorów Samsung i LG.
+W następnym kroku iOS zapyta o wyszukiwanie urządzeń w sieci. Stuknij „Pozwól”, aby aplikacja widziała Twój telewizor.
+Zaczynajmy
+Dalej
+Pomiń
+Goście skanują ten kod aparatem telefonu
+Muszą być w tej samej sieci Wi-Fi. Wysłane zdjęcia pojawią się na TV.
+Automatycznie pokazuj nowe zdjęcia
+Zakończ imprezę
+Znajomi wysyłają zdjęcia z telefonów na Twój telewizor. Bez aplikacji: wystarczy zeskanować kod QR.
+Rozpocznij imprezę
+Podgląd tego, co pokazuje TV
+Wybierz zdjęcia
+Zdjęcia: %lld
+Zmieniaj zdjęcie co
+Zegar
+Pogoda
+Jednostki
+Pogoda używa jednorazowo Twojej przybliżonej lokalizacji. Nigdy nie jest zapisywana ani udostępniana.
+Zatrzymaj ramkę na zdjęcia
+Pokaż zdjęcia na TV
+Wybierz zdjęcia z biblioteki. Stuknij jedno, aby je pokazać, lub uruchom pokaz slajdów.
+%lld s
+Losowo
+Powtarzaj
+Zdjęcie %lld z %lld
+Sparowano
+Stuknij, aby sparować
+Szukanie Android TV i Google TV…
+Android TV i Google TV
+Działa z Xiaomi, Sony, TCL, Philips, Hisense i Chromecast z Google TV. Telewizor musi być w tej samej sieci Wi-Fi.
+Wpisz kod z telewizora
+Na %@ jest teraz widoczny 6-znakowy kod.
+Kod
+Sparuj
+OK
+Motyw
+Kolor akcentu
+Wygląd
+Reakcje
+Wibracje
+Dźwięki
+Ogranicz animacje
+Przypomnienie o Nie przeszkadzać
+Oszczędna działa najlepiej przy wolnym Wi-Fi. Wysoka wygląda ostrzej na dużych telewizorach.
+Szybkość pokazu slajdów
+Full HD
+Jakość zdjęć
+Maksymalna zgodność
+Konwertuje filmy do formatu, który odtworzy każdy telewizor. Start trwa trochę dłużej.
+Połączenie
+Łącz ponownie automatycznie
+Nie usypiaj iPhone’a
+Udostępniaj anonimowe statystyki
+Język i uprawnienia
+Prywatność
+Statystyki pomagają nam ulepszać aplikację. Nigdy nie zawierają Twoich zdjęć, filmów ani ekranu.
+Informacje
+Oceń aplikację
+Poleć znajomym
+Jak używać
+Pokaż ekrany powitalne
+Wersja
+Resetuj wszystkie ustawienia
+Darmowa na zawsze. Bez subskrypcji, zakupów i reklam.
+Zresetować wszystkie ustawienia?
+Resetuj
+Wybierz film, aby odtworzyć go na TV
+Przygotowywanie filmu…
+Wybierz film
+Wybierz inny film
+Jeśli telewizor pokazuje czarny ekran lub nie ma dźwięku, włącz „Maksymalna zgodność” w Ustawienia → Filmy.
+Nie udało się uruchomić strumienia. Spróbuj ponownie.
+Wyłącznik czasowy zakończył dublowanie ekranu.
+Dublowanie ekranu zatrzymane.
+Rozpocznij dublowanie lub przesyłaj zdjęcia i filmy jednym stuknięciem.
+Stuknij, aby zacząć
+Dubluj
+Otwórz Dublowanie ekranu.
+Zatrzymuje to, co jest odtwarzane na TV.
+Uruchamianie…
+Otwieranie…

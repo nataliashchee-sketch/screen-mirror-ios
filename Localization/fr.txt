@@ -1,0 +1,298 @@
+Arrêter
+Pause
+Google Cast
+Smart TV (DLNA)
+Le téléviseur n’est pas connecté.
+Le téléviseur n’a pas répondu à temps.
+Le téléviseur n’a pas pu ouvrir le lecteur (%@).
+Le téléviseur n’a pas pu lire ce contenu (%@).
+Lancer la recopie de l’écran
+Ouvre la recopie de l’écran pour afficher votre écran sur le téléviseur.
+Afficher des photos sur la TV
+Lancer le cadre photo
+Recopier l’écran
+Photos sur la TV
+Cadre photo
+Arrêter la diffusion
+Automatique
+Clair
+Sombre
+Autorisez l’accès à l’appareil photo dans Réglages pour l’afficher sur la TV.
+Votre iPhone n’est pas connecté au Wi-Fi.
+Caméra
+Le téléviseur n’a pas pu ouvrir le flux.
+Recopie de l’écran
+Connectez-vous d’abord à un téléviseur.
+Vidéo
+Écran de l’iPhone
+De %@
+Invité
+Envoyez des photos sur la TV
+Votre prénom
+Choisir des photos
+Envoyé ! Elles vont apparaître sur la TV.
+Le téléviseur a refusé l’association (%lld).
+Le téléviseur a signalé une erreur.
+Impossible de créer la clé de sécurité de la télécommande.
+Impossible de joindre le téléviseur (%@).
+Le code est incorrect. Vérifiez l’écran du téléviseur et réessayez.
+Associez d’abord la télécommande à votre téléviseur.
+Diffuser
+Guide
+Réglages
+Rechercher ou saisir un site
+Vidéos de sites web
+Ouvrez un site avec une vidéo et lancez la lecture. Quand la vidéo est trouvée, touchez « Lire sur la TV ». Les vidéos protégées (par exemple Netflix ou YouTube) ne peuvent pas être envoyées.
+Pas encore de vidéo
+Lire sur la TV
+Navigateur
+Vidéos de cette page
+Affichez votre caméra en direct sur la TV
+Micro
+Lancer la caméra
+Changer de caméra
+Afficher les astuces
+Autoriser l’accès au réseau local
+Screen Mirror en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».
+Ouvrir Réglages
+Recherche de téléviseurs sur votre Wi-Fi…
+Téléviseurs à proximité
+Votre iPhone et le téléviseur doivent être sur le même réseau Wi-Fi.
+Déconnecter
+Téléviseur introuvable ?
+Choisir un téléviseur
+OK
+Rechercher à nouveau
+Documents et présentations
+Affichez des PDF, PowerPoint, Word, Excel et images sur la TV, page par page. Dessinez sur les diapos et utilisez un pointeur laser.
+Choisir un fichier
+Documents
+Impossible d’ouvrir ce fichier.
+Suivant
+Déplacer
+Stylo
+Surligneur
+Laser
+Couleur
+Effacer le dessin
+Commencez ici
+Diffusez vos contenus
+Aide
+Se connecter au téléviseur
+Recopier votre écran
+Photos et diaporamas
+Lire des vidéos
+Questions et réponses
+10 secondes suffisent
+Tout votre écran, avec le son
+Vos souvenirs sur grand écran
+Avec pause et retour
+Solutions rapides qui marchent toujours
+Délai, son, confidentialité et plus
+Même réseau Wi-Fi
+Connectez votre iPhone au même Wi-Fi que votre téléviseur.
+Allumez le téléviseur
+Les Smart TV et Chromecast ne sont trouvés que s’ils sont allumés.
+Touchez le bouton TV
+Dans l’onglet Diffuser, touchez « Se connecter à un téléviseur » et choisissez-le dans la liste.
+C’est fait !
+Une coche verte indique que vous êtes connecté. La prochaine fois, l’app se connecte toute seule.
+Se connecter à un téléviseur
+Choisissez d’abord votre téléviseur.
+Ouvrez la recopie de l’écran
+Touchez la grande carte Recopie de l’écran, puis « Lancer la recopie ».
+Commencer la diffusion
+iOS ouvre une fenêtre. Vérifiez que Screen Mirror est sélectionné et touchez « Commencer la diffusion ».
+Utilisez n’importe quelle app
+En quelques secondes, la TV affiche votre écran. Ouvrez n’importe quelle app, elle est recopiée avec le son.
+Touchez l’indicateur rouge en haut de l’écran ou « Arrêter la recopie » dans l’app.
+Ouvrez Photos
+Dans l’onglet Diffuser, touchez Photos et choisissez des images de votre photothèque.
+Touchez pour afficher
+Touchez une photo pour l’afficher sur la TV.
+Diaporama
+Touchez Diaporama. Vitesse, ordre aléatoire et répétition se règlent dans Réglages.
+Choisissez une vidéo
+Dans l’onglet Diffuser, touchez Vidéos et choisissez une vidéo de votre photothèque.
+Contrôlez-la
+Mettez en pause, reculez de 10 secondes ou faites glisser le curseur n’importe où.
+Volume
+Utilisez le curseur de volume de l’app pour régler le son de la TV.
+Comment utiliser Screen Mirror
+Des étapes courtes et simples. Vous regarderez sur grand écran en moins d’une minute.
+Même réseau Wi-Fi
+Vérifiez que l’iPhone et la TV utilisent le même Wi-Fi. Les réseaux invités et certains routeurs empêchent les appareils de se voir.
+Autorisez le réseau local
+Ouvrez Réglages de l’iPhone → Screen Mirror et activez « Réseau local ».
+Redémarrez le téléviseur
+Éteignez puis rallumez la TV. La débrancher 10 secondes aide encore plus.
+Chromecast intégré
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL et Chromecast fonctionnent immédiatement. Sur certaines TV, ouvrez une fois l’app Chromecast built-in.
+Samsung et LG
+Activez le partage de médias (DLNA / « Partage de contenu » / « Gestionnaire de connexion ») dans les réglages de la TV.
+Désactivez le VPN
+Un VPN sur l’iPhone peut masquer la TV. Désactivez-le pendant la diffusion.
+Tirez la liste vers le bas pour rechercher à nouveau.
+Également sur votre réseau : %@
+Ouvrir les Réglages de l’iPhone
+L’app est-elle vraiment gratuite ?
+Oui. Pas d’abonnement, pas d’achat et pas de publicité.
+Pourquoi la TV a-t-elle quelques secondes de retard ?
+La recopie via Wi-Fi utilise un flux vidéo en direct. Un délai de 2 à 4 secondes est normal et ne gêne pas pour les photos, vidéos et présentations.
+Pas de son sur la TV
+Activez « Son des apps » dans Recopie de l’écran. Certaines apps (par exemple de streaming) bloquent l’enregistrement et affichent du noir ou jouent sans son.
+Les autres verront-ils mes notifications ?
+iOS affiche les notifications dans l’image recopiée. Activez Ne pas déranger ou un mode de concentration avant de recopier pour les masquer.
+Est-ce que ça consomme des données mobiles ?
+Non. Tout passe directement par votre Wi-Fi.
+Quels téléviseurs sont compatibles ?
+Android TV, Google TV et toutes les TV avec Chromecast intégré (Xiaomi, Sony, Philips, TCL, Hisense et autres), les clés Chromecast, ainsi que de nombreuses TV Samsung et LG via DLNA.
+Sur la TV
+Photos
+Images et diaporamas
+Vidéos
+De votre photothèque
+En direct de l’iPhone
+PDF, diapos, pointeur laser
+Musique
+Morceaux avec pochette
+Pour les moments spéciaux
+Mode fête
+Les invités envoient par QR
+Télécommande
+Pour Android TV et Google TV
+Horloge et météo sur la TV
+Screen Mirror
+Connecté
+Connexion à %@…
+Échec de la connexion
+Connecté · Toucher pour changer
+Un instant
+Touchez pour réessayer
+Recherche sur votre Wi-Fi…
+Téléviseurs à proximité : %lld
+Votre écran est sur la TV
+Affichez tout l’écran de l’iPhone sur la TV, avec le son
+Choisissez d’abord votre téléviseur
+Revenez ensuite pour lancer la recopie.
+Choisir
+Lancer la recopie
+Arrêter la recopie
+Dans la fenêtre qui s’ouvre, touchez « Commencer la diffusion ». Pour arrêter, touchez l’indicateur rouge en haut de l’écran ou revenez ici.
+Qualité
+Économie
+Équilibrée
+Élevée
+Son des apps
+Minuterie de veille
+Masquez les notifications à la TV
+Activez Ne pas déranger dans le centre de contrôle avant la recopie pour éviter l’affichage des messages sur grand écran.
+L’image sur la TV a 2 à 4 secondes de retard. C’est normal en Wi-Fi et parfait pour les photos, vidéos et présentations.
+Prêt pour la recopie
+Non connecté
+Touchez « Commencer la diffusion »
+Démarrage du flux…
+La recopie est activée
+Une erreur s’est produite
+TV : %@
+Choisissez un téléviseur pour commencer
+Choisissez Screen Mirror dans la liste et lancez.
+La TV affichera votre écran dans quelques secondes.
+Ouvrez n’importe quelle app. Tout votre écran s’affiche sur la TV.
+Désactivée
+%lld min
+%lld h
+Aucune lecture
+Choisissez des morceaux dans Fichiers
+Ajouter des morceaux
+Morceaux
+Ajoutez des fichiers MP3, M4A, WAV ou autres depuis l’app Fichiers. Les morceaux d’Apple Music sont protégés et ne peuvent pas être envoyés.
+En cours sur la TV
+Volume de la TV
+Votre iPhone sur grand écran
+Recopiez votre écran, affichez photos et vidéos sur votre TV. Gratuit, sans publicité.
+Même Wi-Fi, c’est tout
+Gardez l’iPhone et la TV sur le même Wi-Fi. Sans câble ni boîtier.
+Compatible avec votre TV
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast et de nombreuses TV Samsung et LG.
+À l’étape suivante, iOS demande l’autorisation de trouver des appareils sur votre réseau. Touchez « Autoriser » pour que l’app voie votre TV.
+Commencer
+Continuer
+Passer
+Les invités scannent ce code avec l’appareil photo
+Ils doivent être sur le même Wi-Fi. Leurs photos apparaissent sur la TV.
+Afficher les nouvelles photos automatiquement
+Terminer la fête
+Vos amis envoient des photos depuis leur téléphone vers votre TV. Sans app : il suffit de scanner un QR code.
+Lancer la fête
+Aperçu de ce que la TV affiche
+Choisir des photos
+Photos : %lld
+Changer de photo toutes les
+Horloge
+Météo
+Unités
+La météo utilise une fois votre position approximative. Elle n’est jamais enregistrée ni partagée.
+Arrêter le cadre photo
+Photos sur la TV
+Choisissez des photos dans votre photothèque. Touchez-en une pour l’afficher ou lancez un diaporama.
+%lld s
+Aléatoire
+Répéter
+Photo %lld sur %lld
+Associé
+Toucher pour associer
+Recherche d’Android TV et Google TV…
+Android TV et Google TV
+Compatible avec Xiaomi, Sony, TCL, Philips, Hisense et Chromecast avec Google TV. La TV doit être sur le même Wi-Fi.
+Saisissez le code affiché sur la TV
+Un code à 6 caractères s’affiche maintenant sur %@.
+Code
+Associer
+OK
+Thème
+Couleur d’accent
+Apparence
+Retour
+Vibrations
+Sons
+Réduire les animations
+Rappel Ne pas déranger
+Économie convient au Wi-Fi lent. Élevée est plus nette sur les grandes TV.
+Vitesse du diaporama
+Full HD
+Qualité des photos
+Compatibilité maximale
+Convertit les vidéos dans un format lisible par toutes les TV. Le démarrage est un peu plus long.
+Connexion
+Reconnexion automatique
+Garder l’iPhone éveillé
+Partager des statistiques anonymes
+Langue et autorisations
+Confidentialité
+Les statistiques nous aident à améliorer l’app. Elles ne contiennent jamais vos photos, vidéos ou votre écran.
+À propos
+Noter l’app
+Partager avec des amis
+Mode d’emploi
+Afficher les écrans d’accueil
+Version
+Réinitialiser tous les réglages
+Gratuit pour toujours. Sans abonnement, sans achat, sans publicité.
+Réinitialiser tous les réglages ?
+Réinitialiser
+Choisissez une vidéo à lire sur la TV
+Préparation de la vidéo…
+Choisir une vidéo
+Choisir une autre vidéo
+Si la TV affiche un écran noir ou n’a pas de son, activez « Compatibilité maximale » dans Réglages → Vidéos.
+Impossible de démarrer le flux. Veuillez réessayer.
+La minuterie de veille a arrêté la recopie.
+Recopie de l’écran arrêtée.
+Recopie, photos et vidéos sur la TV en un geste.
+Touchez pour démarrer
+Recopier
+Ouvrir la recopie de l’écran.
+Arrête ce qui est lu sur la TV.
+Démarrage…
+Ouverture…

@@ -1,0 +1,6 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror busca televisores en tu red Wi-Fi para mostrar en ellos tu pantalla, fotos y vídeos.";
+"NSPhotoLibraryUsageDescription" = "Elige fotos y vídeos para mostrarlos en tu tele.";
+"NSCameraUsageDescription" = "Muestra tu cámara en directo en la tele.";
+"NSMicrophoneUsageDescription" = "Envía el sonido del micrófono a la tele junto con la cámara.";
+"NSLocationWhenInUseUsageDescription" = "Muestra el tiempo local en el marco de fotos. Tu ubicación se usa una vez y nunca se guarda.";
