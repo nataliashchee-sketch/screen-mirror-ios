@@ -54,6 +54,30 @@ final class AppUITests: XCTestCase {
         XCTAssertTrue(app.buttons["button.chooseVideo"].waitForExistence(timeout: 5))
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
+        // More features
+        for (tile, element) in [("tile.camera", "button.camera"), ("tile.documents", "button.chooseDocument"),
+                                ("tile.music", "button.addSongs"), ("tile.party", "button.party"),
+                                ("tile.frame", "button.frame")] {
+            let button = app.buttons[tile]
+            var tries = 0
+            while !button.isHittable && tries < 4 { app.swipeUp(); tries += 1 }
+            require(button, in: app)
+            button.tap()
+            require(app.buttons[element], in: app)
+            app.navigationBars.buttons.element(boundBy: 0).tap()
+        }
+        let remoteTile = app.buttons["tile.remote"]
+        require(remoteTile, in: app)
+        remoteTile.tap()
+        XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 5))
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+        let browserTile = app.buttons["tile.browser"]
+        var up = 0
+        while !browserTile.isHittable && up < 4 { app.swipeDown(); up += 1 }
+        browserTile.tap()
+        XCTAssertTrue(app.textFields.firstMatch.waitForExistence(timeout: 5))
+        app.navigationBars.buttons.element(boundBy: 0).tap()
+
         // Tabs
         app.tabBars.buttons.element(boundBy: 1).tap()
         XCTAssertTrue(app.navigationBars.element(boundBy: 0).waitForExistence(timeout: 5))

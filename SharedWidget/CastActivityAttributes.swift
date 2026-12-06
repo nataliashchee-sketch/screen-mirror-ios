@@ -33,7 +33,7 @@ struct StopCastingIntent: LiveActivityIntent {
 }
 
 enum DeepLink: String, CaseIterable {
-    case mirror, photos, videos, camera, documents, music, browser, party, frame
+    case mirror, photos, videos, camera, documents, music, browser, party, frame, remote
 
     var url: URL { URL(string: "screenmirror://\(rawValue)")! }
 }

@@ -69,6 +69,10 @@ struct HomeView: View {
                             FeatureTile(title: "Party Mode", subtitle: "Guests send photos by QR", systemName: "party.popper.fill", color: .purple)
                         }
                         .accessibilityIdentifier("tile.party")
+                        NavigationLink { RemoteView() } label: {
+                            FeatureTile(title: "Remote", subtitle: "For Android TV and Google TV", systemName: "appletvremote.gen4.fill", color: .mint)
+                        }
+                        .accessibilityIdentifier("tile.remote")
                         NavigationLink { PhotoFrameView() } label: {
                             FeatureTile(title: "Photo Frame", subtitle: "Clock and weather on TV", systemName: "photo.artframe", color: .green)
                         }
@@ -124,6 +128,7 @@ struct HomeView: View {
         case .browser: BrowserCastView()
         case .party: PartyModeView()
         case .frame: PhotoFrameView()
+        case .remote: RemoteView()
         }
     }
 }
