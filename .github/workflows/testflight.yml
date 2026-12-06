@@ -56,11 +56,12 @@ jobs:
           brew install xcodegen
           xcodegen generate
 
+      # The archive is signed "ad hoc" here (no device or profile needed).
+      # The next step re-signs everything with an App Store distribution
+      # certificate that Apple manages in the cloud, using the API key.
       - name: Build the app archive
         env:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
-          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
         run: |
           set -o pipefail
           xcodebuild archive \
@@ -71,11 +72,10 @@ jobs:
             -archivePath "$RUNNER_TEMP/ScreenMirror.xcarchive" \
             DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
             CURRENT_PROJECT_VERSION=${{ github.run_number }} \
-            CODE_SIGN_STYLE=Automatic \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$ASC_KEY_PATH" \
-            -authenticationKeyID "$ASC_KEY_ID" \
-            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="-" \
+            AD_HOC_CODE_SIGNING_ALLOWED=YES \
+            PROVISIONING_PROFILE_SPECIFIER="" \
             | tee archive.log
 
       - name: Sign and upload to TestFlight
