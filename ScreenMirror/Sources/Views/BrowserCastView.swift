@@ -88,7 +88,7 @@ struct BrowserCastView: View {
         let title = model.title.isEmpty ? (url.host() ?? String(localized: "Video")) : model.title
         let media = CastMedia(url: url, contentType: isHLS ? "application/x-mpegURL" : "video/mp4", title: title)
         if await cast.cast(media, as: .web(title)) {
-            model.webView?.evaluateJavaScript("document.querySelectorAll('video').forEach(v=>v.pause())")
+            _ = try? await model.webView?.evaluateJavaScript("document.querySelectorAll('video').forEach(v=>v.pause())")
             AppAnalytics.log("web_video_cast")
         }
     }

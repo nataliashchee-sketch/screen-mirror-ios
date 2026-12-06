@@ -24,8 +24,10 @@ targets:
       - path: ScreenMirror/Sources
       - path: ScreenMirror/Resources
       - path: Shared
+      - path: SharedWidget
     dependencies:
       - target: BroadcastExtension
+      - target: Widgets
       - package: Firebase
         product: FirebaseAnalyticsCore
       - package: Firebase
@@ -62,6 +64,10 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleLocalizations: [en, uk]
+        NSSupportsLiveActivities: true
+        CFBundleURLTypes:
+          - CFBundleURLName: com.brightcast.screenmirror
+            CFBundleURLSchemes: [screenmirror]
         CFBundleAllowMixedLocalizations: true
         UILaunchScreen:
           UIColorName: AccentColor
@@ -113,6 +119,29 @@ targets:
           NSExtensionPointIdentifier: com.apple.broadcast-services-upload
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).SampleHandler
           RPBroadcastProcessMode: RPBroadcastProcessModeSampleBuffer
+  Widgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Widgets
+      - path: SharedWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.brightcast.screenmirror.widgets
+        PRODUCT_NAME: Widgets
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+        SKIP_INSTALL: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: ""
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Screen Mirror
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
   ScreenMirrorTests:
     type: bundle.unit-test
     platform: iOS
@@ -144,6 +173,7 @@ schemes:
       targets:
         ScreenMirror: all
         BroadcastExtension: all
+        Widgets: all
     test:
       config: Debug
       gatherCoverageData: false

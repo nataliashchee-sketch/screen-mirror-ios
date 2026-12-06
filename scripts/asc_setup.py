@@ -49,7 +49,7 @@ def call(method, path, body=None):
 def main():
     bundle_id = os.environ["BUNDLE_ID"]
     for extra in os.environ.get("EXTRA_BUNDLE_IDS", "").split():
-        ensure_bundle_id(extra, "Screen Mirror Broadcast")
+        ensure_bundle_id(extra, "Screen Mirror " + extra.rsplit(".", 1)[-1].capitalize())
     ensure_bundle_id(bundle_id, "Screen Mirror")
     q = urllib.parse.quote(bundle_id)
 

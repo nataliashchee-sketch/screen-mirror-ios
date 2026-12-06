@@ -29,7 +29,9 @@ final class CastManager {
     private(set) var device: TVDevice?
     private(set) var connection: ConnectionState = .disconnected
     private(set) var playback = PlaybackStatus()
-    private(set) var activity: Activity = .none
+    private(set) var activity: Activity = .none {
+        didSet { if activity != oldValue { refreshLiveActivity() } }
+    }
     private(set) var lastError: String?
     private(set) var sleepTimerEnd: Date?
 
@@ -39,6 +41,29 @@ final class CastManager {
     private var lastMedia: CastMedia?
 
     var isConnected: Bool { connection == .connected }
+
+    init() {
+        CastIntentBridge.stopCasting = { [weak self] in
+            Task { @MainActor in self?.stopCasting() }
+        }
+    }
+
+    private func refreshLiveActivity() {
+        let title: String?
+        let symbol: String
+        switch activity {
+        case .none: title = nil; symbol = "tv"
+        case .mirroring: title = String(localized: "Screen Mirroring"); symbol = "rectangle.on.rectangle"
+        case .photo(let name): title = name; symbol = "photo"
+        case .video(let name): title = name; symbol = "play.rectangle.fill"
+        case .audio(let name): title = name; symbol = "music.note"
+        case .document(let name): title = name; symbol = "doc.richtext"
+        case .camera: title = String(localized: "Camera"); symbol = "camera.fill"
+        case .web(let name): title = name; symbol = "safari"
+        case .frame: title = String(localized: "Photo Frame"); symbol = "photo.artframe"
+        }
+        LiveActivityController.update(deviceName: title == nil ? nil : device?.name, title: title, symbol: symbol, isPlaying: true)
+    }
 
     // MARK: Devices
 

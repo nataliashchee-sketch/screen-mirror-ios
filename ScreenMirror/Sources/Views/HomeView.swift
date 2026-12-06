@@ -3,12 +3,14 @@ import SwiftUI
 struct HomeView: View {
     @Environment(CastManager.self) private var cast
     @Environment(AppSettings.self) private var settings
+    @Environment(Router.self) private var router
     @State private var showDevices = false
+    @State private var path: [DeepLink] = []
 
     private let columns = [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)]
 
     var body: some View {
-        NavigationStack {
+        NavigationStack(path: $path) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 20) {
                     ConnectionCard(showDevices: $showDevices)
@@ -96,6 +98,32 @@ struct HomeView: View {
             .sheet(isPresented: $showDevices) {
                 DevicePickerView()
             }
+            .navigationDestination(for: DeepLink.self) { link in
+                HomeView.destination(for: link)
+            }
+            .onChange(of: router.pending) { _, link in openPending(link) }
+            .onAppear { openPending(router.pending) }
+        }
+    }
+
+    private func openPending(_ link: DeepLink?) {
+        guard let link else { return }
+        router.pending = nil
+        path = [link]
+    }
+
+    @ViewBuilder
+    static func destination(for link: DeepLink) -> some View {
+        switch link {
+        case .mirror: MirrorView()
+        case .photos: PhotosCastView()
+        case .videos: VideoCastView()
+        case .camera: CameraCastView()
+        case .documents: DocumentsCastView()
+        case .music: MusicCastView()
+        case .browser: BrowserCastView()
+        case .party: PartyModeView()
+        case .frame: PhotoFrameView()
         }
     }
 }

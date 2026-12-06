@@ -27,6 +27,8 @@ struct ScreenMirrorApp: App {
                 .tint(settings.accent.color)
                 .preferredColorScheme(settings.appearance.colorScheme)
                 .transaction { if settings.reduceMotion { $0.animation = nil } }
+                .environment(Router.shared)
+                .onOpenURL { Router.shared.handle($0) }
                 .onAppear {
                     MediaServer.shared.startIfNeeded()
                     cast.startDiscovery()
@@ -59,10 +61,11 @@ struct RootView: View {
 }
 
 struct MainTabView: View {
-    @State private var selection = 0
+    @Environment(Router.self) private var router
 
     var body: some View {
-        TabView(selection: $selection) {
+        @Bindable var router = router
+        TabView(selection: $router.selectedTab) {
             HomeView()
                 .tabItem { Label("Cast", systemImage: "tv.badge.wifi") }
                 .tag(0)
@@ -73,6 +76,6 @@ struct MainTabView: View {
                 .tabItem { Label("Settings", systemImage: "gearshape") }
                 .tag(2)
         }
-        .onChange(of: selection) { _, _ in Feedback.selection() }
+        .onChange(of: router.selectedTab) { _, _ in Feedback.selection() }
     }
 }
