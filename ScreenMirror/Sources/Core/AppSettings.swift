@@ -49,8 +49,13 @@ final class AppSettings {
 
     private let defaults: UserDefaults
 
+    static let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
+        if AppSettings.isUITesting && defaults == .standard {
+            defaults.set(ProcessInfo.processInfo.arguments.contains("-skipOnboarding"), forKey: "hasOnboarded")
+        }
         appearance = Appearance(rawValue: defaults.string(forKey: "appearance") ?? "") ?? .system
         accent = Accent(rawValue: defaults.string(forKey: "accent") ?? "") ?? .blue
         hapticsEnabled = defaults.object(forKey: "haptics") as? Bool ?? true

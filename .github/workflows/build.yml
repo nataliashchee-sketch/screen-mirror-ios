@@ -73,7 +73,7 @@ jobs:
             -resultBundlePath TestResults.xcresult \
             CODE_SIGNING_ALLOWED=NO > build.log 2>&1
           status=$?
-          grep -E "error:|Test Case .*(passed|failed)|Executed|\*\* TEST|XCTAssert" build.log | grep -v "^ld: warning" | tail -200
+          grep -E "error:|Test Case .*(passed|failed)|Executed|\*\* TEST|XCTAssert|UI TREE|Missing element" build.log | grep -v "^ld: warning" | tail -200
           exit $status
 
       - name: Build for real iPhone (no signing)

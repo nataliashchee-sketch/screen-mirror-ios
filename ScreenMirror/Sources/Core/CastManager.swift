@@ -43,6 +43,8 @@ final class CastManager {
     // MARK: Devices
 
     func startDiscovery() {
+        // UI tests run without network discovery (no permission prompts).
+        guard !AppSettings.isUITesting else { return }
         discovery.start()
         scheduleAutoReconnect()
     }

@@ -6,9 +6,6 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
     ) -> Bool {
         AppAnalytics.configureIfPossible(enabled: UserDefaults.standard.object(forKey: "analytics") as? Bool ?? true)
-        if ProcessInfo.processInfo.arguments.contains("-uiTesting") {
-            UserDefaults.standard.set(ProcessInfo.processInfo.arguments.contains("-skipOnboarding"), forKey: "hasOnboarded")
-        }
         return true
     }
 }

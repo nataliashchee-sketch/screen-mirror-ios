@@ -5,14 +5,21 @@ final class AppUITests: XCTestCase {
         continueAfterFailure = false
     }
 
+    private func require(_ element: XCUIElement, in app: XCUIApplication, timeout: TimeInterval = 10, file: StaticString = #filePath, line: UInt = #line) {
+        if !element.waitForExistence(timeout: timeout) {
+            print("UI TREE >>>\n\(app.debugDescription)\n<<< UI TREE")
+            XCTFail("Missing element: \(element)", file: file, line: line)
+        }
+    }
+
     func testOnboardingFlow() {
         let app = XCUIApplication()
         app.launchArguments = ["-uiTesting"]
         app.launch()
         let next = app.buttons["onboarding.continue"]
-        XCTAssertTrue(next.waitForExistence(timeout: 10))
+        require(next, in: app)
         for _ in 0..<4 { next.tap() }
-        XCTAssertTrue(app.buttons["card.connection"].waitForExistence(timeout: 10))
+        require(app.buttons["card.connection"], in: app)
     }
 
     func testMainScreens() {
@@ -20,7 +27,7 @@ final class AppUITests: XCTestCase {
         app.launchArguments = ["-uiTesting", "-skipOnboarding"]
         app.launch()
 
-        XCTAssertTrue(app.buttons["card.connection"].waitForExistence(timeout: 10))
+        require(app.buttons["card.connection"], in: app)
 
         // Device picker
         app.buttons["card.connection"].tap()

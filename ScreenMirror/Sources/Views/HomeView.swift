@@ -139,7 +139,7 @@ struct ConnectionCard: View {
         case .failed(let reason): return reason.isEmpty ? String(localized: "Tap to try again") : reason
         case .disconnected:
             let count = cast.discovery.devices.count
-            return count == 0 ? String(localized: "Searching your Wi-Fi…") : String(localized: "\(count) TVs found nearby")
+            return count == 0 ? String(localized: "Searching your Wi-Fi…") : String(localized: "TVs found nearby: \(count)")
         }
     }
 }
