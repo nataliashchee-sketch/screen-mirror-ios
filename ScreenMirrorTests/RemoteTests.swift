@@ -1,6 +1,7 @@
 import XCTest
 @testable import ScreenMirror
 
+@MainActor
 final class RemoteProtocolTests: XCTestCase {
     func testProtoWriterAndFields() {
         var writer = ProtoWriter()
@@ -46,6 +47,7 @@ final class RemoteProtocolTests: XCTestCase {
     }
 }
 
+@MainActor
 final class FeatureLogicTests: XCTestCase {
     func testBrowserURLParsing() {
         XCTAssertEqual(BrowserModel.url(from: "example.com")?.absoluteString, "https://example.com")
