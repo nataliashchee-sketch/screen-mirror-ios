@@ -74,12 +74,6 @@ final class SampleHandler: RPBroadcastSampleHandler {
 
     private func handle(_ request: HTTPServer.Request) -> HTTPServer.Response {
         switch request.path {
-        case MirrorConstants.playlistPath:
-            guard let playlist = store.playlist() else { return .notFound }
-            return .text(playlist, contentType: "application/vnd.apple.mpegurl")
-        case "/init.mp4":
-            guard let data = store.initialization() else { return .notFound }
-            return HTTPServer.Response(contentType: "video/mp4", body: .data(data))
         case MirrorConstants.configPath:
             if let config = try? JSONDecoder().decode(MirrorConfig.self, from: request.body) {
                 applyConfig(config)
@@ -95,10 +89,7 @@ final class SampleHandler: RPBroadcastSampleHandler {
             }
             return statusResponse()
         default:
-            if let sequence = HLSSegmentStore.sequence(fromPath: request.path), let data = store.segment(sequence: sequence) {
-                return HTTPServer.Response(contentType: "video/iso.segment", body: .data(data))
-            }
-            return .notFound
+            return LiveStreamServer.respond(to: request, store: store)
         }
     }
 

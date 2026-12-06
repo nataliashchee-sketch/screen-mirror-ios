@@ -45,9 +45,9 @@ final class ChromecastPlayer: TVPlayer {
             "contentUrl": media.url.absoluteString,
             "contentType": media.contentType,
             "streamType": media.isLive ? "LIVE" : "BUFFERED",
-            "metadata": ["metadataType": 0, "title": media.title]
+            "metadata": ChromecastPlayer.metadata(for: media)
         ]
-        if media.contentType.lowercased().contains("mpegurl") {
+        if media.fragmentedMP4 {
             mediaInfo["hlsSegmentFormat"] = "fmp4"
             mediaInfo["hlsVideoSegmentFormat"] = "fmp4"
         }
@@ -61,6 +61,18 @@ final class ChromecastPlayer: TVPlayer {
         if type != "MEDIA_STATUS" {
             throw CastError.loadFailed(response["reason"] as? String ?? type)
         }
+    }
+
+    static func metadata(for media: CastMedia) -> [String: Any] {
+        var metadata: [String: Any] = ["metadataType": 0, "title": media.title]
+        if media.contentType.hasPrefix("audio") {
+            metadata["metadataType"] = 3
+            if let artist = media.artist { metadata["artist"] = artist }
+        }
+        if let image = media.imageURL {
+            metadata["images"] = [["url": image.absoluteString]]
+        }
+        return metadata
     }
 
     func play() { sendMedia(["type": "PLAY"]) }

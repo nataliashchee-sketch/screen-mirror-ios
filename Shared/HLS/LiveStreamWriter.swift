@@ -1,6 +1,7 @@
 import AVFoundation
 import CoreMedia
 import CoreVideo
+import UniformTypeIdentifiers
 
 /// Encodes the screen (and app audio) into 1-second fMP4 HLS segments.
 final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
@@ -80,7 +81,11 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
 
     func appendVideo(_ sampleBuffer: CMSampleBuffer) {
         guard let pixelBuffer = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
-        let time = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
+        appendVideo(pixelBuffer: pixelBuffer, time: CMSampleBufferGetPresentationTimeStamp(sampleBuffer))
+    }
+
+    /// Appends a frame with a host-clock timestamp (camera, rendered content).
+    func appendVideo(pixelBuffer: CVPixelBuffer, time: CMTime = CMClockGetTime(CMClockGetHostTimeClock())) {
         queue.async { [self] in
             append(pixelBuffer: pixelBuffer, at: time)
             lastPixelBuffer = pixelBuffer

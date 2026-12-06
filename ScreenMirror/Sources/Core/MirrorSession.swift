@@ -88,7 +88,7 @@ final class MirrorSession {
             phase = .failed(String(localized: "Your iPhone is not connected to Wi-Fi."))
             return
         }
-        let media = CastMedia(url: url, contentType: "application/x-mpegURL", title: String(localized: "iPhone Screen"), isLive: true)
+        let media = CastMedia(url: url, contentType: "application/x-mpegURL", title: String(localized: "iPhone Screen"), isLive: true, fragmentedMP4: true)
         if await cast.cast(media, as: .mirroring) {
             phase = .live
             Feedback.success()

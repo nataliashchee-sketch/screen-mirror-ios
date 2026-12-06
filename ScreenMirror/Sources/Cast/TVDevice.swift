@@ -81,6 +81,10 @@ struct CastMedia {
     var isLive = false
     var startTime: Double = 0
     var autoplay = true
+    /// Our own live streams use fMP4 HLS segments; websites usually use MPEG-TS.
+    var fragmentedMP4 = false
+    var imageURL: URL? = nil
+    var artist: String? = nil
 }
 
 /// Common interface for Chromecast and DLNA players.

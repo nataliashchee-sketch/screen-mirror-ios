@@ -39,6 +39,38 @@ struct HomeView: View {
                             FeatureTile(title: "Videos", subtitle: "From your gallery", systemName: "play.rectangle.fill", color: .pink)
                         }
                         .accessibilityIdentifier("tile.videos")
+                        NavigationLink { CameraCastView() } label: {
+                            FeatureTile(title: "Camera", subtitle: "Live from your iPhone", systemName: "camera.fill", color: .gray)
+                        }
+                        .accessibilityIdentifier("tile.camera")
+                        NavigationLink { DocumentsCastView() } label: {
+                            FeatureTile(title: "Documents", subtitle: "PDF, slides, laser pointer", systemName: "doc.richtext.fill", color: .blue)
+                        }
+                        .accessibilityIdentifier("tile.documents")
+                        NavigationLink { MusicCastView() } label: {
+                            FeatureTile(title: "Music", subtitle: "Songs with cover art", systemName: "music.note", color: .red)
+                        }
+                        .accessibilityIdentifier("tile.music")
+                        NavigationLink { BrowserCastView() } label: {
+                            FeatureTile(title: "Browser", subtitle: "Videos from websites", systemName: "safari.fill", color: .teal)
+                        }
+                        .accessibilityIdentifier("tile.browser")
+                    }
+                    .buttonStyle(.plain)
+
+                    Text("For special moments")
+                        .font(.title3.bold())
+                        .padding(.top, 4)
+
+                    LazyVGrid(columns: columns, spacing: 12) {
+                        NavigationLink { PartyModeView() } label: {
+                            FeatureTile(title: "Party Mode", subtitle: "Guests send photos by QR", systemName: "party.popper.fill", color: .purple)
+                        }
+                        .accessibilityIdentifier("tile.party")
+                        NavigationLink { PhotoFrameView() } label: {
+                            FeatureTile(title: "Photo Frame", subtitle: "Clock and weather on TV", systemName: "photo.artframe", color: .green)
+                        }
+                        .accessibilityIdentifier("tile.frame")
                     }
                     .buttonStyle(.plain)
                 }

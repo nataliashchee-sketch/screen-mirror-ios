@@ -6,6 +6,8 @@ public enum MirrorConstants {
     public static let streamPort: UInt16 = 8899
     /// Port of the media server inside the app (photos, videos).
     public static let mediaPort: UInt16 = 8898
+    /// Port of the camera live stream inside the app.
+    public static let cameraPort: UInt16 = 8897
     public static let playlistPath = "/live.m3u8"
     public static let configPath = "/config"
     public static let statusPath = "/status"

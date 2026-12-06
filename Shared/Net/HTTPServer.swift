@@ -82,7 +82,7 @@ public final class HTTPServer {
     }
 
     private func receiveRequest(on connection: NWConnection, buffer: Data) {
-        connection.receive(minimumIncompleteLength: 1, maximumLength: 64 * 1024) { [weak self] data, _, isComplete, error in
+        connection.receive(minimumIncompleteLength: 1, maximumLength: 512 * 1024) { [weak self] data, _, isComplete, error in
             guard let self else { connection.cancel(); return }
             var buffer = buffer
             if let data { buffer.append(data) }
@@ -92,7 +92,7 @@ public final class HTTPServer {
                     return
                 }
                 self.respond(to: parsed.request, on: connection)
-            } else if isComplete || error != nil || buffer.count > 1_000_000 {
+            } else if isComplete || error != nil || buffer.count > 25_000_000 {
                 connection.cancel()
             } else {
                 self.receiveRequest(on: connection, buffer: buffer)
