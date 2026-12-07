@@ -31,6 +31,8 @@ final class AndroidTVRemote {
     private var host: NWEndpoint.Host?
     private var serviceEndpoint: NWEndpoint?
     private var clientComponents: (modulus: Data, exponent: Data)?
+    /// Changes with every new attempt, so a timer from an old attempt does nothing.
+    private var attempt = 0
 
     static let pairedKey = "atvPairedTVs"
 
@@ -44,28 +46,85 @@ final class AndroidTVRemote {
         UserDefaults.standard.set(list, forKey: pairedKey)
     }
 
+    static func forgetPairing(_ name: String) {
+        let list = (UserDefaults.standard.stringArray(forKey: pairedKey) ?? []).filter { $0 != name }
+        UserDefaults.standard.set(list, forKey: pairedKey)
+    }
+
     /// Connects to the TV. If it is not paired yet, the TV shows a code and `phase` becomes `.needsCode`.
+    /// Every step has a time limit, so the spinner never turns forever.
     func connect(name: String, endpoint: NWEndpoint) async {
+        if phase == .connecting || phase == .pairing { return }
+        closeLinks()
+        attempt += 1
+        let current = attempt
         tvName = name
         serviceEndpoint = endpoint
         phase = .connecting
+        log("connect")
         do {
             let identity = try ClientCertificate.identity()
-            if AndroidTVRemote.isPaired(name), (try? await openRemote(endpoint: endpoint, identity: identity)) != nil {
-                return
+            // Find the TV's address once and use it for both ports.
+            host = await AndroidTVRemote.resolveHost(endpoint)
+            guard current == attempt else { return }
+            log(host == nil ? "address not found, using Bonjour" : "address found")
+            if AndroidTVRemote.isPaired(name) {
+                do {
+                    try await openRemote(identity: identity)
+                    return
+                } catch {
+                    guard current == attempt else { return }
+                    log("paired connection failed: \(error.localizedDescription), pairing again")
+                }
             }
-            try await startPairing(identity: identity, endpoint: endpoint)
+            try await startPairing(identity: identity, attempt: current)
         } catch {
+            guard current == attempt else { return }
+            log("failed: \(error.localizedDescription)")
+            closeLinks()
             phase = .failed(error.localizedDescription)
         }
     }
 
+    /// Forgets the old pairing and starts a new one (the TV shows a new code).
+    func pairAgain() async {
+        guard let endpoint = serviceEndpoint, !tvName.isEmpty else { return }
+        AndroidTVRemote.forgetPairing(tvName)
+        phase = .idle
+        await connect(name: tvName, endpoint: endpoint)
+    }
+
     func disconnect() {
+        attempt += 1
+        closeLinks()
+        phase = .idle
+    }
+
+    private func closeLinks() {
         pairing?.close()
         remote?.close()
         pairing = nil
         remote = nil
-        phase = .idle
+    }
+
+    private func log(_ text: String) {
+        DiagnosticsLog.shared.add("remote: \(text)")
+    }
+
+    private var remoteEndpoint: NWEndpoint {
+        if let host { return .hostPort(host: host, port: 6466) }
+        return serviceEndpoint ?? .hostPort(host: "0.0.0.0", port: 6466)
+    }
+
+    /// Fails the attempt if the TV doesn't move on within `seconds`.
+    private func failIfStillWaiting(_ phases: [Phase], after seconds: Double, attempt current: Int) {
+        Task { @MainActor [weak self] in
+            try? await Task.sleep(for: .seconds(seconds))
+            guard let self, current == self.attempt, phases.contains(self.phase) else { return }
+            self.log("timed out in \(self.phase)")
+            self.closeLinks()
+            self.phase = .failed(String(localized: "The TV did not answer. Make sure it is turned on and try again."))
+        }
     }
 
     func press(_ key: Key) {
@@ -89,15 +148,23 @@ final class AndroidTVRemote {
 
     // MARK: Pairing
 
-    private func startPairing(identity: SecIdentity, endpoint: NWEndpoint) async throws {
-        // Find the TV's address through the remote service, then connect to the pairing port.
-        host = await AndroidTVRemote.resolveHost(endpoint)
-        guard let host else { throw RemoteError.connection("no address") }
-
+    private func startPairing(identity: SecIdentity, attempt current: Int) async throws {
+        guard let host else { throw RemoteError.connection(String(localized: "the TV did not answer")) }
+        log("pairing")
         let link = TLSLink()
         link.onMessage = { [weak self] data in Task { @MainActor in self?.handlePairing(data) } }
+        link.onClose = { [weak self] _ in
+            Task { @MainActor in
+                guard let self, current == self.attempt, self.phase == .connecting || self.phase == .pairing else { return }
+                self.log("pairing connection closed")
+                self.phase = .failed(String(localized: "The TV did not answer. Make sure it is turned on and try again."))
+            }
+        }
         try await link.connect(to: .hostPort(host: host, port: 6467), identity: identity)
+        guard current == attempt else { link.close(); return }
         pairing = link
+        // The TV should show the code within a few seconds.
+        failIfStillWaiting([.connecting], after: 15, attempt: current)
         clientComponents = try ClientCertificate.publicKeyComponents()
         link.send(AndroidTVRemote.outer { $0.message(10) { request in
             request.string(1, "atvremote")
@@ -123,6 +190,7 @@ final class AndroidTVRemote {
                 configuration.varint(2, 1)
             } })
         } else if outer.blobs[31] != nil {
+            log("code shown on TV")
             phase = .needsCode
         } else if outer.blobs[41] != nil {
             AndroidTVRemote.markPaired(tvName)
@@ -154,6 +222,7 @@ final class AndroidTVRemote {
         }
         phase = .pairing
         pairing?.send(AndroidTVRemote.outer { $0.message(40) { $0.bytes(1, secret) } })
+        failIfStillWaiting([.pairing], after: 15, attempt: attempt)
     }
 
     private func serverComponents() -> (modulus: Data, exponent: Data)? {
@@ -162,25 +231,38 @@ final class AndroidTVRemote {
     }
 
     private func finishAfterPairing() async {
-        guard let serviceEndpoint, let identity = try? ClientCertificate.identity() else { return }
+        log("paired")
+        let current = attempt
+        guard let identity = try? ClientCertificate.identity() else { return }
+        // The TV needs a moment after pairing before it accepts the remote.
+        try? await Task.sleep(for: .milliseconds(500))
         do {
-            try await openRemote(endpoint: serviceEndpoint, identity: identity)
+            try await openRemote(identity: identity)
         } catch {
+            guard current == attempt else { return }
+            log("open after pairing failed: \(error.localizedDescription)")
             phase = .failed(error.localizedDescription)
         }
     }
 
     // MARK: Remote session
 
-    private func openRemote(endpoint: NWEndpoint, identity: SecIdentity) async throws {
+    private func openRemote(identity: SecIdentity) async throws {
+        log("opening remote")
         let link = TLSLink()
         link.onMessage = { [weak self] data in Task { @MainActor in self?.handleRemote(data) } }
         link.onClose = { [weak self] _ in Task { @MainActor in if self?.phase == .connected { self?.phase = .idle } } }
-        try await link.connect(to: endpoint, identity: identity)
+        do {
+            try await link.connect(to: remoteEndpoint, identity: identity, timeout: 8)
+        } catch where host != nil && serviceEndpoint != nil {
+            // The address may have changed: try the TV's Bonjour name instead.
+            log("direct address failed, trying Bonjour")
+            try await link.connect(to: serviceEndpoint!, identity: identity, timeout: 8)
+        }
         remote = link
-        // Wait briefly for the TV to accept the session.
-        for _ in 0..<30 {
-            if phase == .connected { return }
+        // Wait for the TV to accept the session (slow TVs need a few seconds).
+        for _ in 0..<60 {
+            if phase == .connected { log("connected"); return }
             try await Task.sleep(for: .milliseconds(100))
         }
         if phase != .connected {

@@ -17,9 +17,7 @@ Parar transmissão
 Automático
 Claro
 Escuro
-Permita o acesso à câmera em Ajustes para mostrá-la na TV.
 Seu iPhone não está conectado ao Wi-Fi.
-Câmera
 A TV não conseguiu abrir a transmissão.
 Espelhamento de tela
 Conecte-se a uma TV primeiro.
@@ -47,10 +45,7 @@ Nenhum vídeo ainda
 Reproduzir na TV
 Navegador
 Vídeos nesta página
-Mostre sua câmera ao vivo na TV
 Microfone
-Iniciar câmera
-Trocar câmera
 Mostrar dicas
 Permitir acesso à rede local
 O Screen Mirror precisa disso para encontrar TVs. Abra Ajustes e ative Rede Local.
@@ -152,7 +147,6 @@ Fotos
 Imagens e apresentações
 Vídeos
 Da sua galeria
-Ao vivo do seu iPhone
 PDF, slides, apontador laser
 Música
 Músicas com capa
@@ -301,3 +295,6 @@ No topo, digite o nome do site ou cole o link da página com o vídeo e toque em
 Enviar relatório de problema
 Se algo não funcionar, envie este relatório ao desenvolvedor. Ele não contém fotos, vídeos nem dados pessoais.
 Não foi possível enviar. Verifique se você está no mesmo Wi-Fi da TV e tente de novo.
+Parear novamente
+a TV não respondeu
+A TV não respondeu. Verifique se ela está ligada e tente novamente.

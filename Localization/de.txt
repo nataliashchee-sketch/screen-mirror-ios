@@ -17,9 +17,7 @@ Bilderrahmen
 Automatisch
 Hell
 Dunkel
-Erlaube den Kamerazugriff in den Einstellungen, um die Kamera auf dem Fernseher zu zeigen.
 Dein iPhone ist nicht mit dem WLAN verbunden.
-Kamera
 Der Fernseher konnte den Stream nicht öffnen.
 Bildschirmspiegelung
 Verbinde dich zuerst mit einem Fernseher.
@@ -47,10 +45,7 @@ Noch kein Video
 Auf dem TV abspielen
 Browser
 Videos auf dieser Seite
-Zeige deine Kamera live auf dem Fernseher
 Mikrofon
-Kamera starten
-Kamera wechseln
 Tipps anzeigen
 Zugriff auf lokales Netzwerk erlauben
 Screen Mirror braucht ihn, um Fernseher zu finden. Öffne die Einstellungen und aktiviere „Lokales Netzwerk“.
@@ -152,7 +147,6 @@ Fotos
 Bilder und Diashows
 Videos
 Aus deiner Mediathek
-Live vom iPhone
 PDF, Folien, Laserpointer
 Musik
 Songs mit Cover
@@ -301,3 +295,6 @@ Gib oben den Namen der Website ein oder füge einen Link zur Seite mit dem Video
 Problembericht senden
 Wenn etwas nicht funktioniert, sende diesen Bericht an den Entwickler. Er enthält keine Fotos, Videos oder persönlichen Daten.
 Senden fehlgeschlagen. Achte darauf, im selben WLAN wie der Fernseher zu sein, und versuche es erneut.
+Erneut koppeln
+der Fernseher hat nicht geantwortet
+Der Fernseher hat nicht geantwortet. Prüfen Sie, ob er eingeschaltet ist, und versuchen Sie es erneut.

@@ -17,9 +17,7 @@
 "Automatic" = "자동";
 "Light" = "라이트";
 "Dark" = "다크";
-"Allow camera access in Settings to show the camera on TV." = "TV에 카메라를 보여주려면 설정에서 카메라 접근을 허용하세요.";
 "Your iPhone is not connected to Wi-Fi." = "iPhone이 Wi-Fi에 연결되어 있지 않습니다.";
-"Camera" = "카메라";
 "The TV could not open the stream." = "TV에서 스트림을 열 수 없습니다.";
 "Screen Mirroring" = "화면 미러링";
 "Connect to a TV first." = "먼저 TV에 연결하세요.";
@@ -47,10 +45,7 @@
 "Play on TV" = "TV에서 재생";
 "Browser" = "브라우저";
 "Videos on this page" = "이 페이지의 동영상";
-"Show your camera live on the TV" = "카메라를 TV에 실시간으로 보여주기";
 "Microphone" = "마이크";
-"Start Camera" = "카메라 시작";
-"Switch camera" = "카메라 전환";
 "Show tips" = "팁 보기";
 "Allow Local Network access" = "로컬 네트워크 접근 허용";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror가 TV를 찾으려면 필요합니다. 설정을 열고 로컬 네트워크를 켜세요.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "사진 및 슬라이드쇼";
 "Videos" = "동영상";
 "From your gallery" = "갤러리에서";
-"Live from your iPhone" = "iPhone에서 실시간으로";
 "PDF, slides, laser pointer" = "PDF, 슬라이드, 레이저 포인터";
 "Music" = "음악";
 "Songs with cover art" = "앨범 아트가 있는 노래";
@@ -301,3 +295,6 @@
 "Send a problem report" = "문제 보고서 보내기";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "문제가 있으면 이 보고서를 개발자에게 보내세요. 사진, 동영상, 개인 정보는 포함되지 않습니다.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "보내지 못했습니다. TV와 같은 Wi-Fi에 연결되어 있는지 확인하고 다시 시도하세요.";
+"Pair again" = "다시 페어링";
+"the TV did not answer" = "TV가 응답하지 않았습니다";
+"The TV did not answer. Make sure it is turned on and try again." = "TV가 응답하지 않았습니다. TV가 켜져 있는지 확인하고 다시 시도하세요.";

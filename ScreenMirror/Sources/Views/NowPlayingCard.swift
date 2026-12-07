@@ -78,7 +78,6 @@ struct NowPlayingCard: View {
         case .video: return "play.rectangle.fill"
         case .audio: return "music.note"
         case .document: return "doc.richtext"
-        case .camera: return "camera.fill"
         case .web: return "safari"
         case .frame: return "photo.artframe"
         case .none: return "tv"
@@ -89,7 +88,6 @@ struct NowPlayingCard: View {
         switch cast.activity {
         case .mirroring: return String(localized: "Screen Mirroring")
         case .photo(let name), .video(let name), .audio(let name), .document(let name), .web(let name): return name
-        case .camera: return String(localized: "Camera")
         case .frame: return String(localized: "Photo Frame")
         case .none: return ""
         }

@@ -17,9 +17,7 @@
 "Automatic" = "Automático";
 "Light" = "Claro";
 "Dark" = "Oscuro";
-"Allow camera access in Settings to show the camera on TV." = "Permite el acceso a la cámara en Ajustes para mostrarla en la tele.";
 "Your iPhone is not connected to Wi-Fi." = "Tu iPhone no está conectado a Wi-Fi.";
-"Camera" = "Cámara";
 "The TV could not open the stream." = "El televisor no pudo abrir la transmisión.";
 "Screen Mirroring" = "Duplicado de pantalla";
 "Connect to a TV first." = "Conéctate primero a un televisor.";
@@ -47,10 +45,7 @@
 "Play on TV" = "Ver en la tele";
 "Browser" = "Navegador";
 "Videos on this page" = "Vídeos en esta página";
-"Show your camera live on the TV" = "Muestra tu cámara en directo en la tele";
 "Microphone" = "Micrófono";
-"Start Camera" = "Iniciar cámara";
-"Switch camera" = "Cambiar cámara";
 "Show tips" = "Mostrar consejos";
 "Allow Local Network access" = "Permitir acceso a la red local";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror lo necesita para encontrar televisores. Abre Ajustes y activa «Red local».";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Imágenes y presentaciones";
 "Videos" = "Vídeos";
 "From your gallery" = "De tu fototeca";
-"Live from your iPhone" = "En directo desde el iPhone";
 "PDF, slides, laser pointer" = "PDF, diapositivas, láser";
 "Music" = "Música";
 "Songs with cover art" = "Canciones con portada";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Enviar un informe de problema";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Si algo no funciona, envía este informe al desarrollador. No contiene fotos, vídeos ni datos personales.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "No se pudo enviar. Asegúrate de estar en la misma Wi-Fi que la TV e inténtalo de nuevo.";
+"Pair again" = "Volver a vincular";
+"the TV did not answer" = "el televisor no respondió";
+"The TV did not answer. Make sure it is turned on and try again." = "El televisor no respondió. Comprueba que está encendido e inténtalo de nuevo.";

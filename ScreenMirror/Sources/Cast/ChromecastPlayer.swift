@@ -51,12 +51,15 @@ final class ChromecastPlayer: TVPlayer {
             mediaInfo["hlsSegmentFormat"] = "fmp4"
             mediaInfo["hlsVideoSegmentFormat"] = "fmp4"
         }
-        let response = try await request(destination: transport, namespace: CastNamespace.media, payload: [
+        var payload: [String: Any] = [
             "type": "LOAD",
             "media": mediaInfo,
-            "autoplay": media.autoplay,
-            "currentTime": media.startTime
-        ], timeout: 20)
+            "autoplay": media.autoplay
+        ]
+        // A live stream must start at "now". Sending a start time (even 0)
+        // makes some TVs begin at the oldest part of the stream.
+        if !media.isLive { payload["currentTime"] = media.startTime }
+        let response = try await request(destination: transport, namespace: CastNamespace.media, payload: payload, timeout: 20)
         let type = response["type"] as? String ?? ""
         if type != "MEDIA_STATUS" {
             DiagnosticsLog.shared.add("load failed: \(type) \(response["reason"] as? String ?? "")")

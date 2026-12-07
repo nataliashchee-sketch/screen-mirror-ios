@@ -17,9 +17,7 @@
 "Automatic" = "自動";
 "Light" = "ライト";
 "Dark" = "ダーク";
-"Allow camera access in Settings to show the camera on TV." = "テレビにカメラを表示するには、設定でカメラへのアクセスを許可してください。";
 "Your iPhone is not connected to Wi-Fi." = "iPhoneがWi-Fiに接続されていません。";
-"Camera" = "カメラ";
 "The TV could not open the stream." = "テレビでストリームを開けませんでした。";
 "Screen Mirroring" = "画面ミラーリング";
 "Connect to a TV first." = "先にテレビに接続してください。";
@@ -47,10 +45,7 @@
 "Play on TV" = "テレビで再生";
 "Browser" = "ブラウザ";
 "Videos on this page" = "このページのビデオ";
-"Show your camera live on the TV" = "カメラの映像をテレビにライブ表示";
 "Microphone" = "マイク";
-"Start Camera" = "カメラを開始";
-"Switch camera" = "カメラを切り替え";
 "Show tips" = "ヒントを表示";
 "Allow Local Network access" = "ローカルネットワークへのアクセスを許可";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "テレビを見つけるために必要です。設定を開いてローカルネットワークをオンにしてください。";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "画像とスライドショー";
 "Videos" = "ビデオ";
 "From your gallery" = "ギャラリーから";
-"Live from your iPhone" = "iPhoneからライブ";
 "PDF, slides, laser pointer" = "PDF、スライド、レーザーポインタ";
 "Music" = "ミュージック";
 "Songs with cover art" = "アートワーク付きの曲";
@@ -301,3 +295,6 @@
 "Send a problem report" = "問題を報告";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "うまく動かないときは、このレポートを開発者に送ってください。写真、ビデオ、個人情報は含まれません。";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "送信できませんでした。テレビと同じWi-Fiに接続していることを確認して、もう一度お試しください。";
+"Pair again" = "もう一度ペアリング";
+"the TV did not answer" = "テレビが応答しませんでした";
+"The TV did not answer. Make sure it is turned on and try again." = "テレビが応答しませんでした。電源が入っているか確認して、もう一度お試しください。";

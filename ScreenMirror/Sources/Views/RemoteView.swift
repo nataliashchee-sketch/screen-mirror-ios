@@ -66,7 +66,13 @@ struct RemoteView: View {
                 Text("Works with Xiaomi, Sony, TCL, Philips, Hisense and Chromecast with Google TV. The TV must be on the same Wi-Fi.")
             }
             if case .failed(let reason) = remote.phase {
-                Section { Text(reason).foregroundStyle(.red) }
+                Section {
+                    Text(reason).foregroundStyle(.red)
+                    if !remote.tvName.isEmpty {
+                        Button("Pair again") { Task { await remote.pairAgain() } }
+                            .accessibilityIdentifier("button.pairAgain")
+                    }
+                }
             }
         }
     }

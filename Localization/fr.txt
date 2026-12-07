@@ -17,9 +17,7 @@ Arrêter la diffusion
 Automatique
 Clair
 Sombre
-Autorisez l’accès à l’appareil photo dans Réglages pour l’afficher sur la TV.
 Votre iPhone n’est pas connecté au Wi-Fi.
-Caméra
 Le téléviseur n’a pas pu ouvrir le flux.
 Recopie de l’écran
 Connectez-vous d’abord à un téléviseur.
@@ -47,10 +45,7 @@ Pas encore de vidéo
 Lire sur la TV
 Navigateur
 Vidéos de cette page
-Affichez votre caméra en direct sur la TV
 Micro
-Lancer la caméra
-Changer de caméra
 Afficher les astuces
 Autoriser l’accès au réseau local
 Screen Mirror en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».
@@ -152,7 +147,6 @@ Photos
 Images et diaporamas
 Vidéos
 De votre photothèque
-En direct de l’iPhone
 PDF, diapos, pointeur laser
 Musique
 Morceaux avec pochette
@@ -301,3 +295,6 @@ En haut, saisissez le nom du site ou collez le lien de la page avec la vidéo, p
 Envoyer un rapport de problème
 Si quelque chose ne fonctionne pas, envoyez ce rapport au développeur. Il ne contient ni photos, ni vidéos, ni données personnelles.
 Envoi impossible. Vérifiez que vous êtes sur le même Wi-Fi que la TV et réessayez.
+Réassocier
+le téléviseur n'a pas répondu
+Le téléviseur n'a pas répondu. Vérifiez qu'il est allumé et réessayez.

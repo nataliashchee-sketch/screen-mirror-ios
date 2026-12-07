@@ -6,8 +6,6 @@ public enum MirrorConstants {
     public static let streamPort: UInt16 = 8899
     /// Port of the media server inside the app (photos, videos).
     public static let mediaPort: UInt16 = 8898
-    /// Port of the camera live stream inside the app.
-    public static let cameraPort: UInt16 = 8897
     public static let playlistPath = "/live.m3u8"
     public static let configPath = "/config"
     public static let statusPath = "/status"
@@ -67,4 +65,26 @@ public struct MirrorStatus: Codable, Equatable {
     public var isStreaming: Bool
     public var segmentCount: Int
     public var configured: Bool
+    /// Newest segment made on the iPhone.
+    public var newestSequence: Int?
+    /// Newest segment the TV downloaded. Far below `newestSequence` = the TV fell behind.
+    public var requestedSequence: Int?
+    /// Frames skipped because the iPhone was busy (diagnostics).
+    public var droppedFrames: Int?
+
+    public init(isStreaming: Bool, segmentCount: Int, configured: Bool,
+                newestSequence: Int? = nil, requestedSequence: Int? = nil, droppedFrames: Int? = nil) {
+        self.isStreaming = isStreaming
+        self.segmentCount = segmentCount
+        self.configured = configured
+        self.newestSequence = newestSequence
+        self.requestedSequence = requestedSequence
+        self.droppedFrames = droppedFrames
+    }
+
+    /// How many segments the TV is behind, once it has started downloading.
+    public var tvLagSegments: Int? {
+        guard let newest = newestSequence, let requested = requestedSequence, requested >= 0, newest >= 0 else { return nil }
+        return max(0, newest - requested)
+    }
 }

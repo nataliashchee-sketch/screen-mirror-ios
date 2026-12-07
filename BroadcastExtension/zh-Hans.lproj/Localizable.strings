@@ -17,9 +17,7 @@
 "Automatic" = "自动";
 "Light" = "浅色";
 "Dark" = "深色";
-"Allow camera access in Settings to show the camera on TV." = "请在“设置”中允许访问相机，以便在电视上显示相机画面。";
 "Your iPhone is not connected to Wi-Fi." = "你的 iPhone 未连接 Wi-Fi。";
-"Camera" = "相机";
 "The TV could not open the stream." = "电视无法打开视频流。";
 "Screen Mirroring" = "屏幕镜像";
 "Connect to a TV first." = "请先连接电视。";
@@ -47,10 +45,7 @@
 "Play on TV" = "在电视上播放";
 "Browser" = "浏览器";
 "Videos on this page" = "本页视频";
-"Show your camera live on the TV" = "在电视上实时显示相机画面";
 "Microphone" = "麦克风";
-"Start Camera" = "开启相机";
-"Switch camera" = "切换相机";
 "Show tips" = "显示提示";
 "Allow Local Network access" = "允许访问本地网络";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror 需要此权限来查找电视。请打开“设置”并开启“本地网络”。";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "图片和幻灯片";
 "Videos" = "视频";
 "From your gallery" = "来自你的图库";
-"Live from your iPhone" = "来自 iPhone 的实时画面";
 "PDF, slides, laser pointer" = "PDF、幻灯片、激光笔";
 "Music" = "音乐";
 "Songs with cover art" = "带封面的歌曲";
@@ -301,3 +295,6 @@
 "Send a problem report" = "发送问题报告";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "如果有功能无法使用，请将此报告发送给开发者。报告不包含照片、视频或个人数据。";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "发送失败。请确认你与电视连接的是同一个 Wi-Fi，然后重试。";
+"Pair again" = "重新配对";
+"the TV did not answer" = "电视没有响应";
+"The TV did not answer. Make sure it is turned on and try again." = "电视没有响应。请确认电视已开机，然后重试。";

@@ -55,7 +55,7 @@ final class AppUITests: XCTestCase {
         app.navigationBars.buttons.element(boundBy: 0).tap()
 
         // More features
-        for (tile, element) in [("tile.camera", "button.camera"), ("tile.documents", "button.chooseDocument"),
+        for (tile, element) in [("tile.documents", "button.chooseDocument"),
                                 ("tile.music", "button.addSongs"), ("tile.party", "button.party"),
                                 ("tile.frame", "button.frame")] {
             let button = app.buttons[tile]

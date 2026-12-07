@@ -17,9 +17,7 @@ Interrompi trasmissione
 Automatico
 Chiaro
 Scuro
-Consenti l’accesso alla fotocamera in Impostazioni per mostrarla sulla TV.
 Il tuo iPhone non è connesso al Wi-Fi.
-Fotocamera
 La TV non ha potuto aprire lo streaming.
 Duplicazione schermo
 Collegati prima a una TV.
@@ -47,10 +45,7 @@ Nessun video
 Riproduci sulla TV
 Browser
 Video in questa pagina
-Mostra la fotocamera dal vivo sulla TV
 Microfono
-Avvia fotocamera
-Cambia fotocamera
 Mostra suggerimenti
 Consenti accesso alla rete locale
 Screen Mirror ne ha bisogno per trovare le TV. Apri Impostazioni e attiva Rete locale.
@@ -152,7 +147,6 @@ Foto
 Immagini e presentazioni
 Video
 Dalla tua galleria
-Dal vivo dal tuo iPhone
 PDF, slide, puntatore laser
 Musica
 Brani con copertina
@@ -301,3 +295,6 @@ In alto scrivi il nome del sito o incolla il link della pagina con il video e to
 Invia una segnalazione
 Se qualcosa non funziona, invia questa segnalazione allo sviluppatore. Non contiene foto, video o dati personali.
 Invio non riuscito. Assicurati di essere sullo stesso Wi-Fi della TV e riprova.
+Associa di nuovo
+il televisore non ha risposto
+Il televisore non ha risposto. Verifica che sia acceso e riprova.

@@ -17,9 +17,7 @@ Zatrzymaj przesyłanie
 Automatyczny
 Jasny
 Ciemny
-Zezwól na dostęp do aparatu w Ustawieniach, aby pokazać go na TV.
 Twój iPhone nie jest połączony z Wi-Fi.
-Aparat
 Telewizor nie mógł otworzyć strumienia.
 Dublowanie ekranu
 Najpierw połącz się z telewizorem.
@@ -47,10 +45,7 @@ Brak filmów
 Odtwórz na TV
 Przeglądarka
 Filmy na tej stronie
-Pokaż obraz z aparatu na żywo na TV
 Mikrofon
-Uruchom aparat
-Przełącz aparat
 Pokaż wskazówki
 Zezwól na dostęp do sieci lokalnej
 Screen Mirror potrzebuje go do znajdowania telewizorów. Otwórz Ustawienia i włącz Sieć lokalną.
@@ -152,7 +147,6 @@ Zdjęcia
 Obrazy i pokazy slajdów
 Filmy
 Z Twojej galerii
-Na żywo z iPhone’a
 PDF, slajdy, wskaźnik laserowy
 Muzyka
 Utwory z okładkami
@@ -301,3 +295,6 @@ U góry wpisz nazwę strony lub wklej link do strony z filmem i stuknij Idź. Ur
 Wyślij raport o problemie
 Jeśli coś nie działa, wyślij ten raport do twórcy aplikacji. Nie zawiera zdjęć, filmów ani danych osobowych.
 Nie udało się wysłać. Upewnij się, że jesteś w tej samej sieci Wi-Fi co telewizor, i spróbuj ponownie.
+Sparuj ponownie
+telewizor nie odpowiedział
+Telewizor nie odpowiedział. Sprawdź, czy jest włączony, i spróbuj ponownie.

@@ -17,9 +17,7 @@
 "Automatic" = "Automatyczny";
 "Light" = "Jasny";
 "Dark" = "Ciemny";
-"Allow camera access in Settings to show the camera on TV." = "Zezwól na dostęp do aparatu w Ustawieniach, aby pokazać go na TV.";
 "Your iPhone is not connected to Wi-Fi." = "Twój iPhone nie jest połączony z Wi-Fi.";
-"Camera" = "Aparat";
 "The TV could not open the stream." = "Telewizor nie mógł otworzyć strumienia.";
 "Screen Mirroring" = "Dublowanie ekranu";
 "Connect to a TV first." = "Najpierw połącz się z telewizorem.";
@@ -47,10 +45,7 @@
 "Play on TV" = "Odtwórz na TV";
 "Browser" = "Przeglądarka";
 "Videos on this page" = "Filmy na tej stronie";
-"Show your camera live on the TV" = "Pokaż obraz z aparatu na żywo na TV";
 "Microphone" = "Mikrofon";
-"Start Camera" = "Uruchom aparat";
-"Switch camera" = "Przełącz aparat";
 "Show tips" = "Pokaż wskazówki";
 "Allow Local Network access" = "Zezwól na dostęp do sieci lokalnej";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror potrzebuje go do znajdowania telewizorów. Otwórz Ustawienia i włącz Sieć lokalną.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Obrazy i pokazy slajdów";
 "Videos" = "Filmy";
 "From your gallery" = "Z Twojej galerii";
-"Live from your iPhone" = "Na żywo z iPhone’a";
 "PDF, slides, laser pointer" = "PDF, slajdy, wskaźnik laserowy";
 "Music" = "Muzyka";
 "Songs with cover art" = "Utwory z okładkami";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Wyślij raport o problemie";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Jeśli coś nie działa, wyślij ten raport do twórcy aplikacji. Nie zawiera zdjęć, filmów ani danych osobowych.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Nie udało się wysłać. Upewnij się, że jesteś w tej samej sieci Wi-Fi co telewizor, i spróbuj ponownie.";
+"Pair again" = "Sparuj ponownie";
+"the TV did not answer" = "telewizor nie odpowiedział";
+"The TV did not answer. Make sure it is turned on and try again." = "Telewizor nie odpowiedział. Sprawdź, czy jest włączony, i spróbuj ponownie.";

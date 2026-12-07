@@ -77,8 +77,6 @@ targets:
         LSApplicationCategoryType: public.app-category.utilities
         NSLocalNetworkUsageDescription: "Screen Mirror looks for TVs on your Wi-Fi network so it can show your screen, photos and videos on them."
         NSPhotoLibraryUsageDescription: "Choose photos and videos to show on your TV."
-        NSCameraUsageDescription: "Show your camera live on the TV."
-        NSMicrophoneUsageDescription: "Send sound from the microphone to the TV together with the camera."
         NSLocationWhenInUseUsageDescription: "Show the local weather on the TV photo frame. Your location is used once and never stored."
         NSBonjourServices:
           - _googlecast._tcp

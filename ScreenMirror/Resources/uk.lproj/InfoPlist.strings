@@ -1,6 +1,4 @@
 "CFBundleDisplayName" = "Screen Mirror";
 "NSLocalNetworkUsageDescription" = "Screen Mirror шукає телевізори у вашій мережі Wi-Fi, щоб показувати на них екран, фото і відео.";
 "NSPhotoLibraryUsageDescription" = "Виберіть фото і відео, щоб показати їх на телевізорі.";
-"NSCameraUsageDescription" = "Показуйте камеру наживо на телевізорі.";
-"NSMicrophoneUsageDescription" = "Передавайте звук із мікрофона на телевізор разом із камерою.";
 "NSLocationWhenInUseUsageDescription" = "Показувати погоду на фоторамці телевізора. Місцезнаходження використовується один раз і ніде не зберігається.";

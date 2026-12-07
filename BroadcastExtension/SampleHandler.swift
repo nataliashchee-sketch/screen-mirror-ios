@@ -94,8 +94,14 @@ final class SampleHandler: RPBroadcastSampleHandler {
     }
 
     private func statusResponse() -> HTTPServer.Response {
-        lock.lock(); let isConfigured = configured; let failed = writer?.isFailed ?? false; lock.unlock()
-        let status = MirrorStatus(isStreaming: !failed && store.isReady, segmentCount: store.segmentCount, configured: isConfigured)
+        lock.lock()
+        let isConfigured = configured
+        let failed = writer?.isFailed ?? false
+        let dropped = writer?.droppedFrames ?? 0
+        lock.unlock()
+        let status = MirrorStatus(isStreaming: !failed && store.isReady, segmentCount: store.segmentCount, configured: isConfigured,
+                                  newestSequence: store.newestSequence, requestedSequence: store.lastRequestedSequence,
+                                  droppedFrames: dropped)
         let data = (try? JSONEncoder().encode(status)) ?? Data()
         return HTTPServer.Response(contentType: "application/json", body: .data(data))
     }

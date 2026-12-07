@@ -17,9 +17,7 @@
 "Automatic" = "Automatisch";
 "Light" = "Hell";
 "Dark" = "Dunkel";
-"Allow camera access in Settings to show the camera on TV." = "Erlaube den Kamerazugriff in den Einstellungen, um die Kamera auf dem Fernseher zu zeigen.";
 "Your iPhone is not connected to Wi-Fi." = "Dein iPhone ist nicht mit dem WLAN verbunden.";
-"Camera" = "Kamera";
 "The TV could not open the stream." = "Der Fernseher konnte den Stream nicht öffnen.";
 "Screen Mirroring" = "Bildschirmspiegelung";
 "Connect to a TV first." = "Verbinde dich zuerst mit einem Fernseher.";
@@ -47,10 +45,7 @@
 "Play on TV" = "Auf dem TV abspielen";
 "Browser" = "Browser";
 "Videos on this page" = "Videos auf dieser Seite";
-"Show your camera live on the TV" = "Zeige deine Kamera live auf dem Fernseher";
 "Microphone" = "Mikrofon";
-"Start Camera" = "Kamera starten";
-"Switch camera" = "Kamera wechseln";
 "Show tips" = "Tipps anzeigen";
 "Allow Local Network access" = "Zugriff auf lokales Netzwerk erlauben";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror braucht ihn, um Fernseher zu finden. Öffne die Einstellungen und aktiviere „Lokales Netzwerk“.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Bilder und Diashows";
 "Videos" = "Videos";
 "From your gallery" = "Aus deiner Mediathek";
-"Live from your iPhone" = "Live vom iPhone";
 "PDF, slides, laser pointer" = "PDF, Folien, Laserpointer";
 "Music" = "Musik";
 "Songs with cover art" = "Songs mit Cover";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Problembericht senden";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Wenn etwas nicht funktioniert, sende diesen Bericht an den Entwickler. Er enthält keine Fotos, Videos oder persönlichen Daten.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Senden fehlgeschlagen. Achte darauf, im selben WLAN wie der Fernseher zu sein, und versuche es erneut.";
+"Pair again" = "Erneut koppeln";
+"the TV did not answer" = "der Fernseher hat nicht geantwortet";
+"The TV did not answer. Make sure it is turned on and try again." = "Der Fernseher hat nicht geantwortet. Prüfen Sie, ob er eingeschaltet ist, und versuchen Sie es erneut.";

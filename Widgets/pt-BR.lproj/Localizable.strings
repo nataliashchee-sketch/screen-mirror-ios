@@ -17,9 +17,7 @@
 "Automatic" = "Automático";
 "Light" = "Claro";
 "Dark" = "Escuro";
-"Allow camera access in Settings to show the camera on TV." = "Permita o acesso à câmera em Ajustes para mostrá-la na TV.";
 "Your iPhone is not connected to Wi-Fi." = "Seu iPhone não está conectado ao Wi-Fi.";
-"Camera" = "Câmera";
 "The TV could not open the stream." = "A TV não conseguiu abrir a transmissão.";
 "Screen Mirroring" = "Espelhamento de tela";
 "Connect to a TV first." = "Conecte-se a uma TV primeiro.";
@@ -47,10 +45,7 @@
 "Play on TV" = "Reproduzir na TV";
 "Browser" = "Navegador";
 "Videos on this page" = "Vídeos nesta página";
-"Show your camera live on the TV" = "Mostre sua câmera ao vivo na TV";
 "Microphone" = "Microfone";
-"Start Camera" = "Iniciar câmera";
-"Switch camera" = "Trocar câmera";
 "Show tips" = "Mostrar dicas";
 "Allow Local Network access" = "Permitir acesso à rede local";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "O Screen Mirror precisa disso para encontrar TVs. Abra Ajustes e ative Rede Local.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Imagens e apresentações";
 "Videos" = "Vídeos";
 "From your gallery" = "Da sua galeria";
-"Live from your iPhone" = "Ao vivo do seu iPhone";
 "PDF, slides, laser pointer" = "PDF, slides, apontador laser";
 "Music" = "Música";
 "Songs with cover art" = "Músicas com capa";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Enviar relatório de problema";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Se algo não funcionar, envie este relatório ao desenvolvedor. Ele não contém fotos, vídeos nem dados pessoais.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Não foi possível enviar. Verifique se você está no mesmo Wi-Fi da TV e tente de novo.";
+"Pair again" = "Parear novamente";
+"the TV did not answer" = "a TV não respondeu";
+"The TV did not answer. Make sure it is turned on and try again." = "A TV não respondeu. Verifique se ela está ligada e tente novamente.";

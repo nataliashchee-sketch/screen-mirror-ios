@@ -17,9 +17,7 @@
 "Automatic" = "Automatico";
 "Light" = "Chiaro";
 "Dark" = "Scuro";
-"Allow camera access in Settings to show the camera on TV." = "Consenti l’accesso alla fotocamera in Impostazioni per mostrarla sulla TV.";
 "Your iPhone is not connected to Wi-Fi." = "Il tuo iPhone non è connesso al Wi-Fi.";
-"Camera" = "Fotocamera";
 "The TV could not open the stream." = "La TV non ha potuto aprire lo streaming.";
 "Screen Mirroring" = "Duplicazione schermo";
 "Connect to a TV first." = "Collegati prima a una TV.";
@@ -47,10 +45,7 @@
 "Play on TV" = "Riproduci sulla TV";
 "Browser" = "Browser";
 "Videos on this page" = "Video in questa pagina";
-"Show your camera live on the TV" = "Mostra la fotocamera dal vivo sulla TV";
 "Microphone" = "Microfono";
-"Start Camera" = "Avvia fotocamera";
-"Switch camera" = "Cambia fotocamera";
 "Show tips" = "Mostra suggerimenti";
 "Allow Local Network access" = "Consenti accesso alla rete locale";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror ne ha bisogno per trovare le TV. Apri Impostazioni e attiva Rete locale.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Immagini e presentazioni";
 "Videos" = "Video";
 "From your gallery" = "Dalla tua galleria";
-"Live from your iPhone" = "Dal vivo dal tuo iPhone";
 "PDF, slides, laser pointer" = "PDF, slide, puntatore laser";
 "Music" = "Musica";
 "Songs with cover art" = "Brani con copertina";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Invia una segnalazione";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Se qualcosa non funziona, invia questa segnalazione allo sviluppatore. Non contiene foto, video o dati personali.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Invio non riuscito. Assicurati di essere sullo stesso Wi-Fi della TV e riprova.";
+"Pair again" = "Associa di nuovo";
+"the TV did not answer" = "il televisore non ha risposto";
+"The TV did not answer. Make sure it is turned on and try again." = "Il televisore non ha risposto. Verifica che sia acceso e riprova.";

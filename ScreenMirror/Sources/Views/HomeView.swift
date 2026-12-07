@@ -41,10 +41,6 @@ struct HomeView: View {
                             FeatureTile(title: "Videos", subtitle: "From your gallery", systemName: "play.rectangle.fill", color: .pink)
                         }
                         .accessibilityIdentifier("tile.videos")
-                        NavigationLink { CameraCastView() } label: {
-                            FeatureTile(title: "Camera", subtitle: "Live from your iPhone", systemName: "camera.fill", color: .gray)
-                        }
-                        .accessibilityIdentifier("tile.camera")
                         NavigationLink { DocumentsCastView() } label: {
                             FeatureTile(title: "Documents", subtitle: "PDF, slides, laser pointer", systemName: "doc.richtext.fill", color: .blue)
                         }
@@ -122,7 +118,6 @@ struct HomeView: View {
         case .mirror: MirrorView()
         case .photos: PhotosCastView()
         case .videos: VideoCastView()
-        case .camera: CameraCastView()
         case .documents: DocumentsCastView()
         case .music: MusicCastView()
         case .browser: BrowserCastView()

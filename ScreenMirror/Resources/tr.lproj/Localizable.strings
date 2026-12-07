@@ -17,9 +17,7 @@
 "Automatic" = "Otomatik";
 "Light" = "Açık";
 "Dark" = "Koyu";
-"Allow camera access in Settings to show the camera on TV." = "Kamerayı TV’de göstermek için Ayarlar’da kamera erişimine izin ver.";
 "Your iPhone is not connected to Wi-Fi." = "iPhone’un Wi-Fi’ye bağlı değil.";
-"Camera" = "Kamera";
 "The TV could not open the stream." = "TV yayını açamadı.";
 "Screen Mirroring" = "Ekran Yansıtma";
 "Connect to a TV first." = "Önce bir TV’ye bağlan.";
@@ -47,10 +45,7 @@
 "Play on TV" = "TV’de Oynat";
 "Browser" = "Tarayıcı";
 "Videos on this page" = "Bu sayfadaki videolar";
-"Show your camera live on the TV" = "Kameranı TV’de canlı göster";
 "Microphone" = "Mikrofon";
-"Start Camera" = "Kamerayı Başlat";
-"Switch camera" = "Kamerayı değiştir";
 "Show tips" = "İpuçlarını göster";
 "Allow Local Network access" = "Yerel Ağ erişimine izin ver";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Resimler ve slayt gösterileri";
 "Videos" = "Videolar";
 "From your gallery" = "Galerinden";
-"Live from your iPhone" = "iPhone’undan canlı";
 "PDF, slides, laser pointer" = "PDF, slaytlar, lazer işaretçi";
 "Music" = "Müzik";
 "Songs with cover art" = "Kapak resimli şarkılar";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Sorun raporu gönder";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Bir şey çalışmıyorsa bu raporu geliştiriciye gönder. Fotoğraf, video veya kişisel veri içermez.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Gönderilemedi. TV ile aynı Wi-Fi’de olduğundan emin ol ve tekrar dene.";
+"Pair again" = "Yeniden eşle";
+"the TV did not answer" = "TV yanıt vermedi";
+"The TV did not answer. Make sure it is turned on and try again." = "TV yanıt vermedi. Açık olduğundan emin olup tekrar deneyin.";

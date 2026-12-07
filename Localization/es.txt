@@ -17,9 +17,7 @@ Detener transmisión
 Automático
 Claro
 Oscuro
-Permite el acceso a la cámara en Ajustes para mostrarla en la tele.
 Tu iPhone no está conectado a Wi-Fi.
-Cámara
 El televisor no pudo abrir la transmisión.
 Duplicado de pantalla
 Conéctate primero a un televisor.
@@ -47,10 +45,7 @@ Aún no hay vídeo
 Ver en la tele
 Navegador
 Vídeos en esta página
-Muestra tu cámara en directo en la tele
 Micrófono
-Iniciar cámara
-Cambiar cámara
 Mostrar consejos
 Permitir acceso a la red local
 Screen Mirror lo necesita para encontrar televisores. Abre Ajustes y activa «Red local».
@@ -152,7 +147,6 @@ Fotos
 Imágenes y presentaciones
 Vídeos
 De tu fototeca
-En directo desde el iPhone
 PDF, diapositivas, láser
 Música
 Canciones con portada
@@ -301,3 +295,6 @@ Arriba, escribe el nombre del sitio o pega el enlace de la página con el vídeo
 Enviar un informe de problema
 Si algo no funciona, envía este informe al desarrollador. No contiene fotos, vídeos ni datos personales.
 No se pudo enviar. Asegúrate de estar en la misma Wi-Fi que la TV e inténtalo de nuevo.
+Volver a vincular
+el televisor no respondió
+El televisor no respondió. Comprueba que está encendido e inténtalo de nuevo.

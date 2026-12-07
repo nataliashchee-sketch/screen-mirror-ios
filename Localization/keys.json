@@ -18,9 +18,7 @@
   "Automatic",
   "Light",
   "Dark",
-  "Allow camera access in Settings to show the camera on TV.",
   "Your iPhone is not connected to Wi-Fi.",
-  "Camera",
   "The TV could not open the stream.",
   "Screen Mirroring",
   "Connect to a TV first.",
@@ -48,10 +46,7 @@
   "Play on TV",
   "Browser",
   "Videos on this page",
-  "Show your camera live on the TV",
   "Microphone",
-  "Start Camera",
-  "Switch camera",
   "Show tips",
   "Allow Local Network access",
   "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network.",
@@ -153,7 +148,6 @@
   "Pictures and slideshows",
   "Videos",
   "From your gallery",
-  "Live from your iPhone",
   "PDF, slides, laser pointer",
   "Music",
   "Songs with cover art",
@@ -301,5 +295,8 @@
   "Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent.",
   "Send a problem report",
   "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data.",
-  "Could not send. Make sure you are on the same Wi-Fi as the TV and try again."
+  "Could not send. Make sure you are on the same Wi-Fi as the TV and try again.",
+  "Pair again",
+  "the TV did not answer",
+  "The TV did not answer. Make sure it is turned on and try again."
 ]

@@ -17,9 +17,7 @@ Yayını Durdur
 Otomatik
 Açık
 Koyu
-Kamerayı TV’de göstermek için Ayarlar’da kamera erişimine izin ver.
 iPhone’un Wi-Fi’ye bağlı değil.
-Kamera
 TV yayını açamadı.
 Ekran Yansıtma
 Önce bir TV’ye bağlan.
@@ -47,10 +45,7 @@ Henüz video yok
 TV’de Oynat
 Tarayıcı
 Bu sayfadaki videolar
-Kameranı TV’de canlı göster
 Mikrofon
-Kamerayı Başlat
-Kamerayı değiştir
 İpuçlarını göster
 Yerel Ağ erişimine izin ver
 Screen Mirror TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.
@@ -152,7 +147,6 @@ Fotoğraflar
 Resimler ve slayt gösterileri
 Videolar
 Galerinden
-iPhone’undan canlı
 PDF, slaytlar, lazer işaretçi
 Müzik
 Kapak resimli şarkılar
@@ -301,3 +295,6 @@ Site adı yaz veya bağlantı yapıştır
 Sorun raporu gönder
 Bir şey çalışmıyorsa bu raporu geliştiriciye gönder. Fotoğraf, video veya kişisel veri içermez.
 Gönderilemedi. TV ile aynı Wi-Fi’de olduğundan emin ol ve tekrar dene.
+Yeniden eşle
+TV yanıt vermedi
+TV yanıt vermedi. Açık olduğundan emin olup tekrar deneyin.

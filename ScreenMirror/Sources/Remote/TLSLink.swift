@@ -13,7 +13,10 @@ final class TLSLink {
     private var connection: NWConnection?
     private var buffer = Data()
 
-    func connect(to endpoint: NWEndpoint, identity: SecIdentity) async throws {
+    /// Connects, giving up after `timeout` seconds (a TV that accepts the
+    /// connection but never finishes the secure handshake would otherwise
+    /// leave the app waiting forever).
+    func connect(to endpoint: NWEndpoint, identity: SecIdentity, timeout: TimeInterval = 10) async throws {
         let tls = NWProtocolTLS.Options()
         if let secIdentity = sec_identity_create(identity) {
             sec_protocol_options_set_local_identity(tls.securityProtocolOptions, secIdentity)
@@ -31,6 +34,12 @@ final class TLSLink {
         self.connection = connection
         try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
             var resumed = false
+            queue.asyncAfter(deadline: .now() + timeout) {
+                guard !resumed else { return }
+                resumed = true
+                continuation.resume(throwing: RemoteError.connection(String(localized: "the TV did not answer")))
+                connection.cancel()
+            }
             connection.stateUpdateHandler = { [weak self] state in
                 switch state {
                 case .ready:

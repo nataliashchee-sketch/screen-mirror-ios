@@ -17,9 +17,7 @@
 "Automatic" = "Автоматично";
 "Light" = "Світла";
 "Dark" = "Темна";
-"Allow camera access in Settings to show the camera on TV." = "Дозвольте доступ до камери в Параметрах, щоб показувати її на телевізорі.";
 "Your iPhone is not connected to Wi-Fi." = "Ваш iPhone не підключений до Wi-Fi.";
-"Camera" = "Камера";
 "The TV could not open the stream." = "Телевізор не зміг відкрити трансляцію.";
 "Screen Mirroring" = "Дзеркалення екрана";
 "Connect to a TV first." = "Спершу підключіться до телевізора.";
@@ -47,10 +45,7 @@
 "Play on TV" = "На телевізор";
 "Browser" = "Браузер";
 "Videos on this page" = "Відео на цій сторінці";
-"Show your camera live on the TV" = "Показуйте камеру наживо на телевізорі";
 "Microphone" = "Мікрофон";
-"Start Camera" = "Увімкнути камеру";
-"Switch camera" = "Змінити камеру";
 "Show tips" = "Показувати підказки";
 "Allow Local Network access" = "Дозвольте доступ до локальної мережі";
 "Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Це потрібно, щоб знайти телевізори. Відкрийте Параметри й увімкніть «Локальна мережа».";
@@ -152,7 +147,6 @@
 "Pictures and slideshows" = "Знімки і слайдшоу";
 "Videos" = "Відео";
 "From your gallery" = "З вашої медіатеки";
-"Live from your iPhone" = "Наживо з iPhone";
 "PDF, slides, laser pointer" = "PDF, слайди, указка";
 "Music" = "Музика";
 "Songs with cover art" = "Пісні з обкладинками";
@@ -301,3 +295,6 @@
 "Send a problem report" = "Надіслати звіт про проблему";
 "If something doesn’t work, send this report to the developer. It contains no photos, videos or personal data." = "Якщо щось не працює, надішліть цей звіт розробнику. У ньому немає фото, відео чи особистих даних.";
 "Could not send. Make sure you are on the same Wi-Fi as the TV and try again." = "Не вдалося надіслати. Переконайтеся, що ви в тій самій мережі Wi-Fi, що й телевізор, і спробуйте ще раз.";
+"Pair again" = "Під'єднати заново";
+"the TV did not answer" = "телевізор не відповів";
+"The TV did not answer. Make sure it is turned on and try again." = "Телевізор не відповів. Перевірте, що він увімкнений, і спробуйте ще раз.";

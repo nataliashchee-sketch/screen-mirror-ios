@@ -65,7 +65,7 @@ struct QuickActionsView: View {
                     action(.mirror, "rectangle.on.rectangle", "Mirror")
                     action(.photos, "photo.fill", "Photos")
                     action(.videos, "play.rectangle.fill", "Videos")
-                    action(.camera, "camera.fill", "Camera")
+                    action(.remote, "appletvremote.gen4.fill", "Remote")
                 }
             }
         }

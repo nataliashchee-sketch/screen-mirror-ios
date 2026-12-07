@@ -1,6 +1,4 @@
 "CFBundleDisplayName" = "Screen Mirror";
 "NSLocalNetworkUsageDescription" = "Screen Mirror, ekranını, fotoğraflarını ve videolarını göstermek için Wi-Fi’ndeki TV’leri arar.";
 "NSPhotoLibraryUsageDescription" = "TV’de gösterilecek fotoğraf ve videoları seç.";
-"NSCameraUsageDescription" = "Kameranı TV’de canlı göster.";
-"NSMicrophoneUsageDescription" = "Mikrofon sesini kamerayla birlikte TV’ye gönder.";
 "NSLocationWhenInUseUsageDescription" = "Fotoğraf çerçevesinde yerel hava durumunu gösterir. Konumun bir kez kullanılır ve asla kaydedilmez.";

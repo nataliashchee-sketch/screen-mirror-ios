@@ -20,7 +20,6 @@ final class CastManager {
         case video(String)
         case audio(String)
         case document(String)
-        case camera
         case web(String)
         case frame
     }
@@ -69,7 +68,6 @@ final class CastManager {
         case .video(let name): title = name; symbol = "play.rectangle.fill"
         case .audio(let name): title = name; symbol = "music.note"
         case .document(let name): title = name; symbol = "doc.richtext"
-        case .camera: title = String(localized: "Camera"); symbol = "camera.fill"
         case .web(let name): title = name; symbol = "safari"
         case .frame: title = String(localized: "Photo Frame"); symbol = "photo.artframe"
         }
@@ -192,12 +190,12 @@ final class CastManager {
         }
     }
 
-    /// When a live stream (screen or camera) stops on the TV with an error,
+    /// When the screen mirroring stream stops on the TV with an error,
     /// load it again, a few times at most.
     private func recoverIfNeeded(_ status: PlaybackStatus) {
         if status.state == .playing { recoveryAttempts = 0; return }
         guard status.state == .idle, status.idleReason == "ERROR",
-              activity == .mirroring || activity == .camera,
+              activity == .mirroring,
               let media = lastMedia, media.isLive, recoveryAttempts < 3, let player else { return }
         recoveryAttempts += 1
         DiagnosticsLog.shared.add("recover live stream (\(recoveryAttempts))")
@@ -211,7 +209,7 @@ final class CastManager {
         let needed: Bool
         switch activity {
         case .none, .mirroring, .photo, .document: needed = keepsAppAwake
-        case .video, .audio, .camera, .web, .frame: needed = true
+        case .video, .audio, .web, .frame: needed = true
         }
         BackgroundKeeper.shared.setActive(needed)
     }

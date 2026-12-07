@@ -16,15 +16,34 @@ public final class HLSSegmentStore {
     private let windowSize: Int
     private let minimumSegments: Int
     /// Segments kept after they leave the playlist, for players that are a little behind.
-    private let extraRetained = 4
+    private let extraRetained = 2
+    private let targetDuration: Int
+    /// Newest segment a TV has asked for, and when (to spot a TV that fell behind).
+    private var lastRequested = -1
 
     /// - Parameters:
-    ///   - windowSize: segments listed in the playlist.
+    ///   - windowSize: segments listed in the playlist. Kept small so the TV
+    ///     starts close to "now" and can't drift far behind.
     ///   - minimumSegments: segments needed before the playlist is served, so
     ///     the TV starts with a small buffer instead of stalling right away.
-    public init(windowSize: Int = 10, minimumSegments: Int = 3) {
+    ///   - targetDuration: the playlist's target duration in whole seconds.
+    ///     It never changes while the stream runs (players stall if it does).
+    public init(windowSize: Int = 6, minimumSegments: Int = 3, targetDuration: Int = 1) {
         self.windowSize = windowSize
         self.minimumSegments = max(1, minimumSegments)
+        self.targetDuration = max(1, targetDuration)
+    }
+
+    /// Sequence number of the newest segment, or -1.
+    public var newestSequence: Int {
+        lock.lock(); defer { lock.unlock() }
+        return segments.last?.sequence ?? -1
+    }
+
+    /// Sequence number of the newest segment a TV downloaded, or -1.
+    public var lastRequestedSequence: Int {
+        lock.lock(); defer { lock.unlock() }
+        return lastRequested
     }
 
     /// Segments currently listed in the playlist.
@@ -44,6 +63,7 @@ public final class HLSSegmentStore {
         initSegment = nil
         segments.removeAll()
         nextSequence = 0
+        lastRequested = -1
     }
 
     public func setInitialization(_ data: Data) {
@@ -68,26 +88,30 @@ public final class HLSSegmentStore {
 
     public func segment(sequence: Int) -> Data? {
         lock.lock(); defer { lock.unlock() }
-        return segments.first(where: { $0.sequence == sequence })?.data
+        guard let data = segments.first(where: { $0.sequence == sequence })?.data else { return nil }
+        lastRequested = max(lastRequested, sequence)
+        return data
     }
 
     /// Builds the live playlist. Returns nil until there is something to play.
     public func playlist() -> String? {
         lock.lock(); defer { lock.unlock() }
         guard initSegment != nil, segments.count >= minimumSegments else { return nil }
-        return HLSSegmentStore.render(segments: Array(segments.suffix(windowSize)))
+        return HLSSegmentStore.render(segments: Array(segments.suffix(windowSize)), targetDuration: targetDuration)
     }
 
-    static func render(segments: [Segment]) -> String {
-        // The target duration must never change while the stream runs, or
-        // players stall. Segments are about 1 second, so 2 is always safe.
-        let target = max(2, Int((segments.map(\.duration).max() ?? 1).rounded(.up)))
+    static func render(segments: [Segment], targetDuration: Int) -> String {
+        // Segments are about half a second, so a 1-second target is always
+        // valid and lets the TV play close to real time.
+        let target = targetDuration
         var lines = [
             "#EXTM3U",
             "#EXT-X-VERSION:7",
             "#EXT-X-TARGETDURATION:\(target)",
             "#EXT-X-MEDIA-SEQUENCE:\(segments.first?.sequence ?? 0)",
             "#EXT-X-INDEPENDENT-SEGMENTS",
+            // Start about 2 seconds before "now" instead of at the oldest segment.
+            "#EXT-X-START:TIME-OFFSET=-2.0",
             "#EXT-X-MAP:URI=\"init.mp4\""
         ]
         for segment in segments {

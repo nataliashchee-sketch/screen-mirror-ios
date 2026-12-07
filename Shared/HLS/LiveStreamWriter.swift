@@ -3,7 +3,14 @@ import CoreMedia
 import CoreVideo
 import UniformTypeIdentifiers
 
-/// Encodes the screen (and app audio) into 1-second fMP4 HLS segments.
+/// Encodes the screen (and app audio) into short fMP4 HLS segments.
+///
+/// Low delay rules:
+/// - every frame is stamped with the iPhone clock at the moment it is written,
+///   so the stream can never fall behind real time;
+/// - if frames arrive faster than they can be encoded, only the newest waits,
+///   older ones are dropped instead of queuing up;
+/// - audio is kept in step with the same clock.
 final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     let store: HLSSegmentStore
     private let config: MirrorConfig
@@ -18,6 +25,18 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     private var repeatTimer: DispatchSourceTimer?
     private var sessionStartTime = CMTime.positiveInfinity
     private var failed = false
+    /// Host clock time of the first frame; media time starts at `mediaTimeOffset`.
+    private var clockOrigin: CMTime?
+    private let mediaTimeOffset = CMTime(seconds: 10, preferredTimescale: 600)
+    /// The newest frame waiting to be encoded (older waiting frames are dropped).
+    private var pendingFrame: CVPixelBuffer?
+    private var drainScheduled = false
+    private let pendingLock = NSLock()
+    /// Frames dropped because the encoder was busy (for the problem report).
+    private(set) var droppedFrames = 0
+
+    /// Length of one HLS segment in seconds.
+    static let segmentSeconds = 0.5
 
     /// Repeat the last frame when the picture doesn't change (screen mirroring).
     /// Off for the camera, which sends frames all the time.
@@ -44,7 +63,7 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     private func setUp(width: Int, height: Int) {
         let writer = AVAssetWriter(contentType: UTType(AVFileType.mp4.rawValue)!)
         writer.outputFileTypeProfile = .mpeg4AppleHLS
-        writer.preferredOutputSegmentInterval = CMTime(seconds: 1, preferredTimescale: 1)
+        writer.preferredOutputSegmentInterval = CMTime(seconds: LiveStreamWriter.segmentSeconds, preferredTimescale: 600)
         writer.delegate = self
         let (w, h) = LiveStreamWriter.outputSize(width: width, height: height, maxDimension: config.quality.maxDimension)
         let videoSettings: [String: Any] = [
@@ -55,8 +74,9 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
             AVVideoCompressionPropertiesKey: [
                 AVVideoAverageBitRateKey: config.quality.bitrate,
                 AVVideoExpectedSourceFrameRateKey: config.quality.frameRate,
-                AVVideoMaxKeyFrameIntervalKey: config.quality.frameRate,
-                AVVideoMaxKeyFrameIntervalDurationKey: 1,
+                // A key frame starts every segment.
+                AVVideoMaxKeyFrameIntervalKey: max(1, Int(Double(config.quality.frameRate) * LiveStreamWriter.segmentSeconds)),
+                AVVideoMaxKeyFrameIntervalDurationKey: LiveStreamWriter.segmentSeconds,
                 AVVideoAllowFrameReorderingKey: false,
                 AVVideoProfileLevelKey: AVVideoProfileLevelH264HighAutoLevel
             ]
@@ -86,26 +106,73 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
 
     func appendVideo(_ sampleBuffer: CMSampleBuffer) {
         guard let pixelBuffer = CMSampleBufferGetImageBuffer(sampleBuffer) else { return }
-        appendVideo(pixelBuffer: pixelBuffer, time: CMSampleBufferGetPresentationTimeStamp(sampleBuffer))
+        appendVideo(pixelBuffer: pixelBuffer)
     }
 
-    /// Appends a frame with a host-clock timestamp (camera, rendered content).
-    func appendVideo(pixelBuffer: CVPixelBuffer, time: CMTime = CMClockGetTime(CMClockGetHostTimeClock())) {
+    /// Queues a frame. Only the newest frame waits: if the encoder is still
+    /// busy with an earlier one, the waiting frame is replaced, never queued.
+    func appendVideo(pixelBuffer: CVPixelBuffer) {
+        pendingLock.lock()
+        if pendingFrame != nil { droppedFrames += 1 }
+        pendingFrame = pixelBuffer
+        let schedule = !drainScheduled
+        drainScheduled = true
+        pendingLock.unlock()
+        guard schedule else { return }
         queue.async { [self] in
-            append(pixelBuffer: pixelBuffer, at: time)
-            if repeatsFrames { lastPixelBuffer = pixelBuffer }
+            pendingLock.lock()
+            let frame = pendingFrame
+            pendingFrame = nil
+            drainScheduled = false
+            pendingLock.unlock()
+            guard let frame else { return }
+            append(pixelBuffer: frame, at: hostNow())
+            if repeatsFrames { lastPixelBuffer = frame }
             startRepeatTimerIfNeeded()
         }
     }
 
     func appendAudio(_ sampleBuffer: CMSampleBuffer) {
+        let arrived = hostNow()
+        let sourceTime = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
+        let duration = LiveStreamWriter.audioDuration(sampleBuffer)
         queue.async { [self] in
             guard sessionStarted, audioInput != nil, writer?.status == .writing else { return }
             guard let samples = audioTrack.convert(sampleBuffer) else { return }
-            let time = CMSampleBufferGetPresentationTimeStamp(sampleBuffer)
-            guard time.isValid else { return }
+            let time = LiveStreamWriter.audioTime(source: sourceTime, arrived: arrived, duration: duration)
             writeAudio(samples, at: time)
         }
+    }
+
+    /// Where a piece of app audio belongs on the iPhone clock. Uses the time
+    /// iOS gave it when that is plausible; otherwise the moment it arrived.
+    /// This keeps sound from ever running ahead of, or far behind, the picture.
+    static func audioTime(source: CMTime, arrived: CMTime, duration: CMTime) -> CMTime {
+        let fallback = CMTimeSubtract(arrived, duration)
+        guard source.isValid, source.isNumeric else { return fallback }
+        let offset = CMTimeGetSeconds(CMTimeSubtract(arrived, source))
+        return (offset >= -0.1 && offset <= 1.0) ? source : fallback
+    }
+
+    static func audioDuration(_ sampleBuffer: CMSampleBuffer) -> CMTime {
+        var rate = 44_100.0
+        if let description = CMSampleBufferGetFormatDescription(sampleBuffer),
+           let asbd = CMAudioFormatDescriptionGetStreamBasicDescription(description)?.pointee,
+           asbd.mSampleRate > 0 {
+            rate = asbd.mSampleRate
+        }
+        return CMTime(seconds: Double(CMSampleBufferGetNumSamples(sampleBuffer)) / rate, preferredTimescale: 48_000)
+    }
+
+    private func hostNow() -> CMTime {
+        CMClockGetTime(CMClockGetHostTimeClock())
+    }
+
+    /// Converts iPhone clock time to stream time (starts at 10 s, never negative).
+    private func mediaTime(_ host: CMTime) -> CMTime {
+        let origin = clockOrigin ?? host
+        if clockOrigin == nil { clockOrigin = host }
+        return CMTimeAdd(CMTimeSubtract(host, origin), mediaTimeOffset)
     }
 
     // MARK: Continuous audio
@@ -122,11 +189,12 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         CMTimeAdd(sessionStartTime, CMTime(value: audioFrames, timescale: CMTimeScale(AudioTrackConverter.sampleRate)))
     }
 
-    private func writeAudio(_ samples: [Int16], at time: CMTime) {
+    private func writeAudio(_ samples: [Int16], at hostTime: CMTime) {
         var samples = samples
+        let time = mediaTime(hostTime)
         let gap = CMTimeGetSeconds(CMTimeSubtract(time, audioCursor))
         if gap > 0.03 {
-            writeSilence(seconds: gap)
+            writeSilence(seconds: min(gap, 2))
         } else if gap < -0.03 {
             // Already covered by silence: drop the overlapping start.
             let overlap = Int(-gap * AudioTrackConverter.sampleRate) * AudioTrackConverter.channels
@@ -136,10 +204,11 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         appendAudioSamples(samples)
     }
 
-    private func fillAudioGap(now: CMTime) {
+    private func fillAudioGap(now hostTime: CMTime) {
         guard sessionStarted, audioInput != nil, writer?.status == .writing else { return }
+        let now = mediaTime(hostTime)
         let behind = CMTimeGetSeconds(CMTimeSubtract(now, audioCursor))
-        if behind > 0.35 { writeSilence(seconds: behind - 0.15) }
+        if behind > 0.25 { writeSilence(seconds: min(behind - 0.1, 2)) }
     }
 
     private func writeSilence(seconds: Double) {
@@ -161,8 +230,9 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         audioFrames += Int64(frames)
     }
 
-    private func append(pixelBuffer: CVPixelBuffer, at time: CMTime) {
+    private func append(pixelBuffer: CVPixelBuffer, at hostTime: CMTime) {
         guard !failed else { return }
+        let time = mediaTime(hostTime)
         if writer == nil {
             setUp(width: CVPixelBufferGetWidth(pixelBuffer), height: CVPixelBufferGetHeight(pixelBuffer))
         }
@@ -187,13 +257,13 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
     private func startRepeatTimerIfNeeded() {
         guard repeatTimer == nil else { return }
         let timer = DispatchSource.makeTimerSource(queue: queue)
-        timer.schedule(deadline: .now() + 0.2, repeating: 0.2)
+        timer.schedule(deadline: .now() + 0.1, repeating: 0.1)
         timer.setEventHandler { [weak self] in
             guard let self else { return }
-            let now = CMClockGetTime(CMClockGetHostTimeClock())
+            let now = self.hostNow()
             self.fillAudioGap(now: now)
             guard let buffer = self.lastPixelBuffer, self.lastVideoTime.isValid else { return }
-            if CMTimeGetSeconds(CMTimeSubtract(now, self.lastVideoTime)) > 0.19 {
+            if CMTimeGetSeconds(CMTimeSubtract(self.mediaTime(now), self.lastVideoTime)) > 0.09 {
                 self.append(pixelBuffer: buffer, at: now)
             }
         }
@@ -223,8 +293,8 @@ final class LiveStreamWriter: NSObject, AVAssetWriterDelegate {
         case .separable:
             let duration = segmentReport?.trackReports.first(where: { $0.mediaType == .video })?.duration
                 ?? segmentReport?.trackReports.first?.duration
-            let seconds = duration.map(CMTimeGetSeconds) ?? 1
-            store.append(segmentData, duration: seconds.isFinite ? seconds : 1)
+            let seconds = duration.map(CMTimeGetSeconds) ?? LiveStreamWriter.segmentSeconds
+            store.append(segmentData, duration: seconds.isFinite && seconds > 0 ? seconds : LiveStreamWriter.segmentSeconds)
         @unknown default:
             break
         }
