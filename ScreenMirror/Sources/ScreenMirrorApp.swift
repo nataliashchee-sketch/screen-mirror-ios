@@ -6,6 +6,9 @@ final class AppDelegate: NSObject, UIApplicationDelegate {
         didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
     ) -> Bool {
         AppAnalytics.configureIfPossible(enabled: UserDefaults.standard.object(forKey: "analytics") as? Bool ?? true)
+        RemoteIntentBridge.handle = { name in
+            await RemoteCommandHandler.handle(name)
+        }
         return true
     }
 }

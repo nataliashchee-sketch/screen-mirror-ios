@@ -8,7 +8,9 @@ struct BrowserCastView: View {
     @State private var address = ""
     @State private var showVideos = false
     @State private var showDevices = false
+    @State private var showLibrary = false
     @FocusState private var addressFocused: Bool
+    private var library: BrowserLibrary { .shared }
 
     var body: some View {
         VStack(spacing: 0) {
@@ -23,6 +25,16 @@ struct BrowserCastView: View {
                     .onSubmit { model.open(address) }
                 if !address.isEmpty && addressFocused {
                     Button { address = "" } label: { Image(systemName: "xmark.circle.fill").foregroundStyle(.secondary) }
+                } else if let url = model.currentURL {
+                    Button {
+                        library.toggleBookmark(url: url, title: model.title)
+                        Feedback.selection()
+                    } label: {
+                        Image(systemName: library.isBookmarked(url) ? "star.fill" : "star")
+                            .foregroundStyle(library.isBookmarked(url) ? .yellow : .secondary)
+                    }
+                    .accessibilityLabel(Text(library.isBookmarked(url) ? "Remove from Bookmarks" : "Add to Bookmarks"))
+                    .accessibilityIdentifier("button.bookmark")
                 }
             }
             .padding(10)
@@ -37,12 +49,10 @@ struct BrowserCastView: View {
             WebView(model: model)
                 .overlay {
                     if model.currentURL == nil {
-                        ContentUnavailableView {
-                            Label("Videos from websites", systemImage: "safari")
-                        } description: {
-                            Text("Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent.")
+                        BrowserStartPage(library: library) { site in
+                            address = site.host
+                            model.open(site.url.absoluteString)
                         }
-                        .background(Color(.systemBackground))
                     }
                 }
         }
@@ -51,6 +61,9 @@ struct BrowserCastView: View {
                 Button { model.webView?.goBack() } label: { Image(systemName: "chevron.left") }.disabled(!model.canGoBack)
                 Button { model.webView?.goForward() } label: { Image(systemName: "chevron.right") }.disabled(!model.canGoForward)
                 Button { model.webView?.reload() } label: { Image(systemName: "arrow.clockwise") }
+                Button { showLibrary = true } label: { Image(systemName: "book") }
+                    .accessibilityLabel(Text("Bookmarks and History"))
+                    .accessibilityIdentifier("button.browserLibrary")
                 Spacer()
                 Button {
                     guard cast.isConnected else { showDevices = true; return }
@@ -86,6 +99,13 @@ struct BrowserCastView: View {
             }
         }
         .sheet(isPresented: $showDevices) { DevicePickerView() }
+        .sheet(isPresented: $showLibrary) {
+            BrowserLibraryView(library: library) { site in
+                showLibrary = false
+                address = site.host
+                model.open(site.url.absoluteString)
+            }
+        }
     }
 
     private func castVideo(_ video: BrowserModel.WebVideo) async {
@@ -239,6 +259,12 @@ final class BrowserModel: NSObject, WKNavigationDelegate, WKScriptMessageHandler
         videos.removeAll()
     }
 
+    func webView(_ webView: WKWebView, didFinish navigation: WKNavigation!) {
+        if let url = webView.url {
+            BrowserLibrary.shared.addToHistory(url: url, title: webView.title ?? "")
+        }
+    }
+
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
         guard let body = message.body as? [String: Any], let text = body["u"] as? String,
               let url = URL(string: text), url.scheme?.hasPrefix("http") == true, !Self.isAd(url) else { return }
@@ -270,4 +296,156 @@ struct WebView: UIViewRepresentable {
     let model: BrowserModel
     func makeUIView(context: Context) -> WKWebView { model.makeWebView() }
     func updateUIView(_ uiView: WKWebView, context: Context) {}
+}
+
+/// Shown before a page is opened: saved sites and recent sites.
+struct BrowserStartPage: View {
+    let library: BrowserLibrary
+    let open: (BrowserLibrary.Site) -> Void
+
+    private let columns = [GridItem(.adaptive(minimum: 76), spacing: 12)]
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 22) {
+                if !library.bookmarks.isEmpty {
+                    VStack(alignment: .leading, spacing: 12) {
+                        Text("Bookmarks").font(.title3.bold())
+                        LazyVGrid(columns: columns, spacing: 14) {
+                            ForEach(library.bookmarks) { site in
+                                Button { open(site) } label: { SiteTile(site: site) }
+                                    .buttonStyle(.plain)
+                            }
+                        }
+                    }
+                }
+                if !library.history.isEmpty {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text("Recently Opened").font(.title3.bold())
+                        ForEach(library.history.prefix(8)) { site in
+                            Button { open(site) } label: { SiteRow(site: site) }
+                                .buttonStyle(.plain)
+                            Divider()
+                        }
+                    }
+                }
+                VStack(alignment: .leading, spacing: 8) {
+                    Label("Videos from websites", systemImage: "safari").font(.headline)
+                    Text("Type the site name or paste a link to the page with the video at the top and tap Go. Start the video on the page. When the TV button turns blue, tap “Play on TV”. Videos protected by the website (for example Netflix or YouTube) cannot be sent.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                    Text("Tap the star to save a site. Saved and recent sites appear here.")
+                        .font(.subheadline)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            .padding()
+        }
+        .background(Color(.systemBackground))
+    }
+}
+
+/// A round letter icon with the site name under it.
+struct SiteTile: View {
+    let site: BrowserLibrary.Site
+
+    var body: some View {
+        VStack(spacing: 6) {
+            SiteIcon(site: site, size: 56)
+            Text(site.host.isEmpty ? site.displayTitle : site.host)
+                .font(.caption)
+                .lineLimit(1)
+                .foregroundStyle(.primary)
+        }
+        .frame(maxWidth: .infinity)
+    }
+}
+
+struct SiteRow: View {
+    let site: BrowserLibrary.Site
+
+    var body: some View {
+        HStack(spacing: 12) {
+            SiteIcon(site: site, size: 36)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(site.displayTitle).lineLimit(1).foregroundStyle(.primary)
+                Text(site.host).font(.footnote).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Spacer()
+        }
+        .contentShape(Rectangle())
+    }
+}
+
+struct SiteIcon: View {
+    let site: BrowserLibrary.Site
+    let size: CGFloat
+
+    private var color: Color {
+        let palette: [Color] = [.blue, .purple, .pink, .orange, .teal, .green, .indigo, .red]
+        let sum = site.host.unicodeScalars.reduce(0) { $0 + Int($1.value) }
+        return palette[sum % palette.count]
+    }
+
+    var body: some View {
+        Text(String(site.host.first ?? "•").uppercased())
+            .font(.system(size: size * 0.45, weight: .bold, design: .rounded))
+            .foregroundStyle(.white)
+            .frame(width: size, height: size)
+            .background(color.gradient, in: RoundedRectangle(cornerRadius: size * 0.27, style: .continuous))
+    }
+}
+
+/// Bookmarks and history in one sheet with two tabs.
+struct BrowserLibraryView: View {
+    let library: BrowserLibrary
+    let open: (BrowserLibrary.Site) -> Void
+    @State private var tab = 0
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            List {
+                if tab == 0 {
+                    if library.bookmarks.isEmpty {
+                        Text("No bookmarks yet. Tap the star next to the address to save a site.").foregroundStyle(.secondary)
+                    }
+                    ForEach(library.bookmarks) { site in
+                        Button { open(site) } label: { SiteRow(site: site) }.buttonStyle(.plain)
+                    }
+                    .onDelete { library.removeBookmarks(at: $0) }
+                } else {
+                    if library.history.isEmpty {
+                        Text("Sites you open will appear here.").foregroundStyle(.secondary)
+                    }
+                    ForEach(library.history) { site in
+                        Button { open(site) } label: { SiteRow(site: site) }.buttonStyle(.plain)
+                    }
+                    .onDelete { library.removeHistory(at: $0) }
+                }
+            }
+            .safeAreaInset(edge: .top) {
+                Picker("Show", selection: $tab) {
+                    Text("Bookmarks").tag(0)
+                    Text("History").tag(1)
+                }
+                .pickerStyle(.segmented)
+                .padding(.horizontal)
+                .padding(.vertical, 8)
+                .background(.bar)
+            }
+            .navigationTitle(tab == 0 ? String(localized: "Bookmarks") : String(localized: "History"))
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Done") { dismiss() }
+                }
+                if tab == 1 && !library.history.isEmpty {
+                    ToolbarItem(placement: .destructiveAction) {
+                        Button("Clear") { library.clearHistory() }
+                    }
+                }
+            }
+        }
+    }
 }

@@ -1,4 +1,5 @@
 "CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Screen Mirrorは、画面・写真・ビデオを表示するためにWi-Fi上のテレビを検索します。";
+"NSLocalNetworkUsageDescription" = "Screen Mirror は Wi-Fi ネットワーク上のテレビを探し、写真・ビデオ・音楽を表示したりリモコンとして使ったりします。";
 "NSPhotoLibraryUsageDescription" = "テレビに表示する写真とビデオを選びます。";
 "NSLocationWhenInUseUsageDescription" = "フォトフレームに現地の天気を表示します。位置情報は一度だけ使用され、保存されません。";
+"NSAppleMusicUsageDescription" = "iPhone のミュージックライブラリから曲を選んでテレビで再生します。";

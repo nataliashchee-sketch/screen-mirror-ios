@@ -298,3 +298,115 @@ Gönderilemedi. TV ile aynı Wi-Fi’de olduğundan emin ol ve tekrar dene.
 Yeniden eşle
 TV yanıt vermedi
 TV yanıt vermedi. Açık olduğundan emin olup tekrar deneyin.
+Yer imleri ve geçmiş
+Yer imleri
+Son açılanlar
+Bir siteyi kaydetmek için yıldıza dokunun. Kayıtlı ve son siteler burada görünür.
+Henüz yer imi yok. Bir siteyi kaydetmek için adresin yanındaki yıldıza dokunun.
+Açtığınız siteler burada görünür.
+Göster
+Geçmiş
+Temizle
+Yakınlaştırmayı sıfırla
+Büyüteç
+Şarkılar, Spotify, YouTube Music
+İnternet radyosu
+Binlerce ücretsiz istasyon
+PDF, slaytlar, büyüteç
+Müzikli slayt gösterisi
+Fotoğraflar, bir şarkı ve yumuşak geçişler
+TV kumandası
+TV'nizi kontrol edin, YouTube, Netflix ve dahasını tek dokunuşla açın
+Aşağıdan şarkı, radyo veya bağlantı ekleyin
+Şarkılar ekleniyor…
+Dosyalar
+MP3, M4A, WAV ve daha fazlası
+iPhone müzik arşivi
+Satın alınan veya eşzamanlanan şarkılar
+Bağlantı
+Şarkı veya yayın adresi
+Müzik ekle
+TV'de müzik hizmetleri
+Uygulamayı kumanda ile Android TV veya Google TV'de açar, müziği orada seçersiniz. iPhone'daki Spotify'da TV'de çalmak için cihazlar düğmesine de dokunabilirsiniz. Apple Music şarkıları Apple tarafından korunur ve başka uygulamalar TV'ye gönderemez.
+Bağlantıyı çal
+https://…
+Vazgeç
+Bir şarkının (MP3, M4A) veya internet radyosu yayınının adresini yapıştırın.
+iPhone Ayarlar → Screen Mirror'da "Medya ve Apple Music" erişimine izin verin.
+%lld şarkı Apple Music tarafından korunuyor ve TV'ye gönderilemez.
+Bu bir bağlantıya benzemiyor.
+%@ TV'de açılıyor…
+Güç
+Kaynak
+Mod
+Düğmeler
+Dokunmatik yüzey
+Geri
+Ana ekran
+Ses
+Geri sar
+Oynat/Duraklat
+İleri sar
+Sessiz
+Rakamlar
+Menü
+Uygulamalar
+Uygulama yalnızca TV'de yüklüyse açılır.
+Hareket için kaydırın, seçmek için dokunun
+Kanal numaraları
+TV düğmesine bas
+Uygulamayı açmadan kumandadaki bir düğmeye basar.
+Düğme
+TV düğmesi
+Sesi aç
+Sesi kıs
+Kumandayı açın veya tek dokunuşla fotoğraf ve video yayınlayın.
+TV kumandasını açar.
+TV: oynat/duraklat
+TV'de duraklatır veya oynatır.
+TV: sesi aç
+TV'nin sesini açar.
+TV: sesi kıs
+TV'nin sesini kısar.
+TV'nizin sesi ve duraklatma doğrudan Ana Ekran'da.
+Tekrar dene
+İstasyon bulunamadı.
+İstasyonlar ücretsiz ve açık bir dizin olan radio-browser.info'dan.
+İstasyon adı
+İstasyonlar yüklenemedi. İnternet bağlantısını kontrol edin.
+Favoriler
+Popüler
+Sonuçlar
+Favori
+Kaldır
+Favorilerden kaldır
+Favorilere ekle
+Yer imlerinden kaldır
+Yer imlerine ekle
+Fotoğrafları değiştir
+En fazla 60 fotoğraf
+Fotoğraflar (%lld)
+Şarkı olmadan slayt gösterisi sessiz oynar.
+Şarkı slayt gösterisinden kısaysa tekrarlanır.
+Stil
+Geçiş
+Yakınlaştırma
+Solma
+Kaydırma
+Her fotoğraf
+Slayt gösterisi oluşturuluyor…
+Oluştur ve TV'de oynat
+iPhone fotoğraflarınızı ve şarkınızı yumuşak geçişli bir videoya dönüştürür, ardından TV oynatır.
+Bu şarkı Apple Music tarafından korunuyor ve kullanılamaz.
+Slayt gösterisi oluşturulamadı. Daha az fotoğraf deneyin.
+TV kumandasını aç
+TV kumandasını kullanma
+Bir kez eşleyin, sonra TV'nizi kontrol edin
+Kumandayı açın
+Büyük "TV kumandası" kartına dokunun ve TV'nizi seçin.
+Kodu girin
+İlk seferde TV bir kod gösterir. Kodu iPhone'a girin.
+Uygulamaları tek dokunuşla açın
+YouTube, Netflix ve diğer düğmeler bu uygulamaları TV'de açar.
+Fotoğraf, video, müzik ve belgeleri TV'de gösterin, iPhone'u kumanda olarak kullanın. Ücretsiz ve reklamsız.
+Oynatma

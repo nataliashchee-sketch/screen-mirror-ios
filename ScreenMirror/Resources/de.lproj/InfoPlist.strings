@@ -1,4 +1,5 @@
 "CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Screen Mirror sucht Fernseher in deinem WLAN, um darauf deinen Bildschirm, Fotos und Videos zu zeigen.";
+"NSLocalNetworkUsageDescription" = "Screen Mirror sucht Fernseher in Ihrem WLAN, um Fotos, Videos und Musik darauf zu zeigen und als Fernbedienung zu dienen.";
 "NSPhotoLibraryUsageDescription" = "Wähle Fotos und Videos, die auf dem Fernseher gezeigt werden sollen.";
 "NSLocationWhenInUseUsageDescription" = "Zeigt das lokale Wetter auf dem Bilderrahmen. Dein Standort wird einmal genutzt und nie gespeichert.";
+"NSAppleMusicUsageDescription" = "Wählen Sie Songs aus der Musikmediathek Ihres iPhone, um sie auf dem Fernseher abzuspielen.";

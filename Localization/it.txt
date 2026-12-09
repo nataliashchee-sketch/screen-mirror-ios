@@ -298,3 +298,115 @@ Invio non riuscito. Assicurati di essere sullo stesso Wi-Fi della TV e riprova.
 Associa di nuovo
 il televisore non ha risposto
 Il televisore non ha risposto. Verifica che sia acceso e riprova.
+Segnalibri e cronologia
+Segnalibri
+Aperti di recente
+Tocca la stella per salvare un sito. I siti salvati e recenti compaiono qui.
+Ancora nessun segnalibro. Tocca la stella accanto all'indirizzo per salvare un sito.
+Qui compariranno i siti che apri.
+Mostra
+Cronologia
+Cancella
+Reimposta zoom
+Lente
+Brani, Spotify, YouTube Music
+Radio Internet
+Migliaia di stazioni gratuite
+PDF, slide, lente
+Presentazione con musica
+Foto, una canzone e transizioni fluide
+Telecomando TV
+Controlla la TV e apri YouTube, Netflix e altro con un tocco
+Aggiungi brani, radio o un link qui sotto
+Aggiunta dei brani…
+File
+MP3, M4A, WAV e altri
+Libreria musicale iPhone
+Brani acquistati o sincronizzati
+Link
+Indirizzo di un brano o di uno stream
+Aggiungi musica
+Servizi musicali sulla TV
+Apre l'app sulla tua Android TV o Google TV con il telecomando, poi scegli la musica lì. In Spotify sull'iPhone puoi anche toccare il pulsante dei dispositivi per riprodurre sulla TV. I brani di Apple Music sono protetti da Apple e altre app non possono inviarli alla TV.
+Riproduci un link
+https://…
+Annulla
+Incolla l'indirizzo di un brano (MP3, M4A) o di uno stream radio.
+Consenti l'accesso a «Contenuti multimediali e Apple Music» in Impostazioni iPhone → Screen Mirror.
+%lld brani sono protetti da Apple Music e non possono essere inviati alla TV.
+Questo non sembra un link.
+Apertura di %@ sulla TV…
+Accensione
+Sorgente
+Modalità
+Pulsanti
+Touchpad
+Indietro
+Home
+Voce
+Riavvolgi
+Riproduci/Pausa
+Avanti veloce
+Muto
+Numeri
+Menu
+App
+Un'app si apre solo se è installata sulla TV.
+Scorri per muoverti, tocca per scegliere
+Numeri dei canali
+Premi un tasto TV
+Preme un tasto del telecomando senza aprire l'app.
+Tasto
+Tasto TV
+Volume su
+Volume giù
+Apri il telecomando o trasmetti foto e video con un tocco.
+Apre il telecomando TV.
+TV: riproduci/pausa
+Mette in pausa o riproduce sulla TV.
+TV: volume su
+Alza il volume della TV.
+TV: volume giù
+Abbassa il volume della TV.
+Volume e pausa della TV direttamente nella schermata Home.
+Riprova
+Nessuna stazione trovata.
+Stazioni da radio-browser.info, un elenco aperto e gratuito.
+Nome della stazione
+Impossibile caricare le stazioni. Controlla la connessione.
+Preferiti
+Popolari
+Risultati
+Preferito
+Rimuovi
+Rimuovi dai preferiti
+Aggiungi ai preferiti
+Rimuovi dai segnalibri
+Aggiungi ai segnalibri
+Cambia foto
+Fino a 60 foto
+Foto (%lld)
+Senza canzone la presentazione è muta.
+La canzone si ripete se è più corta della presentazione.
+Stile
+Transizione
+Zoom
+Dissolvenza
+Scorrimento
+Ogni foto
+Creazione della presentazione…
+Crea e riproduci sulla TV
+L'iPhone trasforma foto e canzone in un video con transizioni fluide, poi la TV lo riproduce.
+Questo brano è protetto da Apple Music e non può essere usato.
+Impossibile creare la presentazione. Prova con meno foto.
+Apri telecomando
+Usare il telecomando
+Associa una volta, poi controlla la TV
+Apri il telecomando
+Tocca la scheda grande «Telecomando TV» e scegli la TV.
+Inserisci il codice
+La prima volta la TV mostra un codice. Inseriscilo sull'iPhone.
+Apri le app con un tocco
+I pulsanti YouTube, Netflix e altri le aprono sulla TV.
+Mostra foto, video, musica e documenti sulla TV e usa l'iPhone come telecomando. Gratis e senza pubblicità.
+Riproduzione

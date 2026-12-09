@@ -66,7 +66,7 @@ struct PresenterView: View {
     let document: PDFDocument
     let title: String
 
-    enum Tool: String, CaseIterable { case none, pen, highlighter, laser }
+    enum Tool: String, CaseIterable { case none, zoom, pen, highlighter, laser }
 
     @State private var index = 0
     @State private var tool: Tool = .none
@@ -77,6 +77,11 @@ struct PresenterView: View {
     @State private var sendTask: Task<Void, Never>?
     @State private var showDevices = false
     @State private var penColor: Color = .red
+    /// Magnifier: how much the slide is enlarged, and the visible part (0…1).
+    @State private var zoom: CGFloat = 1
+    @State private var zoomOrigin: CGPoint = .zero
+    @State private var gestureZoom: CGFloat?
+    @State private var gestureOrigin: CGPoint?
 
     private var page: PDFPage? { document.page(at: index) }
 
@@ -126,9 +131,10 @@ struct PresenterView: View {
 
     private var slide: some View {
         let bounds = page?.bounds(for: .mediaBox) ?? CGRect(x: 0, y: 0, width: 16, height: 9)
-        return ZStack {
+        return GeometryReader { outer in
+        ZStack {
             if let page {
-                Image(uiImage: DocumentLoader.image(of: page, width: 1200))
+                Image(uiImage: DocumentLoader.image(of: page, width: zoom > 1.5 ? 2400 : 1200))
                     .resizable()
                     .scaledToFit()
             }
@@ -160,6 +166,33 @@ struct PresenterView: View {
                 .onChange(of: proxy.size) { _, size in canvasSize = size }
             }
         }
+        .frame(width: outer.size.width, height: outer.size.height)
+        .scaleEffect(zoom, anchor: .topLeading)
+        .offset(x: -zoomOrigin.x * outer.size.width * zoom, y: -zoomOrigin.y * outer.size.height * zoom)
+        .overlay {
+            if tool == .zoom {
+                Color.clear
+                    .contentShape(Rectangle())
+                    .gesture(magnifier(size: outer.size))
+                    .onTapGesture(count: 2) { location in toggleZoom(at: location, size: outer.size) }
+            }
+        }
+        .overlay(alignment: .topTrailing) {
+            if zoom > 1.01 {
+                Button {
+                    withAnimation(.snappy) { zoom = 1; zoomOrigin = .zero }
+                    send()
+                } label: {
+                    Text("\(String(format: "%.1f", zoom))× · 1×")
+                        .font(.caption.bold())
+                        .padding(.horizontal, 10).padding(.vertical, 6)
+                        .background(.ultraThinMaterial, in: Capsule())
+                }
+                .padding(8)
+                .accessibilityLabel(Text("Reset zoom"))
+            }
+        }
+        }
         .aspectRatio(bounds.width / max(bounds.height, 1), contentMode: .fit)
         .background(Color.white)
         .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
@@ -169,6 +202,7 @@ struct PresenterView: View {
     private var toolBar: some View {
         HStack(spacing: 10) {
             toolButton(.none, symbol: "hand.point.up.left", label: "Move")
+            toolButton(.zoom, symbol: "plus.magnifyingglass", label: "Magnifier")
             toolButton(.pen, symbol: "pencil.tip", label: "Pen")
             toolButton(.highlighter, symbol: "highlighter", label: "Marker")
             toolButton(.laser, symbol: "light.beacon.max", label: "Laser")
@@ -231,6 +265,69 @@ struct PresenterView: View {
         guard next != index else { return }
         index = next
         laserPoint = nil
+        zoom = 1
+        zoomOrigin = .zero
+        Feedback.tap()
+        send()
+    }
+
+    // MARK: Magnifier
+
+    static let maxZoom: CGFloat = 5
+
+    /// The part of the slide that is visible, in 0…1 units.
+    static func visibleRect(zoom: CGFloat, origin: CGPoint) -> CGRect {
+        let size = 1 / max(zoom, 1)
+        let x = min(max(origin.x, 0), 1 - size)
+        let y = min(max(origin.y, 0), 1 - size)
+        return CGRect(x: x, y: y, width: size, height: size)
+    }
+
+    private func clampOrigin() {
+        zoomOrigin = PresenterView.visibleRect(zoom: zoom, origin: zoomOrigin).origin
+    }
+
+    /// Pinch to zoom, drag to move around the zoomed slide.
+    private func magnifier(size: CGSize) -> some Gesture {
+        let pinch = MagnifyGesture()
+            .onChanged { value in
+                let start = gestureZoom ?? zoom
+                if gestureZoom == nil { gestureZoom = zoom }
+                let anchor = value.startAnchor
+                let newZoom = min(max(start * value.magnification, 1), PresenterView.maxZoom)
+                // Keep the point under the fingers in place.
+                let focus = CGPoint(x: zoomOrigin.x + anchor.x / zoom, y: zoomOrigin.y + anchor.y / zoom)
+                zoom = newZoom
+                zoomOrigin = CGPoint(x: focus.x - anchor.x / newZoom, y: focus.y - anchor.y / newZoom)
+                clampOrigin()
+                scheduleSend()
+            }
+            .onEnded { _ in gestureZoom = nil; send() }
+        let pan = DragGesture()
+            .onChanged { value in
+                let start = gestureOrigin ?? zoomOrigin
+                if gestureOrigin == nil { gestureOrigin = zoomOrigin }
+                zoomOrigin = CGPoint(x: start.x - value.translation.width / (size.width * zoom),
+                                     y: start.y - value.translation.height / (size.height * zoom))
+                clampOrigin()
+                scheduleSend()
+            }
+            .onEnded { _ in gestureOrigin = nil; send() }
+        return pinch.simultaneously(with: pan)
+    }
+
+    private func toggleZoom(at location: CGPoint, size: CGSize) {
+        withAnimation(.snappy) {
+            if zoom > 1.01 {
+                zoom = 1
+                zoomOrigin = .zero
+            } else {
+                zoom = 2.5
+                let point = CGPoint(x: location.x / max(size.width, 1), y: location.y / max(size.height, 1))
+                zoomOrigin = CGPoint(x: point.x - 0.5 / zoom, y: point.y - 0.5 / zoom)
+                clampOrigin()
+            }
+        }
         Feedback.tap()
         send()
     }
@@ -250,14 +347,32 @@ struct PresenterView: View {
             return
         }
         guard let page else { return }
-        let base = DocumentLoader.image(of: page, width: 1920)
-        let composed = PresenterView.compose(base: base, drawing: drawings[index], laser: laserPoint, canvasSize: canvasSize)
+        let base = DocumentLoader.image(of: page, width: min(1920 * max(zoom, 1), 4096))
+        var composed = PresenterView.compose(base: base, drawing: drawings[index], laser: laserPoint, canvasSize: canvasSize)
+        if zoom > 1.01 {
+            composed = PresenterView.crop(composed, to: PresenterView.visibleRect(zoom: zoom, origin: zoomOrigin))
+        }
         guard let jpeg = composed.jpegData(compressionQuality: 0.85) else { return }
         let file = MediaPreparer.tempDirectory.appendingPathComponent("slide-\(UUID().uuidString.prefix(8)).jpg")
         try? jpeg.write(to: file)
         guard let url = MediaServer.shared.publish(file: file, contentType: "image/jpeg") else { return }
         let name = "\(title) · \(index + 1)/\(document.pageCount)"
         Task { await cast.cast(CastMedia(url: url, contentType: "image/jpeg", title: name), as: .document(title)) }
+    }
+
+    /// Cuts out the zoomed part and scales it to the TV size.
+    static func crop(_ image: UIImage, to unit: CGRect) -> UIImage {
+        guard let cg = image.cgImage else { return image }
+        let pixel = CGRect(x: unit.minX * CGFloat(cg.width), y: unit.minY * CGFloat(cg.height),
+                           width: unit.width * CGFloat(cg.width), height: unit.height * CGFloat(cg.height)).integral
+        guard let part = cg.cropping(to: pixel) else { return image }
+        let width: CGFloat = 1920
+        let height = width * pixel.height / max(pixel.width, 1)
+        let format = UIGraphicsImageRendererFormat.default()
+        format.scale = 1
+        return UIGraphicsImageRenderer(size: CGSize(width: width, height: height), format: format).image { _ in
+            UIImage(cgImage: part).draw(in: CGRect(x: 0, y: 0, width: width, height: height))
+        }
     }
 
     static func compose(base: UIImage, drawing: PKDrawing?, laser: CGPoint?, canvasSize: CGSize) -> UIImage {

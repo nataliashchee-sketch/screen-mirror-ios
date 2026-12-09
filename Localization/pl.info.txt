@@ -1,4 +1,4 @@
-Screen Mirror szuka telewizorów w Twojej sieci Wi-Fi, aby pokazywać na nich ekran, zdjęcia i filmy.
+Screen Mirror szuka telewizorów w Twojej sieci Wi-Fi, aby wyświetlać na nich zdjęcia, filmy i muzykę oraz działać jako pilot.
 Wybierz zdjęcia i filmy do pokazania na telewizorze.
 Pokazuje lokalną pogodę na ramce na zdjęcia. Lokalizacja jest używana raz i nigdy nie jest zapisywana.
-Screen Mirror wysyła Twój ekran na telewizor przez Wi-Fi.
+Wybieraj utwory z biblioteki muzycznej iPhone'a, aby odtwarzać je na telewizorze.

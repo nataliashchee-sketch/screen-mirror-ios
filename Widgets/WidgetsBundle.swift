@@ -7,9 +7,13 @@ import WidgetKit
 struct ScreenMirrorWidgets: WidgetBundle {
     var body: some Widget {
         QuickActionsWidget()
+        RemoteWidget()
         CastLiveActivity()
         if #available(iOSApplicationExtension 18.0, *) {
             MirrorControl()
+            TVPlayPauseControl()
+            TVVolumeUpControl()
+            TVVolumeDownControl()
         }
     }
 }
@@ -148,5 +152,107 @@ struct MirrorControl: ControlWidget {
         }
         .displayName("TV Remote")
         .description("Opens the TV remote.")
+    }
+}
+
+@available(iOSApplicationExtension 18.0, *)
+struct TVPlayPauseControl: ControlWidget {
+    var body: some ControlWidgetConfiguration {
+        StaticControlConfiguration(kind: "com.brightcast.screenmirror.control.playpause") {
+            ControlWidgetButton(action: TVRemoteIntent(command: .playPause)) {
+                Label("TV Play/Pause", systemImage: "playpause.fill")
+            }
+        }
+        .displayName("TV Play/Pause")
+        .description("Pauses or plays on the TV.")
+    }
+}
+
+@available(iOSApplicationExtension 18.0, *)
+struct TVVolumeUpControl: ControlWidget {
+    var body: some ControlWidgetConfiguration {
+        StaticControlConfiguration(kind: "com.brightcast.screenmirror.control.volumeup") {
+            ControlWidgetButton(action: TVRemoteIntent(command: .volumeUp)) {
+                Label("TV Volume Up", systemImage: "speaker.plus.fill")
+            }
+        }
+        .displayName("TV Volume Up")
+        .description("Makes the TV louder.")
+    }
+}
+
+@available(iOSApplicationExtension 18.0, *)
+struct TVVolumeDownControl: ControlWidget {
+    var body: some ControlWidgetConfiguration {
+        StaticControlConfiguration(kind: "com.brightcast.screenmirror.control.volumedown") {
+            ControlWidgetButton(action: TVRemoteIntent(command: .volumeDown)) {
+                Label("TV Volume Down", systemImage: "speaker.minus.fill")
+            }
+        }
+        .displayName("TV Volume Down")
+        .description("Makes the TV quieter.")
+    }
+}
+
+// MARK: - Remote widget
+
+/// Home Screen widget with TV buttons that work without opening the app.
+struct RemoteWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: "TVRemote", provider: QuickProvider()) { _ in
+            RemoteWidgetView()
+                .containerBackground(for: .widget) {
+                    LinearGradient(colors: [Color(white: 0.22), Color(white: 0.08)], startPoint: .top, endPoint: .bottom)
+                }
+        }
+        .configurationDisplayName("TV Remote")
+        .description("Volume and pause for your TV, right on the Home Screen.")
+        .supportedFamilies([.systemSmall, .systemMedium])
+    }
+}
+
+struct RemoteWidgetView: View {
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Link(destination: DeepLink.remote.url) {
+                Label("TV Remote", systemImage: "appletvremote.gen4.fill")
+                    .font(.caption.bold())
+                    .foregroundStyle(.white.opacity(0.8))
+            }
+            if family == .systemSmall {
+                Grid(horizontalSpacing: 8, verticalSpacing: 8) {
+                    GridRow {
+                        key(.volumeDown)
+                        key(.volumeUp)
+                    }
+                    GridRow {
+                        key(.playPause)
+                        key(.mute)
+                    }
+                }
+            } else {
+                HStack(spacing: 8) {
+                    key(.power)
+                    key(.volumeDown)
+                    key(.playPause)
+                    key(.volumeUp)
+                    key(.mute)
+                }
+                .frame(maxHeight: .infinity)
+            }
+        }
+    }
+
+    private func key(_ command: RemoteCommand) -> some View {
+        Button(intent: TVRemoteIntent(command: command)) {
+            Image(systemName: command.symbol)
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(command == .power ? .red : .white)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .background(.white.opacity(0.15), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        }
+        .buttonStyle(.plain)
     }
 }

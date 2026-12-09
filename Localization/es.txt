@@ -298,3 +298,115 @@ No se pudo enviar. Asegúrate de estar en la misma Wi-Fi que la TV e inténtalo 
 Volver a vincular
 el televisor no respondió
 El televisor no respondió. Comprueba que está encendido e inténtalo de nuevo.
+Marcadores e historial
+Marcadores
+Abiertos recientemente
+Toca la estrella para guardar un sitio. Los sitios guardados y recientes aparecen aquí.
+Aún no hay marcadores. Toca la estrella junto a la dirección para guardar un sitio.
+Aquí aparecerán los sitios que abras.
+Mostrar
+Historial
+Borrar
+Restablecer zoom
+Lupa
+Canciones, Spotify, YouTube Music
+Radio por internet
+Miles de emisoras gratis
+PDF, diapositivas, lupa
+Presentación con música
+Fotos, una canción y transiciones suaves
+Mando de TV
+Controla tu TV y abre YouTube, Netflix y más con un toque
+Añade canciones, radio o un enlace abajo
+Añadiendo canciones…
+Archivos
+MP3, M4A, WAV y más
+Biblioteca musical del iPhone
+Canciones compradas o sincronizadas
+Enlace
+Dirección de una canción o emisión
+Añadir música
+Servicios de música en la TV
+Abre la app en tu Android TV o Google TV con el mando y elige la música allí. En Spotify del iPhone también puedes tocar el botón de dispositivos para reproducir en la TV. Las canciones de Apple Music están protegidas por Apple y otras apps no pueden enviarlas a la TV.
+Reproducir un enlace
+https://…
+Cancelar
+Pega la dirección de una canción (MP3, M4A) o de una emisora por internet.
+Permite el acceso a «Contenido y Apple Music» en Ajustes del iPhone → Screen Mirror.
+%lld canciones están protegidas por Apple Music y no se pueden enviar a la TV.
+Esto no parece un enlace.
+Abriendo %@ en la TV…
+Encendido
+Entrada
+Modo
+Botones
+Panel táctil
+Atrás
+Inicio
+Voz
+Retroceder
+Reproducir/Pausa
+Avanzar
+Silencio
+Números
+Menú
+Apps
+Una app solo se abre si está instalada en la TV.
+Desliza para moverte, toca para elegir
+Números de canal
+Pulsar botón de TV
+Pulsa un botón del mando sin abrir la app.
+Botón
+Botón de TV
+Subir volumen
+Bajar volumen
+Abre el mando o envía fotos y vídeos con un toque.
+Abre el mando de TV.
+TV: reproducir/pausa
+Pausa o reproduce en la TV.
+TV: subir volumen
+Sube el volumen de la TV.
+TV: bajar volumen
+Baja el volumen de la TV.
+Volumen y pausa de tu TV en la pantalla de inicio.
+Reintentar
+No se encontraron emisoras.
+Emisoras de radio-browser.info, un directorio abierto y gratuito.
+Nombre de la emisora
+No se pudieron cargar las emisoras. Comprueba la conexión a internet.
+Favoritos
+Populares
+Resultados
+Favorito
+Quitar
+Quitar de favoritos
+Añadir a favoritos
+Quitar de marcadores
+Añadir a marcadores
+Cambiar fotos
+Hasta 60 fotos
+Fotos (%lld)
+Sin canción, la presentación se reproduce en silencio.
+La canción se repite si es más corta que la presentación.
+Estilo
+Transición
+Zoom
+Fundido
+Deslizar
+Cada foto
+Creando la presentación…
+Crear y reproducir en la TV
+El iPhone convierte tus fotos y canción en un vídeo con transiciones suaves y la TV lo reproduce.
+Esta canción está protegida por Apple Music y no se puede usar.
+No se pudo crear la presentación. Prueba con menos fotos.
+Abrir mando de TV
+Usar el mando de TV
+Vincula una vez y controla tu TV
+Abre el mando
+Toca la tarjeta grande «Mando de TV» y elige tu TV.
+Escribe el código
+La primera vez la TV muestra un código. Escríbelo en el iPhone.
+Abre apps con un toque
+Los botones de YouTube, Netflix y otros las abren en la TV.
+Muestra fotos, vídeos, música y documentos en tu TV y usa el iPhone como mando. Gratis y sin anuncios.
+Reproducción

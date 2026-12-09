@@ -298,3 +298,115 @@ Senden fehlgeschlagen. Achte darauf, im selben WLAN wie der Fernseher zu sein, u
 Erneut koppeln
 der Fernseher hat nicht geantwortet
 Der Fernseher hat nicht geantwortet. Prüfen Sie, ob er eingeschaltet ist, und versuchen Sie es erneut.
+Lesezeichen und Verlauf
+Lesezeichen
+Zuletzt geöffnet
+Tippen Sie auf den Stern, um eine Seite zu speichern. Gespeicherte und zuletzt besuchte Seiten erscheinen hier.
+Noch keine Lesezeichen. Tippen Sie neben der Adresse auf den Stern, um eine Seite zu speichern.
+Hier erscheinen die Seiten, die Sie öffnen.
+Anzeigen
+Verlauf
+Löschen
+Zoom zurücksetzen
+Lupe
+Songs, Spotify, YouTube Music
+Internetradio
+Tausende kostenlose Sender
+PDF, Folien, Lupe
+Diashow mit Musik
+Fotos, ein Song und sanfte Übergänge
+TV-Fernbedienung
+Steuern Sie Ihren Fernseher und öffnen Sie YouTube, Netflix und mehr mit einem Tippen
+Fügen Sie unten Songs, Radio oder einen Link hinzu
+Songs werden hinzugefügt…
+Dateien
+MP3, M4A, WAV und mehr
+iPhone-Musikmediathek
+Gekaufte oder synchronisierte Songs
+Link
+Adresse eines Songs oder Streams
+Musik hinzufügen
+Musikdienste auf dem Fernseher
+Öffnet die App auf Ihrem Android TV oder Google TV über die Fernbedienung; wählen Sie dort die Musik. In Spotify auf dem iPhone können Sie auch auf die Geräte-Taste tippen, um auf dem Fernseher abzuspielen. Apple-Music-Titel sind von Apple geschützt und können nicht von anderen Apps an den Fernseher gesendet werden.
+Link abspielen
+https://…
+Abbrechen
+Fügen Sie die Adresse eines Songs (MP3, M4A) oder eines Internetradio-Streams ein.
+Erlauben Sie den Zugriff auf „Medien & Apple Music“ in den iPhone-Einstellungen → Screen Mirror.
+%lld Songs sind durch Apple Music geschützt und können nicht an den Fernseher gesendet werden.
+Das sieht nicht wie ein Link aus.
+%@ wird auf dem Fernseher geöffnet…
+Ein/Aus
+Eingang
+Modus
+Tasten
+Touchpad
+Zurück
+Home
+Sprache
+Zurückspulen
+Wiedergabe/Pause
+Vorspulen
+Stumm
+Ziffern
+Menü
+Apps
+Eine App öffnet sich nur, wenn sie auf dem Fernseher installiert ist.
+Wischen zum Bewegen, Tippen zum Auswählen
+Kanalnummern
+TV-Taste drücken
+Drückt eine Taste der TV-Fernbedienung, ohne die App zu öffnen.
+Taste
+TV-Taste
+Lauter
+Leiser
+Öffnen Sie die Fernbedienung oder streamen Sie Fotos und Videos mit einem Tippen.
+Öffnet die TV-Fernbedienung.
+TV: Wiedergabe/Pause
+Pausiert oder spielt auf dem Fernseher.
+TV: lauter
+Macht den Fernseher lauter.
+TV: leiser
+Macht den Fernseher leiser.
+Lautstärke und Pause für Ihren Fernseher direkt auf dem Home-Bildschirm.
+Erneut versuchen
+Keine Sender gefunden.
+Sender von radio-browser.info, einem freien offenen Verzeichnis.
+Sendername
+Sender konnten nicht geladen werden. Prüfen Sie die Internetverbindung.
+Favoriten
+Beliebt
+Ergebnisse
+Favorit
+Entfernen
+Aus Favoriten entfernen
+Zu Favoriten hinzufügen
+Aus Lesezeichen entfernen
+Zu Lesezeichen hinzufügen
+Fotos ändern
+Bis zu 60 Fotos
+Fotos (%lld)
+Ohne Song läuft die Diashow ohne Ton.
+Der Song wiederholt sich, wenn er kürzer als die Diashow ist.
+Stil
+Übergang
+Zoom
+Überblenden
+Schieben
+Jedes Foto
+Diashow wird erstellt…
+Erstellen und auf dem TV abspielen
+Das iPhone macht aus Fotos und Song ein Video mit sanften Übergängen, das der Fernseher abspielt.
+Dieser Song ist durch Apple Music geschützt und kann nicht verwendet werden.
+Die Diashow konnte nicht erstellt werden. Versuchen Sie weniger Fotos.
+TV-Fernbedienung öffnen
+Die TV-Fernbedienung nutzen
+Einmal koppeln, dann den Fernseher steuern
+Fernbedienung öffnen
+Tippen Sie auf die große Karte „TV-Fernbedienung“ und wählen Sie Ihren Fernseher.
+Code eingeben
+Beim ersten Mal zeigt der Fernseher einen Code. Geben Sie ihn auf dem iPhone ein.
+Apps mit einem Tippen öffnen
+Mit den Tasten für YouTube, Netflix und andere öffnen Sie diese auf dem Fernseher.
+Zeigen Sie Fotos, Videos, Musik und Dokumente auf dem Fernseher und nutzen Sie das iPhone als Fernbedienung. Kostenlos und ohne Werbung.
+Wiedergabe

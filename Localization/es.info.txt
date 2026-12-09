@@ -1,4 +1,4 @@
-Screen Mirror busca televisores en tu red Wi-Fi para mostrar en ellos tu pantalla, fotos y vídeos.
+Screen Mirror busca televisores en tu red Wi-Fi para mostrar fotos, vídeos y música en ellos y funcionar como mando.
 Elige fotos y vídeos para mostrarlos en tu tele.
 Muestra el tiempo local en el marco de fotos. Tu ubicación se usa una vez y nunca se guarda.
-Screen Mirror envía tu pantalla a la tele a través de tu red Wi-Fi.
+Elige canciones de la biblioteca musical del iPhone para reproducirlas en el televisor.

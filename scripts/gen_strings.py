@@ -3,7 +3,7 @@
 Localization/keys.json      - English source strings, in order
 Localization/<lang>.txt     - one translation per line, same order
 Localization/<lang>.info.txt - 4 lines: local network, photos, location,
-                               extension local network
+                               music library
 Run: python3 scripts/gen_strings.py
 """
 import json
@@ -12,7 +12,8 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOC = os.path.join(ROOT, "Localization")
-INFO_KEYS = ["NSLocalNetworkUsageDescription", "NSPhotoLibraryUsageDescription", "NSLocationWhenInUseUsageDescription"]
+INFO_KEYS = ["NSLocalNetworkUsageDescription", "NSPhotoLibraryUsageDescription", "NSLocationWhenInUseUsageDescription",
+             "NSAppleMusicUsageDescription"]
 
 
 def esc(text):
@@ -47,7 +48,7 @@ def main():
         if os.path.exists(info_path):
             info = open(info_path, encoding="utf-8").read().rstrip("\n").split("\n")
             write(os.path.join(ROOT, "ScreenMirror/Resources", f"{lang}.lproj", "InfoPlist.strings"),
-                  [("CFBundleDisplayName", "Screen Mirror")] + list(zip(INFO_KEYS, info[:3])))
+                  [("CFBundleDisplayName", "Screen Mirror")] + list(zip(INFO_KEYS, info[:4])))
     print("languages:", ", ".join(languages))
     sys.exit(0 if ok else 1)
 

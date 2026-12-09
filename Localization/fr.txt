@@ -298,3 +298,115 @@ Envoi impossible. Vérifiez que vous êtes sur le même Wi-Fi que la TV et rées
 Réassocier
 le téléviseur n'a pas répondu
 Le téléviseur n'a pas répondu. Vérifiez qu'il est allumé et réessayez.
+Signets et historique
+Signets
+Ouverts récemment
+Touchez l'étoile pour enregistrer un site. Les sites enregistrés et récents apparaissent ici.
+Aucun signet. Touchez l'étoile à côté de l'adresse pour enregistrer un site.
+Les sites que vous ouvrez apparaîtront ici.
+Afficher
+Historique
+Effacer
+Réinitialiser le zoom
+Loupe
+Morceaux, Spotify, YouTube Music
+Radio Internet
+Des milliers de stations gratuites
+PDF, diapos, loupe
+Diaporama en musique
+Photos, une chanson et des transitions fluides
+Télécommande TV
+Contrôlez votre TV et ouvrez YouTube, Netflix et plus d'un seul geste
+Ajoutez des morceaux, la radio ou un lien ci-dessous
+Ajout des morceaux…
+Fichiers
+MP3, M4A, WAV et plus
+Bibliothèque musicale de l'iPhone
+Morceaux achetés ou synchronisés
+Lien
+Adresse d'un morceau ou d'un flux
+Ajouter de la musique
+Services musicaux sur la TV
+Ouvre l'app sur votre Android TV ou Google TV avec la télécommande, puis choisissez la musique. Dans Spotify sur l'iPhone, vous pouvez aussi toucher le bouton des appareils pour écouter sur la TV. Les morceaux Apple Music sont protégés par Apple et ne peuvent pas être envoyés à la TV par d'autres apps.
+Lire un lien
+https://…
+Annuler
+Collez l'adresse d'un morceau (MP3, M4A) ou d'un flux de radio Internet.
+Autorisez l'accès à « Médias et Apple Music » dans Réglages de l'iPhone → Screen Mirror.
+%lld morceaux sont protégés par Apple Music et ne peuvent pas être envoyés à la TV.
+Ceci ne ressemble pas à un lien.
+Ouverture de %@ sur la TV…
+Marche/Arrêt
+Source
+Mode
+Boutons
+Pavé tactile
+Retour
+Accueil
+Voix
+Retour rapide
+Lecture/Pause
+Avance rapide
+Muet
+Chiffres
+Menu
+Apps
+Une app ne s'ouvre que si elle est installée sur la TV.
+Balayez pour vous déplacer, touchez pour choisir
+Numéros de chaîne
+Appuyer sur un bouton TV
+Appuie sur un bouton de la télécommande sans ouvrir l'app.
+Bouton
+Bouton TV
+Volume +
+Volume −
+Ouvrez la télécommande ou diffusez photos et vidéos d'un geste.
+Ouvre la télécommande TV.
+TV : lecture/pause
+Met en pause ou lit sur la TV.
+TV : volume +
+Augmente le volume de la TV.
+TV : volume −
+Baisse le volume de la TV.
+Volume et pause de votre TV, directement sur l'écran d'accueil.
+Réessayer
+Aucune station trouvée.
+Stations de radio-browser.info, un annuaire libre et gratuit.
+Nom de la station
+Impossible de charger les stations. Vérifiez la connexion Internet.
+Favoris
+Populaires
+Résultats
+Favori
+Retirer
+Retirer des favoris
+Ajouter aux favoris
+Retirer des signets
+Ajouter aux signets
+Changer les photos
+Jusqu'à 60 photos
+Photos (%lld)
+Sans chanson, le diaporama est muet.
+La chanson se répète si elle est plus courte que le diaporama.
+Style
+Transition
+Zoom
+Fondu
+Glissement
+Chaque photo
+Création du diaporama…
+Créer et lire sur la TV
+L'iPhone transforme vos photos et votre chanson en vidéo aux transitions fluides, puis la TV la lit.
+Ce morceau est protégé par Apple Music et ne peut pas être utilisé.
+Impossible de créer le diaporama. Essayez avec moins de photos.
+Ouvrir la télécommande
+Utiliser la télécommande
+Associez une fois, puis contrôlez votre TV
+Ouvrez la télécommande
+Touchez la grande carte « Télécommande TV » et choisissez votre TV.
+Saisissez le code
+La première fois, la TV affiche un code. Saisissez-le sur l'iPhone.
+Ouvrez les apps d'un geste
+Les boutons YouTube, Netflix et autres les ouvrent sur la TV.
+Affichez photos, vidéos, musique et documents sur la TV et utilisez l'iPhone comme télécommande. Gratuit et sans pub.
+Lecture

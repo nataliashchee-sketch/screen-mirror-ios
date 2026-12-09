@@ -1,4 +1,6 @@
 import AVFoundation
+import CoreImage
+import UIKit
 import XCTest
 import Security
 @testable import ScreenMirror
@@ -162,5 +164,99 @@ final class FeatureLogicTests: XCTestCase {
         let data = BackgroundKeeper.silentWAV()
         XCTAssertEqual(String(data: data.prefix(4), encoding: .ascii), "RIFF")
         XCTAssertEqual(data.count, 44 + 16_000)
+    }
+}
+
+@MainActor
+final class NewFeatureTests: XCTestCase {
+    func testBrowserBookmarksAndHistory() {
+        let defaults = UserDefaults(suiteName: "test-\(UUID().uuidString)")!
+        let library = BrowserLibrary(defaults: defaults)
+        let url = URL(string: "https://example.com/page#top")!
+        library.toggleBookmark(url: url, title: "Example")
+        XCTAssertTrue(library.isBookmarked(URL(string: "https://example.com/page")!))
+        library.addToHistory(url: url, title: "Example")
+        library.addToHistory(url: URL(string: "https://example.com/page/")!, title: "Example 2")
+        XCTAssertEqual(library.history.count, 1)
+        XCTAssertEqual(library.bookmarks.first?.title, "Example 2")
+        // Saved between launches.
+        let reloaded = BrowserLibrary(defaults: defaults)
+        XCTAssertEqual(reloaded.bookmarks.count, 1)
+        XCTAssertEqual(reloaded.history.count, 1)
+        library.toggleBookmark(url: url, title: "")
+        XCTAssertFalse(library.isBookmarked(url))
+        for i in 0..<80 { library.addToHistory(url: URL(string: "https://site\(i).com")!, title: "") }
+        XCTAssertEqual(library.history.count, BrowserLibrary.historyLimit)
+        library.clearHistory()
+        XCTAssertTrue(library.history.isEmpty)
+    }
+
+    func testRadioDecoding() throws {
+        let json = """
+        [{"stationuuid":"a","name":"Radio One","url_resolved":"https://s.example/live.mp3","favicon":"","codec":"MP3","bitrate":128,"country":"Ukraine","tags":""},
+         {"stationuuid":"b","name":"Copy","url_resolved":"https://s.example/live.mp3","favicon":null,"codec":"MP3","bitrate":128,"country":"Ukraine","tags":""},
+         {"stationuuid":"c","name":"AAC","url_resolved":"https://s.example/aac","favicon":"https://s.example/i.png","codec":"AAC+","bitrate":64,"country":"","tags":""}]
+        """
+        let stations = try RadioService.decode(Data(json.utf8))
+        XCTAssertEqual(stations.map(\.id), ["a", "c"])
+        XCTAssertEqual(stations[0].contentType, "audio/mpeg")
+        XCTAssertEqual(stations[1].contentType, "audio/aac")
+        XCTAssertNil(stations[0].iconURL)
+        XCTAssertEqual(stations[0].subtitle, "Ukraine · MP3 · 128 kbps")
+        let url = RadioService.url(server: "de1.api.radio-browser.info", path: "/json/stations/search",
+                                   query: [URLQueryItem(name: "name", value: "Хіт FM")])
+        XCTAssertTrue(url?.absoluteString.hasPrefix("https://de1.api.radio-browser.info/json/stations/search?name=") ?? false)
+    }
+
+    func testTVAppsAndKeys() {
+        XCTAssertEqual(Set(TVApp.all.map(\.id)).count, TVApp.all.count)
+        XCTAssertTrue(TVApp.all.allSatisfy { $0.link.hasPrefix("https://") || $0.link.hasPrefix("market://launch?id=") })
+        XCTAssertEqual(TVApp.music.map(\.id), ["spotify", "ytmusic"])
+        XCTAssertEqual(AndroidTVRemote.Key.digit(0).rawValue, 7)
+        XCTAssertEqual(AndroidTVRemote.Key.digit(9).rawValue, 16)
+        XCTAssertEqual(RemoteCommandHandler.key(for: .volumeUp), .volumeUp)
+        XCTAssertEqual(RemoteCommandHandler.key(for: .playPause), .playPause)
+    }
+
+    func testMagnifierArea() {
+        let full = PresenterView.visibleRect(zoom: 1, origin: .zero)
+        XCTAssertEqual(full, CGRect(x: 0, y: 0, width: 1, height: 1))
+        let zoomed = PresenterView.visibleRect(zoom: 2, origin: CGPoint(x: 0.9, y: -1))
+        XCTAssertEqual(zoomed.width, 0.5, accuracy: 0.0001)
+        XCTAssertEqual(zoomed.minX, 0.5, accuracy: 0.0001)
+        XCTAssertEqual(zoomed.minY, 0, accuracy: 0.0001)
+        let image = UIGraphicsImageRenderer(size: CGSize(width: 400, height: 300)).image { context in
+            UIColor.red.setFill(); context.fill(CGRect(x: 0, y: 0, width: 400, height: 300))
+        }
+        let part = PresenterView.crop(image, to: zoomed)
+        XCTAssertEqual(part.size.width, 1920, accuracy: 1)
+        XCTAssertEqual(part.size.height, 1440, accuracy: 2)
+    }
+
+    func testSlideshowFrames() throws {
+        let canvas = CGRect(x: 0, y: 0, width: 320, height: 180)
+        let card = { (index: Int) -> CIImage in
+            CIImage(color: index == 0 ? .red : .blue).cropped(to: canvas)
+        }
+        for style in SlideTransition.allCases {
+            for time in [0.0, 2.5, 4.5, 5.2, 9.9] {
+                let frame = SlideshowRenderer.composeFrame(time: time, count: 2, perPhoto: 5, transition: style, canvas: canvas, card: card)
+                XCTAssertEqual(frame.extent, canvas)
+            }
+        }
+    }
+
+    func testSlideshowVideo() async throws {
+        let image = UIGraphicsImageRenderer(size: CGSize(width: 300, height: 200)).image { context in
+            UIColor.orange.setFill(); context.fill(CGRect(x: 0, y: 0, width: 300, height: 200))
+        }
+        let file = FileManager.default.temporaryDirectory.appendingPathComponent("test-\(UUID().uuidString).jpg")
+        try XCTUnwrap(image.jpegData(compressionQuality: 0.8)).write(to: file)
+        var options = SlideshowRenderer.Options(secondsPerPhoto: 2, transition: .zoom)
+        options.size = CGSize(width: 320, height: 180)
+        options.fps = 10
+        let video = try await SlideshowRenderer.render(photos: [file, file], music: nil, options: options) { _ in }
+        let duration = try await AVURLAsset(url: video).load(.duration)
+        XCTAssertEqual(CMTimeGetSeconds(duration), 4, accuracy: 0.3)
     }
 }

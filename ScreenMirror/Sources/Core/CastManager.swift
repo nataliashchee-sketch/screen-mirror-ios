@@ -50,7 +50,11 @@ final class CastManager {
 
     var isConnected: Bool { connection == .connected }
 
+    /// The app's casting connection, for widget buttons.
+    nonisolated(unsafe) static weak var current: CastManager?
+
     init() {
+        CastManager.current = self
         CastIntentBridge.stopCasting = { [weak self] in
             Task { @MainActor in self?.stopCasting() }
         }
@@ -100,6 +104,7 @@ final class CastManager {
             try await player.connect()
             connection = .connected
             AppSettings.shared.lastDeviceID = device.id
+            UserDefaults.standard.set(device.name, forKey: "lastDeviceName")
             Feedback.success()
             AppAnalytics.log("tv_connected", ["kind": device.kind.rawValue])
         } catch {
@@ -125,12 +130,16 @@ final class CastManager {
         guard AppSettings.shared.autoReconnect, let lastID = AppSettings.shared.lastDeviceID else { return }
         autoReconnectTask?.cancel()
         autoReconnectTask = Task { [weak self] in
-            for _ in 0..<20 {
+            for _ in 0..<60 {
                 try? await Task.sleep(for: .milliseconds(500))
                 guard let self, !Task.isCancelled else { return }
                 if self.isConnected || self.connection != .disconnected && self.device != nil { return }
-                if let device = self.discovery.device(withID: lastID) {
+                let lastName = UserDefaults.standard.string(forKey: "lastDeviceName")
+                if let device = self.discovery.device(withID: lastID)
+                    ?? self.discovery.devices.first(where: { $0.name == lastName }) {
                     await self.connect(to: device)
+                    // Get the remote ready too, without asking to pair.
+                    await AndroidTVRemote.shared.connectToKnownTV(self.discovery.remoteCapable, preferring: device.name, allowPairing: false)
                     return
                 }
             }

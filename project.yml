@@ -76,6 +76,7 @@ targets:
         LSApplicationCategoryType: public.app-category.utilities
         NSLocalNetworkUsageDescription: "Screen Mirror looks for TVs on your Wi-Fi network so it can show your photos, videos and music on them and work as a remote."
         NSPhotoLibraryUsageDescription: "Choose photos and videos to show on your TV."
+        NSAppleMusicUsageDescription: "Choose songs from your iPhone music library to play on the TV."
         NSLocationWhenInUseUsageDescription: "Show the local weather on the TV photo frame. Your location is used once and never stored."
         NSBonjourServices:
           - _googlecast._tcp

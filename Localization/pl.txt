@@ -298,3 +298,115 @@ Nie udało się wysłać. Upewnij się, że jesteś w tej samej sieci Wi-Fi co t
 Sparuj ponownie
 telewizor nie odpowiedział
 Telewizor nie odpowiedział. Sprawdź, czy jest włączony, i spróbuj ponownie.
+Zakładki i historia
+Zakładki
+Ostatnio otwierane
+Stuknij gwiazdkę, aby zapisać stronę. Zapisane i ostatnie strony pojawią się tutaj.
+Brak zakładek. Stuknij gwiazdkę obok adresu, aby zapisać stronę.
+Tutaj pojawią się otwierane strony.
+Pokaż
+Historia
+Wyczyść
+Resetuj powiększenie
+Lupa
+Utwory, Spotify, YouTube Music
+Radio internetowe
+Tysiące darmowych stacji
+PDF, slajdy, lupa
+Pokaz slajdów z muzyką
+Zdjęcia, piosenka i płynne przejścia
+Pilot do TV
+Steruj telewizorem i otwieraj YouTube, Netflix i inne jednym dotknięciem
+Dodaj poniżej utwory, radio lub link
+Dodawanie utworów…
+Pliki
+MP3, M4A, WAV i inne
+Biblioteka muzyczna iPhone'a
+Kupione lub zsynchronizowane utwory
+Link
+Adres utworu lub strumienia
+Dodaj muzykę
+Serwisy muzyczne na telewizorze
+Otwiera aplikację na Android TV lub Google TV za pomocą pilota, a muzykę wybierz tam. W Spotify na iPhonie możesz też stuknąć przycisk urządzeń, aby grać na telewizorze. Utwory Apple Music są chronione przez Apple i inne aplikacje nie mogą wysłać ich na telewizor.
+Odtwórz link
+https://…
+Anuluj
+Wklej adres utworu (MP3, M4A) lub strumienia radia internetowego.
+Zezwól na dostęp do „Multimedia i Apple Music” w Ustawieniach iPhone'a → Screen Mirror.
+Utwory chronione przez Apple Music, których nie można wysłać na telewizor: %lld.
+To nie wygląda na link.
+Otwieranie %@ na telewizorze…
+Zasilanie
+Źródło
+Tryb
+Przyciski
+Gładzik
+Wstecz
+Ekran główny
+Głos
+Przewiń do tyłu
+Odtwórz/Pauza
+Przewiń do przodu
+Wycisz
+Cyfry
+Menu
+Aplikacje
+Aplikacja otworzy się tylko, jeśli jest zainstalowana na telewizorze.
+Przesuń, aby się poruszać, stuknij, aby wybrać
+Numery kanałów
+Naciśnij przycisk TV
+Naciska przycisk pilota bez otwierania aplikacji.
+Przycisk
+Przycisk TV
+Głośniej
+Ciszej
+Otwórz pilota lub wyślij zdjęcia i filmy jednym dotknięciem.
+Otwiera pilota do TV.
+TV: odtwórz/pauza
+Wstrzymuje lub odtwarza na telewizorze.
+TV: głośniej
+Zwiększa głośność telewizora.
+TV: ciszej
+Zmniejsza głośność telewizora.
+Głośność i pauza telewizora prosto na ekranie początkowym.
+Spróbuj ponownie
+Nie znaleziono stacji.
+Stacje z radio-browser.info, darmowego otwartego katalogu.
+Nazwa stacji
+Nie udało się wczytać stacji. Sprawdź połączenie z internetem.
+Ulubione
+Popularne
+Wyniki
+Ulubione
+Usuń
+Usuń z ulubionych
+Dodaj do ulubionych
+Usuń z zakładek
+Dodaj do zakładek
+Zmień zdjęcia
+Do 60 zdjęć
+Zdjęcia (%lld)
+Bez piosenki pokaz będzie bez dźwięku.
+Piosenka się powtórzy, jeśli jest krótsza niż pokaz.
+Styl
+Przejście
+Zbliżenie
+Przenikanie
+Przesunięcie
+Każde zdjęcie
+Tworzenie pokazu…
+Utwórz i odtwórz na TV
+iPhone zamienia zdjęcia i piosenkę w film z płynnymi przejściami, a telewizor go odtwarza.
+Ten utwór jest chroniony przez Apple Music i nie można go użyć.
+Nie udało się utworzyć pokazu. Spróbuj z mniejszą liczbą zdjęć.
+Otwórz pilota
+Jak używać pilota
+Sparuj raz i steruj telewizorem
+Otwórz pilota
+Stuknij dużą kartę „Pilot do TV” i wybierz telewizor.
+Wpisz kod
+Za pierwszym razem telewizor pokaże kod. Wpisz go na iPhonie.
+Aplikacje jednym dotknięciem
+Przyciski YouTube, Netflix i inne otwierają te aplikacje na telewizorze.
+Pokazuj zdjęcia, filmy, muzykę i dokumenty na telewizorze, a iPhone'a używaj jako pilota. Za darmo i bez reklam.
+Odtwarzanie

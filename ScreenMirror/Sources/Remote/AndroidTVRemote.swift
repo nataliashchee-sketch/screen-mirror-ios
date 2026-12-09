@@ -22,7 +22,17 @@ final class AndroidTVRemote {
         case volumeUp = 24, volumeDown = 25, power = 26, menu = 82, playPause = 85
         case next = 87, previous = 88, mute = 164, channelUp = 166, channelDown = 167
         case settings = 176, assistant = 219, input = 178
+        case digit0 = 7, digit1 = 8, digit2 = 9, digit3 = 10, digit4 = 11
+        case digit5 = 12, digit6 = 13, digit7 = 14, digit8 = 15, digit9 = 16
+        case rewind = 89, fastForward = 90, guide = 172, info = 165
+
+        static func digit(_ number: Int) -> Key {
+            Key(rawValue: 7 + min(max(number, 0), 9)) ?? .digit0
+        }
     }
+
+    /// One remote for the whole app, so the connection stays open between screens.
+    static let shared = AndroidTVRemote()
 
     private(set) var phase: Phase = .idle
     private(set) var tvName = ""
@@ -46,6 +56,19 @@ final class AndroidTVRemote {
         UserDefaults.standard.set(list, forKey: pairedKey)
     }
 
+    /// The TV the remote talked to last, so widgets and Control Center can
+    /// reach it right away, before the TV is found on the network again.
+    static func rememberLast(name: String, host: NWEndpoint.Host?) {
+        UserDefaults.standard.set(name, forKey: "atvLastName")
+        if let host { UserDefaults.standard.set("\(host)", forKey: "atvLastHost") }
+    }
+
+    static var lastTV: (name: String, endpoint: NWEndpoint)? {
+        guard let name = UserDefaults.standard.string(forKey: "atvLastName"), isPaired(name),
+              let host = UserDefaults.standard.string(forKey: "atvLastHost"), !host.isEmpty else { return nil }
+        return (name, .hostPort(host: NWEndpoint.Host(host), port: 6466))
+    }
+
     static func forgetPairing(_ name: String) {
         let list = (UserDefaults.standard.stringArray(forKey: pairedKey) ?? []).filter { $0 != name }
         UserDefaults.standard.set(list, forKey: pairedKey)
@@ -53,7 +76,7 @@ final class AndroidTVRemote {
 
     /// Connects to the TV. If it is not paired yet, the TV shows a code and `phase` becomes `.needsCode`.
     /// Every step has a time limit, so the spinner never turns forever.
-    func connect(name: String, endpoint: NWEndpoint) async {
+    func connect(name: String, endpoint: NWEndpoint, allowPairing: Bool = true) async {
         if phase == .connecting || phase == .pairing { return }
         closeLinks()
         attempt += 1
@@ -76,6 +99,10 @@ final class AndroidTVRemote {
                     guard current == attempt else { return }
                     log("paired connection failed: \(error.localizedDescription), pairing again")
                 }
+            }
+            guard allowPairing else {
+                phase = .idle
+                return
             }
             try await startPairing(identity: identity, attempt: current)
         } catch {
@@ -136,6 +163,39 @@ final class AndroidTVRemote {
         }
         remote.send(writer.data)
         Feedback.tap()
+    }
+
+    /// Opens an app on the TV.
+    func openApp(_ app: TVApp) {
+        openLink(app.link)
+        Feedback.tap()
+    }
+
+    /// Connects to a TV that was paired before, without asking anything.
+    /// Prefers the TV with `preferring` name (usually the one used for casting).
+    func connectToKnownTV(_ available: [String: NWEndpoint], preferring name: String?, allowPairing: Bool = true) async {
+        if phase == .connected { return }
+        let paired = available.filter { AndroidTVRemote.isPaired($0.key) }
+        let pick = paired.first(where: { $0.key == name }) ?? paired.first(where: { $0.key == tvName }) ?? paired.first
+        if let pick {
+            await connect(name: pick.key, endpoint: pick.value, allowPairing: allowPairing)
+        } else if let last = AndroidTVRemote.lastTV {
+            // Not found on the network yet: try the address that worked last time.
+            await connect(name: last.name, endpoint: last.endpoint, allowPairing: false)
+        }
+    }
+
+    /// Makes sure the remote is connected, for widget and Control Center buttons.
+    func ensureConnected(_ available: [String: NWEndpoint]) async -> Bool {
+        if phase == .connected { return true }
+        if phase == .connecting || phase == .pairing {
+            for _ in 0..<40 where phase == .connecting {
+                try? await Task.sleep(for: .milliseconds(250))
+            }
+            return phase == .connected
+        }
+        await connectToKnownTV(available, preferring: nil, allowPairing: false)
+        return phase == .connected
     }
 
     /// Opens a link or app on the TV, for example "https://www.youtube.com".
@@ -262,7 +322,11 @@ final class AndroidTVRemote {
         remote = link
         // Wait for the TV to accept the session (slow TVs need a few seconds).
         for _ in 0..<60 {
-            if phase == .connected { log("connected"); return }
+            if phase == .connected {
+                log("connected")
+                AndroidTVRemote.rememberLast(name: tvName, host: host)
+                return
+            }
             try await Task.sleep(for: .milliseconds(100))
         }
         if phase != .connected {

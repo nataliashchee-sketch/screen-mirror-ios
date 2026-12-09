@@ -1,4 +1,4 @@
-O Screen Mirror procura TVs no seu Wi-Fi para mostrar nelas sua tela, fotos e vídeos.
+O Screen Mirror procura TVs na sua rede Wi-Fi para mostrar fotos, vídeos e músicas nelas e funcionar como controle remoto.
 Escolha fotos e vídeos para mostrar na TV.
 Mostra o clima local no porta-retratos. Sua localização é usada uma vez e nunca é salva.
-O Screen Mirror envia sua tela para a TV pelo seu Wi-Fi.
+Escolha músicas da biblioteca do iPhone para tocar na TV.

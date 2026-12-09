@@ -1,4 +1,4 @@
-Screen Mirror sucht Fernseher in deinem WLAN, um darauf deinen Bildschirm, Fotos und Videos zu zeigen.
+Screen Mirror sucht Fernseher in Ihrem WLAN, um Fotos, Videos und Musik darauf zu zeigen und als Fernbedienung zu dienen.
 Wähle Fotos und Videos, die auf dem Fernseher gezeigt werden sollen.
 Zeigt das lokale Wetter auf dem Bilderrahmen. Dein Standort wird einmal genutzt und nie gespeichert.
-Screen Mirror sendet deinen Bildschirm über dein WLAN an den Fernseher.
+Wählen Sie Songs aus der Musikmediathek Ihres iPhone, um sie auf dem Fernseher abzuspielen.

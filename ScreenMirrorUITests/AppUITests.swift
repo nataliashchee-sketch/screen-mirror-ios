@@ -48,7 +48,8 @@ final class AppUITests: XCTestCase {
 
         // More features
         for (tile, element) in [("tile.documents", "button.chooseDocument"),
-                                ("tile.music", "button.addSongs"), ("tile.party", "button.party"),
+                                ("tile.music", "button.addSongs"), ("tile.slideshow", "button.slideshowPhotos"),
+                                ("tile.party", "button.party"),
                                 ("tile.frame", "button.frame")] {
             let button = app.buttons[tile]
             var tries = 0
@@ -59,6 +60,8 @@ final class AppUITests: XCTestCase {
             app.navigationBars.buttons.element(boundBy: 0).tap()
         }
         let remoteTile = app.buttons["tile.remote"]
+        var down = 0
+        while !remoteTile.isHittable && down < 5 { app.swipeDown(); down += 1 }
         require(remoteTile, in: app)
         remoteTile.tap()
         XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 5))

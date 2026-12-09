@@ -1,4 +1,4 @@
-Screen Mirror, ekranını, fotoğraflarını ve videolarını göstermek için Wi-Fi’ndeki TV’leri arar.
+Screen Mirror, fotoğraf, video ve müzik göstermek ve kumanda olarak çalışmak için Wi-Fi ağınızdaki TV'leri arar.
 TV’de gösterilecek fotoğraf ve videoları seç.
 Fotoğraf çerçevesinde yerel hava durumunu gösterir. Konumun bir kez kullanılır ve asla kaydedilmez.
-Screen Mirror ekranını Wi-Fi üzerinden TV’ye gönderir.
+TV'de çalmak için iPhone müzik arşivinizden şarkı seçin.

@@ -298,3 +298,115 @@ Não foi possível enviar. Verifique se você está no mesmo Wi-Fi da TV e tente
 Parear novamente
 a TV não respondeu
 A TV não respondeu. Verifique se ela está ligada e tente novamente.
+Favoritos e histórico
+Favoritos
+Abertos recentemente
+Toque na estrela para salvar um site. Sites salvos e recentes aparecem aqui.
+Nenhum favorito ainda. Toque na estrela ao lado do endereço para salvar um site.
+Os sites que você abrir aparecerão aqui.
+Mostrar
+Histórico
+Limpar
+Redefinir zoom
+Lupa
+Músicas, Spotify, YouTube Music
+Rádio online
+Milhares de estações grátis
+PDF, slides, lupa
+Apresentação com música
+Fotos, uma música e transições suaves
+Controle da TV
+Controle sua TV e abra YouTube, Netflix e mais com um toque
+Adicione músicas, rádio ou um link abaixo
+Adicionando músicas…
+Arquivos
+MP3, M4A, WAV e mais
+Biblioteca de músicas do iPhone
+Músicas compradas ou sincronizadas
+Link
+Endereço de uma música ou transmissão
+Adicionar música
+Serviços de música na TV
+Abre o app na sua Android TV ou Google TV pelo controle; escolha a música lá. No Spotify do iPhone você também pode tocar no botão de dispositivos para tocar na TV. Músicas do Apple Music são protegidas pela Apple e não podem ser enviadas à TV por outros apps.
+Tocar um link
+https://…
+Cancelar
+Cole o endereço de uma música (MP3, M4A) ou de uma rádio online.
+Permita o acesso a "Mídia e Apple Music" em Ajustes do iPhone → Screen Mirror.
+%lld músicas são protegidas pelo Apple Music e não podem ser enviadas à TV.
+Isso não parece um link.
+Abrindo %@ na TV…
+Liga/Desliga
+Entrada
+Modo
+Botões
+Touchpad
+Voltar
+Início
+Voz
+Retroceder
+Reproduzir/Pausar
+Avançar
+Mudo
+Números
+Menu
+Apps
+Um app só abre se estiver instalado na TV.
+Deslize para mover, toque para escolher
+Números dos canais
+Pressionar botão da TV
+Pressiona um botão do controle sem abrir o app.
+Botão
+Botão da TV
+Aumentar volume
+Diminuir volume
+Abra o controle ou transmita fotos e vídeos com um toque.
+Abre o controle da TV.
+TV: reproduzir/pausar
+Pausa ou reproduz na TV.
+TV: aumentar volume
+Aumenta o volume da TV.
+TV: diminuir volume
+Diminui o volume da TV.
+Volume e pausa da TV direto na Tela de Início.
+Tentar novamente
+Nenhuma estação encontrada.
+Estações do radio-browser.info, um diretório aberto e gratuito.
+Nome da estação
+Não foi possível carregar as estações. Verifique a internet.
+Favoritos
+Populares
+Resultados
+Favoritar
+Remover
+Remover dos favoritos
+Adicionar aos favoritos
+Remover dos favoritos
+Adicionar aos favoritos
+Trocar fotos
+Até 60 fotos
+Fotos (%lld)
+Sem música, a apresentação fica sem som.
+A música se repete se for mais curta que a apresentação.
+Estilo
+Transição
+Zoom
+Esmaecer
+Deslizar
+Cada foto
+Criando a apresentação…
+Criar e tocar na TV
+O iPhone transforma suas fotos e música em um vídeo com transições suaves, e a TV o reproduz.
+Esta música é protegida pelo Apple Music e não pode ser usada.
+Não foi possível criar a apresentação. Tente menos fotos.
+Abrir controle da TV
+Usar o controle da TV
+Pareie uma vez e controle sua TV
+Abra o controle
+Toque no cartão grande "Controle da TV" e escolha sua TV.
+Digite o código
+Na primeira vez a TV mostra um código. Digite-o no iPhone.
+Abra apps com um toque
+Os botões do YouTube, Netflix e outros abrem esses apps na TV.
+Mostre fotos, vídeos, músicas e documentos na TV e use o iPhone como controle. Grátis e sem anúncios.
+Reprodução

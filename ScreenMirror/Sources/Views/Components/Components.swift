@@ -44,6 +44,37 @@ struct FeatureTile: View {
     }
 }
 
+/// A full-width card with a big icon, for a row of features.
+struct WideFeatureTile: View {
+    let title: LocalizedStringKey
+    let subtitle: LocalizedStringKey
+    let systemName: String
+    let color: Color
+
+    var body: some View {
+        HStack(spacing: 14) {
+            IconBadge(systemName: systemName, color: color, size: 52)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title)
+                    .font(.headline)
+                    .foregroundStyle(.primary)
+                Text(subtitle)
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.leading)
+            }
+            Spacer(minLength: 0)
+            Image(systemName: "chevron.right")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(.tertiary)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(Color(.secondarySystemGroupedBackground), in: RoundedRectangle(cornerRadius: 22, style: .continuous))
+        .contentShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
+    }
+}
+
 /// Card container used across screens.
 struct Card<Content: View>: View {
     @ViewBuilder var content: Content
