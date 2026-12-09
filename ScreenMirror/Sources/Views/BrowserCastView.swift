@@ -33,7 +33,7 @@ struct BrowserCastView: View {
                         Image(systemName: library.isBookmarked(url) ? "star.fill" : "star")
                             .foregroundStyle(library.isBookmarked(url) ? .yellow : .secondary)
                     }
-                    .accessibilityLabel(Text(library.isBookmarked(url) ? "Remove from Bookmarks" : "Add to Bookmarks"))
+                    .accessibilityLabel(Text(library.isBookmarked(url) ? LocalizedStringKey("Remove from Bookmarks") : LocalizedStringKey("Add to Bookmarks")))
                     .accessibilityIdentifier("button.bookmark")
                 }
             }

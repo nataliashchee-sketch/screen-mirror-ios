@@ -143,3 +143,32 @@ extension Double {
         return String(format: "%d:%02d", total / 60, total % 60)
     }
 }
+
+/// Picks how long until the TV stops by itself.
+/// Menu for picking the sleep timer length.
+struct SleepTimerMenu: View {
+    @Binding var minutes: Int
+    static let options = [0, 15, 30, 45, 60, 90, 120]
+
+    var body: some View {
+        Menu {
+            Picker("Sleep timer", selection: $minutes) {
+                ForEach(SleepTimerMenu.options, id: \.self) { value in
+                    Text(SleepTimerMenu.label(value)).tag(value)
+                }
+            }
+        } label: {
+            HStack(spacing: 4) {
+                Text(SleepTimerMenu.label(minutes))
+                Image(systemName: "chevron.up.chevron.down").font(.caption)
+            }
+        }
+    }
+
+    static func label(_ minutes: Int) -> String {
+        if minutes == 0 { return String(localized: "Off") }
+        if minutes < 60 { return String(localized: "\(minutes) min") }
+        let hours = Double(minutes) / 60
+        return hours == hours.rounded() ? String(localized: "\(Int(hours)) h") : String(localized: "\(minutes) min")
+    }
+}

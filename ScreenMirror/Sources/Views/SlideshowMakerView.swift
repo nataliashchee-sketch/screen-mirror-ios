@@ -25,7 +25,7 @@ struct SlideshowMakerView: View {
         List {
             Section {
                 PhotosPicker(selection: $selection, maxSelectionCount: Self.maxPhotos, matching: .images) {
-                    SourceRow(title: selection.isEmpty ? "Choose Photos" : "Change Photos",
+                    SourceRow(title: selection.isEmpty ? LocalizedStringKey("Choose Photos") : LocalizedStringKey("Change Photos"),
                               subtitle: "Up to 60 photos", symbol: "photo.on.rectangle.angled", color: .orange)
                 }
                 .accessibilityIdentifier("button.slideshowPhotos")
@@ -64,7 +64,7 @@ struct SlideshowMakerView: View {
             } header: {
                 Text("Music")
             } footer: {
-                Text(musicTitle == nil ? "Without a song the slideshow plays silently." : "The song repeats if it is shorter than the slideshow.")
+                Text(musicTitle == nil ? LocalizedStringKey("Without a song the slideshow plays silently.") : LocalizedStringKey("The song repeats if it is shorter than the slideshow."))
             }
 
             Section("Style") {

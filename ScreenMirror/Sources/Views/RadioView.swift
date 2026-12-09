@@ -32,7 +32,7 @@ struct RadioView: View {
                 }
                 ForEach(stations) { row($0) }
             } header: {
-                Text(query.isEmpty ? "Popular" : "Results")
+                Text(query.isEmpty ? LocalizedStringKey("Popular") : LocalizedStringKey("Results"))
             } footer: {
                 Text("Stations from radio-browser.info, a free open directory.")
             }
@@ -77,7 +77,7 @@ struct RadioView: View {
             Button {
                 toggleFavorite(station)
             } label: {
-                Label(isFavorite(station) ? "Remove" : "Favorite", systemImage: isFavorite(station) ? "star.slash" : "star")
+                Label(isFavorite(station) ? LocalizedStringKey("Remove") : LocalizedStringKey("Favorite"), systemImage: isFavorite(station) ? "star.slash" : "star")
             }
             .tint(.yellow)
         }
@@ -85,7 +85,7 @@ struct RadioView: View {
             Button {
                 toggleFavorite(station)
             } label: {
-                Label(isFavorite(station) ? "Remove from Favorites" : "Add to Favorites", systemImage: "star")
+                Label(isFavorite(station) ? LocalizedStringKey("Remove from Favorites") : LocalizedStringKey("Add to Favorites"), systemImage: "star")
             }
         }
     }

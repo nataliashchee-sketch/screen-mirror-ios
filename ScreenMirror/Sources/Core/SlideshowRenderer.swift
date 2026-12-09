@@ -177,7 +177,7 @@ enum SlideshowRenderer {
         let audioDuration = try await audioAsset.load(.duration)
         try videoTrack.insertTimeRange(CMTimeRange(start: .zero, duration: videoDuration), of: videoSource, at: .zero)
         var cursor = CMTime.zero
-        while cursor < videoDuration, audioDuration > .zero {
+        while CMTimeCompare(cursor, videoDuration) < 0, CMTimeCompare(audioDuration, .zero) > 0 {
             let piece = CMTimeMinimum(audioDuration, CMTimeSubtract(videoDuration, cursor))
             try audioTrack.insertTimeRange(CMTimeRange(start: .zero, duration: piece), of: audioSource, at: cursor)
             cursor = CMTimeAdd(cursor, piece)
