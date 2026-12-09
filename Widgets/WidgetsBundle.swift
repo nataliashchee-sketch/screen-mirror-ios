@@ -37,7 +37,7 @@ struct QuickActionsWidget: Widget {
                 }
         }
         .configurationDisplayName("Screen Mirror")
-        .description("Start mirroring or cast photos and videos in one tap.")
+        .description("Open the TV remote or cast photos and videos in one tap.")
         .supportedFamilies([.systemSmall, .systemMedium])
     }
 }
@@ -47,12 +47,12 @@ struct QuickActionsView: View {
 
     var body: some View {
         if family == .systemSmall {
-            Link(destination: DeepLink.mirror.url) {
+            Link(destination: DeepLink.remote.url) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Image(systemName: "rectangle.on.rectangle")
+                    Image(systemName: "appletvremote.gen4.fill")
                         .font(.system(size: 34, weight: .semibold))
                     Spacer()
-                    Text("Screen Mirroring").font(.headline)
+                    Text("TV Remote").font(.headline)
                     Text("Tap to start").font(.caption).opacity(0.8)
                 }
                 .foregroundStyle(.white)
@@ -62,7 +62,7 @@ struct QuickActionsView: View {
             VStack(alignment: .leading, spacing: 10) {
                 Text("Screen Mirror").font(.headline).foregroundStyle(.white)
                 HStack(spacing: 10) {
-                    action(.mirror, "rectangle.on.rectangle", "Mirror")
+                    action(.music, "music.note", "Music")
                     action(.photos, "photo.fill", "Photos")
                     action(.videos, "play.rectangle.fill", "Videos")
                     action(.remote, "appletvremote.gen4.fill", "Remote")
@@ -142,11 +142,11 @@ struct CastLiveActivity: Widget {
 struct MirrorControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
         StaticControlConfiguration(kind: "com.brightcast.screenmirror.control") {
-            ControlWidgetButton(action: OpenURLIntent(DeepLink.mirror.url)) {
-                Label("Screen Mirror", systemImage: "rectangle.on.rectangle")
+            ControlWidgetButton(action: OpenURLIntent(DeepLink.remote.url)) {
+                Label("TV Remote", systemImage: "appletvremote.gen4.fill")
             }
         }
-        .displayName("Screen Mirror")
-        .description("Open Screen Mirroring.")
+        .displayName("TV Remote")
+        .description("Opens the TV remote.")
     }
 }

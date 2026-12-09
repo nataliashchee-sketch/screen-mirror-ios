@@ -38,7 +38,7 @@ final class DiagnosticsLog {
             "iOS \(UIDevice.current.systemVersion), \(Self.modelIdentifier())",
             "Language: \(Locale.preferredLanguages.first ?? "?")"
         ]
-        header.append("Quality: \(AppSettings.shared.quality.rawValue), compatibility: \(AppSettings.shared.videoCompatibility)")
+        header.append("Compatibility: \(AppSettings.shared.videoCompatibility)")
         return (header + ["---"] + copy).joined(separator: "\n")
     }
 

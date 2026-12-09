@@ -114,7 +114,7 @@ final class FeatureLogicTests: XCTestCase {
     }
 
     func testDeepLinks() {
-        XCTAssertEqual(DeepLink.mirror.url.absoluteString, "screenmirror://mirror")
+        XCTAssertEqual(DeepLink.remote.url.absoluteString, "screenmirror://remote")
         XCTAssertEqual(DeepLink(rawValue: "remote"), .remote)
     }
 
@@ -149,25 +149,6 @@ final class FeatureLogicTests: XCTestCase {
         XCTAssertTrue(lines[1].contains("URI=\"http://192.168.1.5:8898/proxy/"))
         let segmentToken = lines[3].components(separatedBy: "/")[4]
         XCTAssertEqual(WebVideoProxy.decode(segmentToken), "https://cdn.example.com/hls/seg1.ts")
-    }
-
-    func testSilentAudioBuffer() {
-        let buffer = AudioTrackConverter.sampleBuffer(samples: [Int16](repeating: 0, count: 4410 * 2), at: CMTime(value: 1, timescale: 1))
-        XCTAssertNotNil(buffer)
-        XCTAssertEqual(buffer.map(CMSampleBufferGetNumSamples), 4410)
-    }
-
-    func testAudioConversionFromMono48k() throws {
-        let format = try XCTUnwrap(AVAudioFormat(standardFormatWithSampleRate: 48_000, channels: 1))
-        let input = try XCTUnwrap(AVAudioPCMBuffer(pcmFormat: format, frameCapacity: 4800))
-        input.frameLength = 4800
-        let converter = AudioTrackConverter()
-        let first = try XCTUnwrap(converter.convert(input))
-        let second = try XCTUnwrap(converter.convert(input))
-        // 2 × 0.1 s of stereo at 44.1 kHz. The resampler keeps a few hundred
-        // frames inside and hands them out with the next buffer.
-        XCTAssertEqual(Double(first.count + second.count) / 2, 8820, accuracy: 450)
-        XCTAssertGreaterThan(second.count, first.count)
     }
 
     func testDiagnosticsReportHasHeader() {

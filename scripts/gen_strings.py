@@ -41,15 +41,13 @@ def main():
                 print(f"{lang}: placeholder mismatch: {key!r} -> {value!r}")
                 ok = False
         pairs = list(zip(keys, lines))
-        for target in ["ScreenMirror/Resources", "BroadcastExtension", "Widgets"]:
+        for target in ["ScreenMirror/Resources", "Widgets"]:
             write(os.path.join(ROOT, target, f"{lang}.lproj", "Localizable.strings"), pairs)
         info_path = os.path.join(LOC, f"{lang}.info.txt")
         if os.path.exists(info_path):
             info = open(info_path, encoding="utf-8").read().rstrip("\n").split("\n")
             write(os.path.join(ROOT, "ScreenMirror/Resources", f"{lang}.lproj", "InfoPlist.strings"),
                   [("CFBundleDisplayName", "Screen Mirror")] + list(zip(INFO_KEYS, info[:3])))
-            write(os.path.join(ROOT, "BroadcastExtension", f"{lang}.lproj", "InfoPlist.strings"),
-                  [("NSLocalNetworkUsageDescription", info[3])])
     print("languages:", ", ".join(languages))
     sys.exit(0 if ok else 1)
 

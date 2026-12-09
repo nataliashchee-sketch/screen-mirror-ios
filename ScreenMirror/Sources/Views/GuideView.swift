@@ -13,7 +13,7 @@ struct GuideView: View {
 
                 Section("Start here") {
                     NavigationLink { GuideDetailView(topic: .connect) } label: { GuideRow(topic: .connect) }
-                    NavigationLink { GuideDetailView(topic: .mirror) } label: { GuideRow(topic: .mirror) }
+                    NavigationLink { GuideDetailView(topic: .remote) } label: { GuideRow(topic: .remote) }
                 }
                 Section("Cast your media") {
                     NavigationLink { GuideDetailView(topic: .photos) } label: { GuideRow(topic: .photos) }
@@ -30,13 +30,13 @@ struct GuideView: View {
 }
 
 enum GuideTopic: String, CaseIterable, Identifiable {
-    case connect, mirror, photos, videos, troubleshoot, faq
+    case connect, remote, photos, videos, troubleshoot, faq
     var id: String { rawValue }
 
     var title: LocalizedStringKey {
         switch self {
         case .connect: return "Connect to your TV"
-        case .mirror: return "Mirror your screen"
+        case .remote: return "Use the TV remote"
         case .photos: return "Photos and slideshows"
         case .videos: return "Play videos"
         case .troubleshoot: return "TV not found?"
@@ -47,7 +47,7 @@ enum GuideTopic: String, CaseIterable, Identifiable {
     var subtitle: LocalizedStringKey {
         switch self {
         case .connect: return "Takes 10 seconds"
-        case .mirror: return "Your whole screen, with sound"
+        case .remote: return "Pair once, then control your TV"
         case .photos: return "Show memories on the big screen"
         case .videos: return "With pause and rewind"
         case .troubleshoot: return "Quick fixes that always help"
@@ -58,7 +58,7 @@ enum GuideTopic: String, CaseIterable, Identifiable {
     var symbol: String {
         switch self {
         case .connect: return "tv.badge.wifi"
-        case .mirror: return "rectangle.on.rectangle"
+        case .remote: return "appletvremote.gen4.fill"
         case .photos: return "photo.on.rectangle.angled"
         case .videos: return "play.rectangle.fill"
         case .troubleshoot: return "wrench.and.screwdriver.fill"
@@ -69,7 +69,7 @@ enum GuideTopic: String, CaseIterable, Identifiable {
     var color: Color {
         switch self {
         case .connect: return .blue
-        case .mirror: return .indigo
+        case .remote: return .mint
         case .photos: return .orange
         case .videos: return .pink
         case .troubleshoot: return .gray
@@ -86,13 +86,11 @@ enum GuideTopic: String, CaseIterable, Identifiable {
                 GuideStep(symbol: "tv", title: "Tap the TV button", text: "On the Cast tab, tap “Connect to a TV” and choose your TV from the list."),
                 GuideStep(symbol: "checkmark.circle.fill", title: "Done!", text: "A green check means you are connected. Next time the app connects by itself.")
             ]
-        case .mirror:
+        case .remote:
             return [
-                GuideStep(symbol: "tv", title: "Connect to a TV", text: "Choose your TV first."),
-                GuideStep(symbol: "rectangle.on.rectangle", title: "Open Screen Mirroring", text: "Tap the big Screen Mirroring card, then “Start Mirroring”."),
-                GuideStep(symbol: "record.circle", title: "Start Broadcast", text: "iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”."),
-                GuideStep(symbol: "apps.iphone", title: "Use any app", text: "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound."),
-                GuideStep(symbol: "stop.circle", title: "Stop", text: "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app.")
+                GuideStep(symbol: "appletvremote.gen4.fill", title: "Open the remote", text: "Tap the big TV Remote card and choose your TV."),
+                GuideStep(symbol: "number.square", title: "Enter the code", text: "The first time, the TV shows a code. Type it on your iPhone."),
+                GuideStep(symbol: "play.tv", title: "Open apps in one tap", text: "Use the YouTube, Netflix and other buttons to open them on the TV.")
             ]
         case .photos:
             return [
@@ -243,9 +241,6 @@ struct TroubleshootView: View {
 struct FAQView: View {
     private let items: [(LocalizedStringKey, LocalizedStringKey)] = [
         ("Is the app really free?", "Yes. No subscriptions, no purchases and no ads."),
-        ("Why is the TV a few seconds behind?", "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations."),
-        ("There is no sound on the TV", "Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound."),
-        ("Will people see my notifications?", "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them."),
         ("Does it use mobile data?", "No. Everything goes directly over your home Wi-Fi."),
         ("Which TVs are supported?", "Android TV, Google TV and every TV with Chromecast built-in (Xiaomi, Sony, Philips, TCL, Hisense and more), Chromecast dongles, and many Samsung and LG TVs through DLNA.")
     ]

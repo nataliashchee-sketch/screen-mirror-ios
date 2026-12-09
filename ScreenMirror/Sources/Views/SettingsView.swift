@@ -32,25 +32,12 @@ struct SettingsView: View {
                     Toggle(isOn: $settings.reduceMotion) { SettingsLabel("Reduce animations", icon: "figure.walk.motion", color: .teal) }
                 }
 
-                Section {
-                    Picker(selection: $settings.quality) {
-                        Text("Saver").tag(StreamQuality.saver)
-                        Text("Balanced").tag(StreamQuality.balanced)
-                        Text("High").tag(StreamQuality.high)
-                    } label: {
-                        SettingsLabel("Quality", icon: "dial.medium.fill", color: .blue)
-                    }
-                    Toggle(isOn: $settings.mirrorAudio) { SettingsLabel("Sound from apps", icon: "music.note", color: .pink) }
-                    Toggle(isOn: $settings.privacyReminder) { SettingsLabel("Do Not Disturb reminder", icon: "moon.fill", color: .indigo) }
+                Section("Playback") {
                     HStack {
                         SettingsLabel("Sleep timer", icon: "moon.zzz.fill", color: .purple)
                         Spacer()
                         SleepTimerMenu(minutes: $settings.defaultSleepMinutes)
                     }
-                } header: {
-                    Text("Screen Mirroring")
-                } footer: {
-                    Text("Saver works best on slow Wi-Fi. High looks sharper on big TVs.")
                 }
 
                 Section("Photos") {

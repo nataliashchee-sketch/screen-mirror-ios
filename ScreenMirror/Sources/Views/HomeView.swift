@@ -21,12 +21,12 @@ struct HomeView: View {
                     }
 
                     NavigationLink {
-                        MirrorView()
+                        RemoteView()
                     } label: {
-                        MirrorHeroTile()
+                        RemoteHeroTile()
                     }
                     .buttonStyle(.plain)
-                    .accessibilityIdentifier("tile.mirror")
+                    .accessibilityIdentifier("tile.remote")
 
                     Text("Cast to TV")
                         .font(.title3.bold())
@@ -65,10 +65,6 @@ struct HomeView: View {
                             FeatureTile(title: "Party Mode", subtitle: "Guests send photos by QR", systemName: "party.popper.fill", color: .purple)
                         }
                         .accessibilityIdentifier("tile.party")
-                        NavigationLink { RemoteView() } label: {
-                            FeatureTile(title: "Remote", subtitle: "For Android TV and Google TV", systemName: "appletvremote.gen4.fill", color: .mint)
-                        }
-                        .accessibilityIdentifier("tile.remote")
                         NavigationLink { PhotoFrameView() } label: {
                             FeatureTile(title: "Photo Frame", subtitle: "Clock and weather on TV", systemName: "photo.artframe", color: .green)
                         }
@@ -115,7 +111,6 @@ struct HomeView: View {
     @ViewBuilder
     static func destination(for link: DeepLink) -> some View {
         switch link {
-        case .mirror: MirrorView()
         case .photos: PhotosCastView()
         case .videos: VideoCastView()
         case .documents: DocumentsCastView()
@@ -204,24 +199,21 @@ struct ConnectionCard: View {
     }
 }
 
-/// The big Screen Mirroring tile.
-struct MirrorHeroTile: View {
-    @Environment(MirrorSession.self) private var mirror
-
+/// The big Remote tile at the top of the home screen.
+struct RemoteHeroTile: View {
     var body: some View {
         HStack(alignment: .center, spacing: 16) {
             VStack(alignment: .leading, spacing: 6) {
-                Text("Screen Mirroring")
+                Text("TV Remote")
                     .font(.title2.bold())
-                Text(mirror.phase == .live ? "Your screen is on the TV" : "Show your whole iPhone screen on the TV, with sound")
+                Text("Control your TV and open YouTube, Netflix and more in one tap")
                     .font(.subheadline)
                     .opacity(0.9)
                     .fixedSize(horizontal: false, vertical: true)
             }
             Spacer(minLength: 0)
-            Image(systemName: mirror.phase == .live ? "dot.radiowaves.left.and.right" : "rectangle.on.rectangle")
+            Image(systemName: "appletvremote.gen4.fill")
                 .font(.system(size: 44, weight: .medium))
-                .symbolEffect(.variableColor.iterative, isActive: mirror.phase == .live)
         }
         .foregroundStyle(.white)
         .padding(20)

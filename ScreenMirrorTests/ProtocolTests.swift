@@ -94,59 +94,6 @@ final class HTTPServerTests: XCTestCase {
     }
 }
 
-final class HLSTests: XCTestCase {
-    func testPlaylistNeedsThreeSegments() {
-        let store = HLSSegmentStore(windowSize: 3)
-        XCTAssertNil(store.playlist())
-        store.setInitialization(Data([1]))
-        store.append(Data([2]), duration: 1.0)
-        store.append(Data([3]), duration: 0.9)
-        XCTAssertNil(store.playlist())
-        XCTAssertFalse(store.isReady)
-        store.append(Data([4]), duration: 0.8)
-        XCTAssertTrue(store.isReady)
-        let playlist = store.playlist()
-        XCTAssertNotNil(playlist)
-        XCTAssertTrue(playlist!.contains("#EXT-X-MAP:URI=\"init.mp4\""))
-        XCTAssertTrue(playlist!.contains("seg1.m4s"))
-        XCTAssertTrue(playlist!.contains("#EXT-X-TARGETDURATION:1"))
-        XCTAssertTrue(playlist!.contains("#EXT-X-START:TIME-OFFSET="))
-    }
-
-    func testTracksWhatTheTVDownloads() {
-        let store = HLSSegmentStore(windowSize: 4, minimumSegments: 1)
-        store.setInitialization(Data([1]))
-        XCTAssertEqual(store.lastRequestedSequence, -1)
-        for i in 0..<6 { store.append(Data([UInt8(i)]), duration: 0.5) }
-        XCTAssertEqual(store.newestSequence, 5)
-        _ = store.segment(sequence: 3)
-        XCTAssertEqual(store.lastRequestedSequence, 3)
-        _ = store.segment(sequence: 2)
-        XCTAssertEqual(store.lastRequestedSequence, 3)
-        let status = MirrorStatus(isStreaming: true, segmentCount: 4, configured: true,
-                                  newestSequence: store.newestSequence, requestedSequence: store.lastRequestedSequence)
-        XCTAssertEqual(status.tvLagSegments, 2)
-    }
-
-    func testSlidingWindow() {
-        let store = HLSSegmentStore(windowSize: 3)
-        store.setInitialization(Data([1]))
-        for i in 0..<10 { store.append(Data([UInt8(i)]), duration: 1) }
-        XCTAssertEqual(store.segmentCount, 3)
-        XCTAssertTrue(store.playlist()!.contains("#EXT-X-MEDIA-SEQUENCE:7"))
-        // Recently dropped segments are still served for slow players.
-        XCTAssertEqual(store.segment(sequence: 6), Data([6]))
-        XCTAssertNil(store.segment(sequence: 2))
-        XCTAssertEqual(store.segment(sequence: 9), Data([9]))
-        XCTAssertFalse(store.playlist()!.contains("seg6.m4s"))
-    }
-
-    func testSequenceFromPath() {
-        XCTAssertEqual(HLSSegmentStore.sequence(fromPath: "/seg42.m4s"), 42)
-        XCTAssertNil(HLSSegmentStore.sequence(fromPath: "/init.mp4"))
-    }
-}
-
 final class DLNATests: XCTestCase {
     func testTimeFormatting() {
         XCTAssertEqual(DLNAPlayer.timeString(3725), "1:02:05")
@@ -209,74 +156,10 @@ final class SettingsTests: XCTestCase {
     func testDefaultsAndReset() {
         let defaults = UserDefaults(suiteName: "test-\(UUID().uuidString)")!
         let settings = AppSettings(defaults: defaults)
-        XCTAssertEqual(settings.quality, .balanced)
         XCTAssertTrue(settings.hapticsEnabled)
-        settings.quality = .high
         settings.accent = .pink
-        XCTAssertEqual(AppSettings(defaults: defaults).quality, .high)
+        XCTAssertEqual(AppSettings(defaults: defaults).accent, .pink)
         settings.resetAll()
-        XCTAssertEqual(settings.quality, .balanced)
         XCTAssertEqual(settings.accent, .blue)
-    }
-
-    func testMirrorConfigCoding() throws {
-        let config = MirrorConfig(quality: .saver, includeAudio: false, sleepTimerMinutes: 30)
-        let data = try JSONEncoder().encode(config)
-        XCTAssertEqual(try JSONDecoder().decode(MirrorConfig.self, from: data), config)
-    }
-}
-
-final class LiveLatencyTests: XCTestCase {
-    private func status(newest: Int, requested: Int) -> MirrorStatus {
-        MirrorStatus(isStreaming: true, segmentCount: 6, configured: true, newestSequence: newest, requestedSequence: requested)
-    }
-
-    func testWatchdogReloadsWhenTVFallsBehind() {
-        var dog = LiveEdgeWatchdog()
-        let start = Date()
-        // During the first seconds nothing happens.
-        XCTAssertEqual(dog.check(status: status(newest: 40, requested: 0), paused: false, now: start), .fine)
-        var actions: [LiveEdgeWatchdog.Action] = []
-        for second in 13...15 {
-            actions.append(dog.check(status: status(newest: 100 + second, requested: 50 + second), paused: false,
-                                     now: start.addingTimeInterval(TimeInterval(second))))
-        }
-        XCTAssertTrue(actions.contains { if case .reload = $0 { return true } else { return false } })
-    }
-
-    func testWatchdogLeavesAGoodStreamAlone() {
-        var dog = LiveEdgeWatchdog()
-        let start = Date()
-        for second in 0..<60 {
-            let action = dog.check(status: status(newest: 10 + second * 2, requested: 7 + second * 2), paused: false,
-                                   now: start.addingTimeInterval(TimeInterval(second)))
-            if case .reload = action { XCTFail("reloaded a healthy stream at \(second) s") }
-        }
-    }
-
-    func testWatchdogIgnoresPausedTV() {
-        var dog = LiveEdgeWatchdog()
-        let start = Date()
-        for second in 0..<40 {
-            let action = dog.check(status: status(newest: 10 + second * 2, requested: 5), paused: true,
-                                   now: start.addingTimeInterval(TimeInterval(second)))
-            if case .reload = action { XCTFail("reloaded while paused") }
-        }
-    }
-
-    func testAudioTimeFallsBackToArrivalWhenClockIsOff() {
-        let arrived = CMTime(seconds: 1000, preferredTimescale: 600)
-        let duration = CMTime(seconds: 0.02, preferredTimescale: 600)
-        let good = CMTime(seconds: 999.9, preferredTimescale: 600)
-        XCTAssertEqual(LiveStreamWriter.audioTime(source: good, arrived: arrived, duration: duration), good)
-        // Far in the past or in the future: use the arrival time.
-        for bad in [CMTime(seconds: 400, preferredTimescale: 600), CMTime(seconds: 1300, preferredTimescale: 600), .invalid] {
-            let time = LiveStreamWriter.audioTime(source: bad, arrived: arrived, duration: duration)
-            XCTAssertEqual(CMTimeGetSeconds(time), 999.98, accuracy: 0.01)
-        }
-    }
-
-    func testSegmentsAreShort() {
-        XCTAssertLessThanOrEqual(LiveStreamWriter.segmentSeconds, 0.5)
     }
 }

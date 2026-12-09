@@ -7,7 +7,7 @@ struct OnboardingView: View {
     @State private var page = 0
 
     private let pages: [OnboardingPage] = [
-        OnboardingPage(symbol: "sparkles.tv.fill", color: .blue, title: "Your iPhone on the big screen", text: "Mirror your screen, show photos and play videos on your TV. Free, with no ads."),
+        OnboardingPage(symbol: "sparkles.tv.fill", color: .blue, title: "Your iPhone on the big screen", text: "Show photos, videos, music and documents on your TV, and use your iPhone as a remote. Free, with no ads."),
         OnboardingPage(symbol: "wifi", color: .teal, title: "Same Wi-Fi, that’s all", text: "Keep your iPhone and TV on the same Wi-Fi. No cables, no extra boxes."),
         OnboardingPage(symbol: "tv.badge.wifi", color: .indigo, title: "Works with your TV", text: "Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast, plus many Samsung and LG TVs."),
         OnboardingPage(symbol: "lock.shield.fill", color: .green, title: "Allow Local Network", text: "On the next step iOS asks to find devices on your network. Tap “Allow” so the app can see your TV.")

@@ -2,14 +2,14 @@ import AppIntents
 import Foundation
 
 /// Siri and Shortcuts actions.
-struct StartMirroringIntent: AppIntent {
-    static let title: LocalizedStringResource = "Start Screen Mirroring"
-    static let description = IntentDescription("Opens Screen Mirroring so you can show your screen on the TV.")
+struct OpenRemoteIntent: AppIntent {
+    static let title: LocalizedStringResource = "Open TV Remote"
+    static let description = IntentDescription("Opens the TV remote.")
     static let openAppWhenRun = true
 
     @MainActor
     func perform() async throws -> some IntentResult {
-        Router.shared.open(.mirror)
+        Router.shared.open(.remote)
         return .result()
     }
 }
@@ -38,11 +38,10 @@ struct StartPhotoFrameIntent: AppIntent {
 
 struct ScreenMirrorShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
-        AppShortcut(intent: StartMirroringIntent(), phrases: [
-            "Mirror my screen with \(.applicationName)",
-            "Start \(.applicationName)",
-            "Show my iPhone on TV with \(.applicationName)"
-        ], shortTitle: "Mirror Screen", systemImageName: "rectangle.on.rectangle")
+        AppShortcut(intent: OpenRemoteIntent(), phrases: [
+            "Open the TV remote in \(.applicationName)",
+            "Start \(.applicationName)"
+        ], shortTitle: "TV Remote", systemImageName: "appletvremote.gen4.fill")
         AppShortcut(intent: CastPhotosIntent(), phrases: [
             "Show photos on TV with \(.applicationName)"
         ], shortTitle: "Photos on TV", systemImageName: "photo.on.rectangle")

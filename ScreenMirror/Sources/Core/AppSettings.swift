@@ -60,15 +60,12 @@ final class AppSettings {
         accent = Accent(rawValue: defaults.string(forKey: "accent") ?? "") ?? .blue
         hapticsEnabled = defaults.object(forKey: "haptics") as? Bool ?? true
         soundsEnabled = defaults.object(forKey: "sounds") as? Bool ?? false
-        quality = StreamQuality(rawValue: defaults.string(forKey: "quality") ?? "") ?? .balanced
-        mirrorAudio = defaults.object(forKey: "mirrorAudio") as? Bool ?? true
         autoReconnect = defaults.object(forKey: "autoReconnect") as? Bool ?? true
         keepScreenAwake = defaults.object(forKey: "keepScreenAwake") as? Bool ?? true
         slideshowInterval = defaults.object(forKey: "slideshowInterval") as? Int ?? 5
         slideshowShuffle = defaults.object(forKey: "slideshowShuffle") as? Bool ?? false
         slideshowLoop = defaults.object(forKey: "slideshowLoop") as? Bool ?? true
         defaultSleepMinutes = defaults.object(forKey: "defaultSleepMinutes") as? Int ?? 0
-        privacyReminder = defaults.object(forKey: "privacyReminder") as? Bool ?? true
         showTips = defaults.object(forKey: "showTips") as? Bool ?? true
         analyticsEnabled = defaults.object(forKey: "analytics") as? Bool ?? true
         hasOnboarded = defaults.bool(forKey: "hasOnboarded")
@@ -87,15 +84,12 @@ final class AppSettings {
     var accent: Accent { didSet { defaults.set(accent.rawValue, forKey: "accent") } }
     var hapticsEnabled: Bool { didSet { defaults.set(hapticsEnabled, forKey: "haptics") } }
     var soundsEnabled: Bool { didSet { defaults.set(soundsEnabled, forKey: "sounds") } }
-    var quality: StreamQuality { didSet { defaults.set(quality.rawValue, forKey: "quality") } }
-    var mirrorAudio: Bool { didSet { defaults.set(mirrorAudio, forKey: "mirrorAudio") } }
     var autoReconnect: Bool { didSet { defaults.set(autoReconnect, forKey: "autoReconnect") } }
     var keepScreenAwake: Bool { didSet { defaults.set(keepScreenAwake, forKey: "keepScreenAwake") } }
     var slideshowInterval: Int { didSet { defaults.set(slideshowInterval, forKey: "slideshowInterval") } }
     var slideshowShuffle: Bool { didSet { defaults.set(slideshowShuffle, forKey: "slideshowShuffle") } }
     var slideshowLoop: Bool { didSet { defaults.set(slideshowLoop, forKey: "slideshowLoop") } }
     var defaultSleepMinutes: Int { didSet { defaults.set(defaultSleepMinutes, forKey: "defaultSleepMinutes") } }
-    var privacyReminder: Bool { didSet { defaults.set(privacyReminder, forKey: "privacyReminder") } }
     var showTips: Bool { didSet { defaults.set(showTips, forKey: "showTips") } }
     var analyticsEnabled: Bool {
         didSet {
@@ -112,18 +106,18 @@ final class AppSettings {
     var celsius: Bool { didSet { defaults.set(celsius, forKey: "celsius") } }
 
     func resetAll() {
-        for key in ["appearance", "accent", "haptics", "sounds", "quality", "mirrorAudio", "autoReconnect", "keepScreenAwake",
-                    "slideshowInterval", "slideshowShuffle", "slideshowLoop", "defaultSleepMinutes", "privacyReminder",
+        for key in ["appearance", "accent", "haptics", "sounds", "autoReconnect", "keepScreenAwake",
+                    "slideshowInterval", "slideshowShuffle", "slideshowLoop", "defaultSleepMinutes",
                     "showTips", "analytics", "reduceMotion", "photoMaxSize", "frameShowClock", "frameShowWeather", "celsius", "videoCompatibility"] {
             defaults.removeObject(forKey: key)
         }
         let fresh = AppSettings(defaults: defaults)
         appearance = fresh.appearance; accent = fresh.accent; hapticsEnabled = fresh.hapticsEnabled
-        soundsEnabled = fresh.soundsEnabled; quality = fresh.quality; mirrorAudio = fresh.mirrorAudio
+        soundsEnabled = fresh.soundsEnabled
         autoReconnect = fresh.autoReconnect; keepScreenAwake = fresh.keepScreenAwake
         slideshowInterval = fresh.slideshowInterval; slideshowShuffle = fresh.slideshowShuffle
         slideshowLoop = fresh.slideshowLoop; defaultSleepMinutes = fresh.defaultSleepMinutes
-        privacyReminder = fresh.privacyReminder; showTips = fresh.showTips; analyticsEnabled = fresh.analyticsEnabled
+        showTips = fresh.showTips; analyticsEnabled = fresh.analyticsEnabled
         reduceMotion = fresh.reduceMotion; photoMaxSize = fresh.photoMaxSize
         frameShowClock = fresh.frameShowClock; frameShowWeather = fresh.frameShowWeather; celsius = fresh.celsius
         videoCompatibility = fresh.videoCompatibility

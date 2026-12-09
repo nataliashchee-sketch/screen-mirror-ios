@@ -26,7 +26,6 @@ targets:
       - path: Shared
       - path: SharedWidget
     dependencies:
-      - target: BroadcastExtension
       - target: Widgets
       - package: Firebase
         product: FirebaseAnalyticsCore
@@ -75,7 +74,7 @@ targets:
           UIImageRespectsSafeAreaInsets: true
         ITSAppUsesNonExemptEncryption: false
         LSApplicationCategoryType: public.app-category.utilities
-        NSLocalNetworkUsageDescription: "Screen Mirror looks for TVs on your Wi-Fi network so it can show your screen, photos and videos on them."
+        NSLocalNetworkUsageDescription: "Screen Mirror looks for TVs on your Wi-Fi network so it can show your photos, videos and music on them and work as a remote."
         NSPhotoLibraryUsageDescription: "Choose photos and videos to show on your TV."
         NSLocationWhenInUseUsageDescription: "Show the local weather on the TV photo frame. Your location is used once and never stored."
         NSBonjourServices:
@@ -93,31 +92,6 @@ targets:
           - UIInterfaceOrientationPortraitUpsideDown
           - UIInterfaceOrientationLandscapeLeft
           - UIInterfaceOrientationLandscapeRight
-  BroadcastExtension:
-    type: app-extension
-    platform: iOS
-    sources:
-      - path: BroadcastExtension
-      - path: Shared
-    settings:
-      base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.brightcast.screenmirror.broadcast
-        PRODUCT_NAME: BroadcastExtension
-        TARGETED_DEVICE_FAMILY: "1,2"
-        CODE_SIGN_STYLE: Automatic
-        DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
-        SKIP_INSTALL: YES
-    info:
-      path: BroadcastExtension/Info.plist
-      properties:
-        CFBundleDisplayName: Screen Mirror
-        CFBundleShortVersionString: $(MARKETING_VERSION)
-        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        NSLocalNetworkUsageDescription: "Screen Mirror sends your screen to the TV over your Wi-Fi network."
-        NSExtension:
-          NSExtensionPointIdentifier: com.apple.broadcast-services-upload
-          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).SampleHandler
-          RPBroadcastProcessMode: RPBroadcastProcessModeSampleBuffer
   Widgets:
     type: app-extension
     platform: iOS
@@ -171,7 +145,6 @@ schemes:
     build:
       targets:
         ScreenMirror: all
-        BroadcastExtension: all
         Widgets: all
     test:
       config: Debug

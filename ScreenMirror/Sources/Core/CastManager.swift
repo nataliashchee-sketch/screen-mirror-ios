@@ -15,7 +15,6 @@ final class CastManager {
 
     enum Activity: Equatable {
         case none
-        case mirroring
         case photo(String)
         case video(String)
         case audio(String)
@@ -41,7 +40,6 @@ final class CastManager {
     var keepsAppAwake = false {
         didSet { updateBackgroundKeeper() }
     }
-    private var recoveryAttempts = 0
     private(set) var lastError: String?
     private(set) var sleepTimerEnd: Date?
 
@@ -63,7 +61,6 @@ final class CastManager {
         let symbol: String
         switch activity {
         case .none: title = nil; symbol = "tv"
-        case .mirroring: title = String(localized: "Screen Mirroring"); symbol = "rectangle.on.rectangle"
         case .photo(let name): title = name; symbol = "photo"
         case .video(let name): title = name; symbol = "play.rectangle.fill"
         case .audio(let name): title = name; symbol = "music.note"
@@ -92,7 +89,6 @@ final class CastManager {
         let player: TVPlayer = device.kind == .chromecast ? ChromecastPlayer(device: device) : DLNAPlayer(device: device)
         player.onStatus = { [weak self] status in
             self?.playback = status
-            self?.recoverIfNeeded(status)
         }
         player.onDisconnect = { [weak self, weak player] reason in
             guard let self, let player, self.player === player else { return }
@@ -151,7 +147,6 @@ final class CastManager {
             return false
         }
         DiagnosticsLog.shared.add("cast: \(media.contentType) live=\(media.isLive)")
-        recoveryAttempts = 0
         // Live streams sometimes need a moment before the TV accepts them: try a few times.
         let attempts = media.isLive ? 2 : 1
         for attempt in 1...attempts {
@@ -190,25 +185,10 @@ final class CastManager {
         }
     }
 
-    /// When the screen mirroring stream stops on the TV with an error,
-    /// load it again, a few times at most.
-    private func recoverIfNeeded(_ status: PlaybackStatus) {
-        if status.state == .playing { recoveryAttempts = 0; return }
-        guard status.state == .idle, status.idleReason == "ERROR",
-              activity == .mirroring,
-              let media = lastMedia, media.isLive, recoveryAttempts < 3, let player else { return }
-        recoveryAttempts += 1
-        DiagnosticsLog.shared.add("recover live stream (\(recoveryAttempts))")
-        Task {
-            try? await Task.sleep(for: .seconds(1))
-            try? await player.load(media)
-        }
-    }
-
     private func updateBackgroundKeeper() {
         let needed: Bool
         switch activity {
-        case .none, .mirroring, .photo, .document: needed = keepsAppAwake
+        case .none, .photo, .document: needed = keepsAppAwake
         case .video, .audio, .web, .frame: needed = true
         }
         BackgroundKeeper.shared.setActive(needed)

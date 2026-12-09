@@ -15,7 +15,6 @@ struct ScreenMirrorApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @State private var settings = AppSettings.shared
     @State private var cast = CastManager()
-    @State private var mirror = MirrorSession()
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -23,7 +22,6 @@ struct ScreenMirrorApp: App {
             RootView()
                 .environment(settings)
                 .environment(cast)
-                .environment(mirror)
                 .tint(settings.accent.color)
                 .preferredColorScheme(settings.appearance.colorScheme)
                 .transaction { if settings.reduceMotion { $0.animation = nil } }

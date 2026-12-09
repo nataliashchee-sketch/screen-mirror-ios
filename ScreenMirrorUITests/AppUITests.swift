@@ -37,14 +37,6 @@ final class AppUITests: XCTestCase {
         app.swipeDown(velocity: .fast)
         app.swipeDown(velocity: .fast)
 
-        // Mirroring screen
-        let mirrorTile = app.buttons["tile.mirror"]
-        if mirrorTile.waitForExistence(timeout: 5) {
-            mirrorTile.tap()
-            XCTAssertTrue(app.buttons["button.mirror"].waitForExistence(timeout: 5))
-            app.navigationBars.buttons.element(boundBy: 0).tap()
-        }
-
         // Photos and videos
         XCTAssertTrue(app.buttons["tile.photos"].waitForExistence(timeout: 5))
         app.buttons["tile.photos"].tap()
