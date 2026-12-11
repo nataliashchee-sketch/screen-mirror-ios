@@ -218,9 +218,9 @@ final class ChromecastPlayer: TVPlayer {
             }
             return
         }
-        if type == "RECEIVER_STATUS", let status = json["status"] as? [String: Any] {
-            updateVolume(from: status)
-            let apps = status["applications"] as? [[String: Any]] ?? []
+        if type == "RECEIVER_STATUS", let receiver = json["status"] as? [String: Any] {
+            updateVolume(from: receiver)
+            let apps = receiver["applications"] as? [[String: Any]] ?? []
             if !apps.contains(where: { $0["appId"] as? String == ChromecastPlayer.defaultMediaReceiver }) {
                 lock.lock()
                 let hadPlayer = transportId != nil
