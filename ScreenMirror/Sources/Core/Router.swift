@@ -42,9 +42,11 @@ enum LiveActivityController {
         activity = try? Activity.request(attributes: CastActivityAttributes(deviceName: deviceName), content: ActivityContent(state: state, staleDate: nil))
     }
 
+    /// Ends ours and any left over from an earlier run of the app.
     static func end() {
-        guard let current = activity else { return }
         activity = nil
-        Task { await current.end(nil, dismissalPolicy: .immediate) }
+        for leftover in Activity<CastActivityAttributes>.activities {
+            Task { await leftover.end(nil, dismissalPolicy: .immediate) }
+        }
     }
 }

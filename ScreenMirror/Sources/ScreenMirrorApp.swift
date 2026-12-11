@@ -31,6 +31,8 @@ struct ScreenMirrorApp: App {
                 .environment(Router.shared)
                 .onOpenURL { Router.shared.handle($0) }
                 .onAppear {
+                    // Nothing plays right after launch: clear an old Lock Screen activity.
+                    if cast.activity == .none { LiveActivityController.end() }
                     MediaServer.shared.startIfNeeded()
                     cast.startDiscovery()
                 }

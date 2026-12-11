@@ -57,6 +57,13 @@ struct PlaybackStatus: Equatable {
     var isMuted = false
     /// Why the TV stopped (for example "FINISHED" or "ERROR"), when it reports it.
     var idleReason: String?
+
+    /// Our idle reason when the player app on the TV was closed.
+    static let playerClosed = "PLAYER_CLOSED"
+    /// Idle reasons that mean nothing is on the TV any more.
+    static let endedReasons: Set<String> = ["FINISHED", "CANCELLED", "INTERRUPTED", "ERROR", playerClosed]
+
+    var hasEnded: Bool { state == .idle && idleReason.map { PlaybackStatus.endedReasons.contains($0) } == true }
 }
 
 enum CastError: LocalizedError {

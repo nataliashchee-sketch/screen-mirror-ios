@@ -260,3 +260,16 @@ final class NewFeatureTests: XCTestCase {
         XCTAssertEqual(CMTimeGetSeconds(duration), 4, accuracy: 0.3)
     }
 }
+
+final class PlaybackEndTests: XCTestCase {
+    func testHasEnded() {
+        var s = PlaybackStatus()
+        XCTAssertFalse(s.hasEnded)
+        s.idleReason = "FINISHED"
+        XCTAssertTrue(s.hasEnded)
+        s.idleReason = PlaybackStatus.playerClosed
+        XCTAssertTrue(s.hasEnded)
+        s.state = .playing
+        XCTAssertFalse(s.hasEnded)
+    }
+}

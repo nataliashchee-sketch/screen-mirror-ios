@@ -93,11 +93,15 @@ final class CastManager {
         let player: TVPlayer = device.kind == .chromecast ? ChromecastPlayer(device: device) : DLNAPlayer(device: device)
         player.onStatus = { [weak self] status in
             self?.playback = status
+            self?.endActivityIfFinished(status)
         }
         player.onDisconnect = { [weak self, weak player] reason in
             guard let self, let player, self.player === player else { return }
             self.connection = reason == nil ? .disconnected : .failed(reason ?? "")
             self.player = nil
+            // Nothing can be on the TV any more: clear the Lock Screen too.
+            self.activity = .none
+            self.playback = PlaybackStatus()
         }
         self.player = player
         do {
@@ -191,6 +195,23 @@ final class CastManager {
             lastError = error.localizedDescription
             Feedback.error()
             return false
+        }
+    }
+
+    private var endTask: Task<Void, Never>?
+
+    /// When the TV stops playing for good, clear "now playing" and the
+    /// Lock Screen activity. Waits a moment so the next song can start.
+    private func endActivityIfFinished(_ status: PlaybackStatus) {
+        endTask?.cancel()
+        guard activity != .none, status.hasEnded else { return }
+        let ended = activity
+        let delay: Duration = status.idleReason == PlaybackStatus.playerClosed ? .zero : .seconds(8)
+        endTask = Task { [weak self] in
+            try? await Task.sleep(for: delay)
+            guard let self, !Task.isCancelled, self.activity == ended, self.playback.hasEnded else { return }
+            DiagnosticsLog.shared.add("activity ended: \(self.playback.idleReason ?? "")")
+            self.activity = .none
         }
     }
 

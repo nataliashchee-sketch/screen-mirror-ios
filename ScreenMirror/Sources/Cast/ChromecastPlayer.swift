@@ -222,7 +222,17 @@ final class ChromecastPlayer: TVPlayer {
             updateVolume(from: status)
             let apps = status["applications"] as? [[String: Any]] ?? []
             if !apps.contains(where: { $0["appId"] as? String == ChromecastPlayer.defaultMediaReceiver }) {
-                lock.lock(); transportId = nil; sessionId = nil; mediaSessionId = nil; lock.unlock()
+                lock.lock()
+                let hadPlayer = transportId != nil
+                transportId = nil; sessionId = nil; mediaSessionId = nil
+                lock.unlock()
+                if hadPlayer {
+                    // The player was closed on the TV (Home button, other app, TV off).
+                    status.state = .idle
+                    status.idleReason = PlaybackStatus.playerClosed
+                    DiagnosticsLog.shared.add("tv: player closed")
+                    publish()
+                }
             }
         }
         if type == "MEDIA_STATUS", let list = json["status"] as? [[String: Any]], let first = list.first {

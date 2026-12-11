@@ -20,6 +20,10 @@ final class CastChannel {
     private var connection: NWConnection?
     private var heartbeat: DispatchSourceTimer?
     private var buffer = Data()
+    /// When the TV last sent anything. A TV that is switched off at the plug
+    /// never closes the connection, so silence means it is gone.
+    private var lastHeard = Date()
+    static let silenceLimit: TimeInterval = 20
     private(set) var state: State = .idle {
         didSet { if state != oldValue { onStateChange?(state) } }
     }
@@ -45,6 +49,7 @@ final class CastChannel {
                 guard let self else { return }
                 switch newState {
                 case .ready:
+                    self.lastHeard = Date()
                     self.state = .ready
                     self.send(CastMessage(destinationId: "receiver-0", namespace: CastNamespace.connection, json: ["type": "CONNECT"]))
                     self.startHeartbeat()
@@ -92,7 +97,13 @@ final class CastChannel {
         let timer = DispatchSource.makeTimerSource(queue: queue)
         timer.schedule(deadline: .now() + 5, repeating: 5)
         timer.setEventHandler { [weak self] in
-            self?.send(CastMessage(destinationId: "receiver-0", namespace: CastNamespace.heartbeat, json: ["type": "PING"]))
+            guard let self else { return }
+            if Date().timeIntervalSince(self.lastHeard) > CastChannel.silenceLimit {
+                self.state = .failed(String(localized: "The TV stopped answering."))
+                self.teardown()
+                return
+            }
+            self.send(CastMessage(destinationId: "receiver-0", namespace: CastNamespace.heartbeat, json: ["type": "PING"]))
         }
         timer.resume()
         heartbeat = timer
@@ -113,6 +124,7 @@ final class CastChannel {
 
     private func drain() {
         for message in CastChannel.extractMessages(from: &buffer) {
+            lastHeard = Date()
             if message.namespace == CastNamespace.heartbeat, message.json?["type"] as? String == "PING" {
                 send(CastMessage(destinationId: message.sourceId, namespace: CastNamespace.heartbeat, json: ["type": "PONG"]))
                 continue
