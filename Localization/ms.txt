@@ -1,0 +1,413 @@
+Henti
+Jeda
+Google Cast
+TV Pintar (DLNA)
+TV tidak disambungkan.
+TV tidak menjawab tepat pada masanya.
+TV tidak dapat membuka pemain (%@).
+TV tidak dapat memainkan ini (%@).
+Mulakan Pencerminan Skrin
+Membuka Pencerminan Skrin supaya anda boleh menunjukkan skrin pada TV.
+Tunjukkan Foto pada TV
+Mulakan Bingkai Foto
+Cermin Skrin
+Foto pada TV
+Bingkai Foto
+Henti Penghantaran
+Automatik
+Cerah
+Gelap
+iPhone anda tidak disambungkan ke Wi-Fi.
+TV tidak dapat membuka strim.
+Pencerminan Skrin
+Sambung ke TV dahulu.
+Video
+Skrin iPhone
+Daripada %@
+Tetamu
+Hantar foto ke TV
+Nama anda
+Pilih foto
+Dihantar! Ia akan muncul pada TV.
+TV menolak gandingan (%lld).
+TV melaporkan ralat.
+Tidak dapat mencipta kunci keselamatan untuk alat kawalan jauh.
+Tidak dapat mencapai TV (%@).
+Kod tidak betul. Semak skrin TV dan cuba lagi.
+Gandingkan alat kawalan jauh dengan TV dahulu.
+Hantar
+Panduan
+Tetapan
+Cari atau masukkan laman web
+Video daripada laman web
+Buka laman web yang ada video dan tekan main. Apabila video ditemui, ketik “Main pada TV”. Video yang dilindungi oleh laman web (contohnya Netflix atau YouTube) tidak boleh dihantar.
+Belum ada video
+Main pada TV
+Pelayar
+Video pada halaman ini
+Mikrofon
+Tunjukkan petua
+Benarkan akses Rangkaian Setempat
+Screen Mirror memerlukannya untuk mencari TV. Buka Tetapan dan hidupkan Rangkaian Setempat.
+Buka Tetapan
+Mencari TV pada Wi-Fi anda…
+TV berdekatan
+iPhone dan TV mesti berada pada rangkaian Wi-Fi yang sama.
+Putuskan sambungan
+TV tidak ditemui?
+Pilih TV
+Selesai
+Cari lagi
+Dokumen dan pembentangan
+Tunjukkan fail PDF, PowerPoint, Word, Excel dan gambar pada TV, halaman demi halaman. Lukis pada slaid dan gunakan penunjuk laser.
+Pilih Fail
+Dokumen
+Fail ini tidak dapat dibuka.
+Seterusnya
+Alih
+Pen
+Penanda
+Laser
+Warna
+Kosongkan lukisan
+Mula di sini
+Hantar media anda
+Bantuan
+Sambung ke TV anda
+Cermin skrin anda
+Foto dan tayangan slaid
+Main video
+Soalan dan jawapan
+Mengambil masa 10 saat
+Seluruh skrin, dengan bunyi
+Tunjukkan kenangan pada skrin besar
+Dengan jeda dan undur
+Penyelesaian pantas yang sentiasa membantu
+Kelewatan, bunyi, privasi dan banyak lagi
+Sertai Wi-Fi yang sama
+Sambungkan iPhone anda ke rangkaian Wi-Fi yang sama dengan TV.
+Hidupkan TV
+TV Pintar dan Chromecast hanya ditemui apabila dihidupkan.
+Ketik butang TV
+Pada tab Hantar, ketik “Sambung ke TV” dan pilih TV anda daripada senarai.
+Selesai!
+Tanda semak hijau bermaksud anda telah disambungkan. Lain kali aplikasi menyambung sendiri.
+Sambung ke TV
+Pilih TV anda dahulu.
+Buka Pencerminan Skrin
+Ketik kad besar Pencerminan Skrin, kemudian “Mulakan Pencerminan”.
+Mulakan Siaran
+iOS membuka tetingkap. Pastikan Screen Mirror dipilih dan ketik “Mulakan Siaran”.
+Gunakan mana-mana aplikasi
+Dalam beberapa saat TV menunjukkan skrin anda. Buka mana-mana aplikasi, ia dicerminkan dengan bunyi.
+Ketik penunjuk merah di bahagian atas skrin, atau “Henti Pencerminan” dalam aplikasi.
+Buka Foto
+Pada tab Hantar, ketik Foto dan pilih gambar daripada pustaka anda.
+Ketik untuk tunjuk
+Ketik mana-mana foto untuk menunjukkannya pada TV.
+Tayangan slaid
+Ketik Tayangan slaid. Tukar kelajuan, rawak dan ulang dalam Tetapan.
+Pilih video
+Pada tab Hantar, ketik Video dan pilih video daripada pustaka anda.
+Kawal
+Jeda, undur 10 saat atau seret peluncur ke mana-mana sahaja.
+Kelantangan
+Gunakan peluncur kelantangan dalam aplikasi untuk menukar kelantangan TV.
+Cara menggunakan Screen Mirror
+Langkah pendek dan mudah. Anda akan menonton pada skrin besar dalam masa kurang seminit.
+Wi-Fi yang sama
+Semak bahawa iPhone dan TV menggunakan rangkaian Wi-Fi yang sama. Rangkaian tetamu dan sesetengah penghala menghalang peranti daripada melihat satu sama lain.
+Benarkan Rangkaian Setempat
+Buka Tetapan iPhone → Screen Mirror dan hidupkan Rangkaian Setempat.
+Mulakan semula TV
+Matikan TV dan hidupkan semula. Mencabut palam selama 10 saat lebih membantu.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL dan Chromecast berfungsi serta-merta. Pada sesetengah TV, buka aplikasi Chromecast built-in sekali.
+Samsung dan LG
+Hidupkan perkongsian media (DLNA / “Kongsi kandungan” / “Pengurus sambungan peranti”) dalam tetapan TV.
+Matikan VPN
+VPN pada iPhone boleh menyembunyikan TV. Matikannya semasa menghantar.
+Tarik senarai TV ke bawah untuk mencari lagi.
+Turut dilihat pada rangkaian anda: %@
+Buka Tetapan iPhone
+Adakah aplikasi ini benar-benar percuma?
+Ya. Tiada langganan, tiada pembelian dan tiada iklan.
+Mengapa TV ketinggalan beberapa saat?
+Pencerminan melalui Wi-Fi menggunakan strim video langsung. Kelewatan 2–4 saat adalah biasa dan tidak penting untuk foto, video dan pembentangan.
+Tiada bunyi pada TV
+Hidupkan “Bunyi daripada aplikasi” dalam Pencerminan Skrin. Sesetengah aplikasi (contohnya perkhidmatan penstriman) menyekat rakaman skrin, jadi ia menunjukkan skrin hitam atau main tanpa bunyi.
+Adakah orang lain akan nampak pemberitahuan saya?
+iOS menunjukkan pemberitahuan dalam gambar yang dicerminkan. Hidupkan Jangan Ganggu atau Fokus sebelum mencermin untuk menyembunyikannya.
+Adakah ia menggunakan data mudah alih?
+Tidak. Semuanya melalui Wi-Fi rumah anda secara terus.
+TV manakah yang disokong?
+Android TV, Google TV dan setiap TV dengan Chromecast terbina dalam (Xiaomi, Sony, Philips, TCL, Hisense dan banyak lagi), peranti Chromecast serta banyak TV Samsung dan LG melalui DLNA.
+Hantar ke TV
+Foto
+Gambar dan tayangan slaid
+Video
+Daripada galeri anda
+PDF, slaid, penunjuk laser
+Muzik
+Lagu dengan kulit album
+Untuk saat istimewa
+Mod Parti
+Tetamu menghantar foto melalui QR
+Alat Kawalan Jauh
+Untuk Android TV dan Google TV
+Jam dan cuaca pada TV
+Screen Mirror
+Disambungkan
+Menyambung ke %@…
+Sambungan gagal
+Disambungkan · Ketik untuk menukar
+Sebentar
+Ketik untuk cuba lagi
+Mencari pada Wi-Fi anda…
+TV ditemui berdekatan: %lld
+Skrin anda pada TV
+Tunjukkan seluruh skrin iPhone pada TV, dengan bunyi
+Mula-mula, pilih TV anda
+Kemudian kembali dan mulakan pencerminan.
+Pilih
+Mulakan Pencerminan
+Henti Pencerminan
+Dalam tetingkap yang dibuka, ketik “Mulakan Siaran”. Untuk berhenti, ketik penunjuk merah di bahagian atas skrin atau kembali ke sini.
+Kualiti
+Jimat
+Seimbang
+Tinggi
+Bunyi daripada aplikasi
+Pemasa tidur
+Sembunyikan pemberitahuan daripada TV
+Hidupkan Jangan Ganggu dalam Pusat Kawalan sebelum mencermin supaya mesej tidak muncul pada skrin besar.
+Gambar pada TV ketinggalan 2–4 saat daripada telefon. Itu biasa untuk pencerminan Wi-Fi dan sangat sesuai untuk foto, video dan pembentangan.
+Sedia untuk mencermin
+Tidak disambungkan
+Ketik “Mulakan Siaran”
+Memulakan strim…
+Pencerminan dihidupkan
+Sesuatu tidak kena
+TV: %@
+Pilih TV untuk bermula
+Pilih Screen Mirror dalam senarai dan mulakan.
+TV akan menunjukkan skrin anda dalam beberapa saat.
+Buka mana-mana aplikasi. Semua pada skrin anda ditunjukkan pada TV.
+Mati
+%lld min
+%lld j
+Tiada yang dimainkan
+Pilih lagu daripada Fail
+Tambah Lagu
+Lagu
+Tambah MP3, M4A, WAV atau fail muzik lain daripada aplikasi Fail. Lagu daripada Apple Music dilindungi dan tidak boleh dihantar.
+Kini pada TV
+Kelantangan TV
+iPhone anda pada skrin besar
+Cermin skrin, tunjukkan foto dan main video pada TV anda. Percuma, tanpa iklan.
+Wi-Fi yang sama, itu sahaja
+Pastikan iPhone dan TV pada Wi-Fi yang sama. Tiada kabel, tiada kotak tambahan.
+Berfungsi dengan TV anda
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast serta banyak TV Samsung dan LG.
+Pada langkah seterusnya iOS meminta kebenaran mencari peranti pada rangkaian. Ketik “Benarkan” supaya aplikasi dapat melihat TV anda.
+Mulakan
+Teruskan
+Langkau
+Tetamu mengimbas kod ini dengan kamera telefon
+Mereka mesti pada Wi-Fi yang sama. Foto yang mereka hantar muncul pada TV.
+Tunjukkan foto baharu secara automatik
+Tamatkan Parti
+Rakan menghantar foto dari telefon mereka ke TV anda. Tiada aplikasi diperlukan: mereka hanya mengimbas kod QR.
+Mulakan Parti
+Pratonton paparan TV
+Pilih Foto
+Foto: %lld
+Tukar foto setiap
+Jam
+Cuaca
+Unit
+Cuaca menggunakan lokasi anggaran anda sekali. Ia tidak pernah disimpan atau dikongsi.
+Henti Bingkai Foto
+Tunjukkan foto pada TV
+Pilih foto daripada pustaka anda. Ketik satu untuk menunjukkannya, atau mulakan tayangan slaid.
+%lld s
+Rawak
+Ulang
+Foto %lld daripada %lld
+Digandingkan
+Ketik untuk menggandingkan
+Mencari Android TV dan Google TV…
+Android TV dan Google TV
+Berfungsi dengan Xiaomi, Sony, TCL, Philips, Hisense dan Chromecast dengan Google TV. TV mesti pada Wi-Fi yang sama.
+Masukkan kod daripada TV
+Kod 6 aksara kini ditunjukkan pada %@.
+Kod
+Gandingkan
+OK
+Tema
+Warna aksen
+Penampilan
+Maklum balas
+Getaran
+Bunyi
+Kurangkan animasi
+Peringatan Jangan Ganggu
+Jimat paling sesuai untuk Wi-Fi perlahan. Tinggi kelihatan lebih tajam pada TV besar.
+Kelajuan tayangan slaid
+Full HD
+Kualiti foto
+Keserasian maksimum
+Menukar video kepada format yang boleh dimainkan oleh setiap TV. Mengambil masa sedikit lebih lama untuk bermula.
+Sambungan
+Sambung semula secara automatik
+Pastikan iPhone sentiasa jaga
+Kongsi statistik tanpa nama
+Bahasa dan kebenaran
+Privasi
+Statistik membantu kami menambah baik aplikasi. Ia tidak pernah termasuk foto, video atau skrin anda.
+Perihal
+Nilaikan aplikasi
+Kongsi dengan rakan
+Cara menggunakan
+Tunjukkan skrin alu-aluan
+Versi
+Set Semula Semua Tetapan
+Percuma selamanya. Tiada langganan, tiada pembelian, tiada iklan.
+Set semula semua tetapan?
+Set semula
+Pilih video untuk dimainkan pada TV
+Menyediakan video…
+Pilih Video
+Pilih Video Lain
+Jika TV menunjukkan skrin hitam atau tiada bunyi, hidupkan “Keserasian maksimum” dalam Tetapan → Video.
+Tidak dapat memulakan strim. Sila cuba lagi.
+Pemasa tidur menamatkan pencerminan skrin.
+Pencerminan skrin dihentikan.
+Mulakan pencerminan atau hantar foto dan video dengan satu ketikan.
+Ketik untuk mula
+Cermin
+Buka Pencerminan Skrin.
+Menghentikan apa yang dimainkan pada TV.
+Memulakan…
+Membuka…
+Taip nama laman atau tampal pautan
+Taip nama laman atau tampal pautan ke halaman dengan video di bahagian atas dan ketik Pergi. Mainkan video pada halaman. Apabila butang TV bertukar biru, ketik “Main pada TV”. Video yang dilindungi oleh laman web (contohnya Netflix atau YouTube) tidak boleh dihantar.
+Hantar laporan masalah
+Jika sesuatu tidak berfungsi, hantar laporan ini kepada pembangun. Ia tidak mengandungi foto, video atau data peribadi.
+Tidak dapat menghantar. Pastikan anda pada Wi-Fi yang sama dengan TV dan cuba lagi.
+Gandingkan semula
+TV tidak menjawab
+TV tidak menjawab. Pastikan ia dihidupkan dan cuba lagi.
+Penanda Halaman dan Sejarah
+Penanda Halaman
+Dibuka Baru-baru Ini
+Ketik bintang untuk menyimpan laman. Laman yang disimpan dan terkini muncul di sini.
+Belum ada penanda halaman. Ketik bintang di sebelah alamat untuk menyimpan laman.
+Laman yang anda buka akan muncul di sini.
+Tunjuk
+Sejarah
+Kosongkan
+Set semula zum
+Kanta Pembesar
+Lagu, Spotify, YouTube Music
+Radio Internet
+Beribu-ribu stesen percuma
+PDF, slaid, kanta pembesar
+Tayangan Slaid dengan Muzik
+Foto, lagu dan peralihan lancar
+Alat Kawalan Jauh TV
+Kawal TV anda dan buka YouTube, Netflix dan banyak lagi dengan satu ketikan
+Tambah lagu, radio atau pautan di bawah
+Menambah lagu…
+Fail
+MP3, M4A, WAV dan banyak lagi
+Pustaka Muzik iPhone
+Lagu yang anda beli atau segerakkan
+Pautan
+Alamat lagu atau strim
+Tambah Muzik
+Perkhidmatan Muzik pada TV
+Membuka aplikasi pada Android TV atau Google TV anda dengan alat kawalan jauh, kemudian pilih muzik di sana. Dalam Spotify pada iPhone, anda juga boleh mengetik butang peranti untuk main pada TV. Lagu Apple Music dilindungi oleh Apple dan tidak boleh dihantar ke TV oleh aplikasi lain.
+Main pautan
+https://…
+Batal
+Tampal alamat lagu (MP3, M4A) atau strim radio internet.
+Benarkan akses kepada Media & Apple Music dalam Tetapan iPhone → Screen Mirror.
+Lagu yang dilindungi Apple Music: %lld. Tidak boleh dihantar ke TV.
+Ini tidak kelihatan seperti pautan.
+Membuka %@ pada TV…
+Kuasa
+Input
+Mod
+Butang
+Pad sentuh
+Kembali
+Utama
+Suara
+Undur
+Main/Jeda
+Maju laju
+Senyap
+Nombor
+Menu
+Aplikasi
+Aplikasi hanya dibuka jika ia dipasang pada TV.
+Leret untuk gerak, ketik untuk pilih
+Nombor saluran
+Tekan Butang TV
+Menekan butang pada alat kawalan jauh TV tanpa membuka aplikasi.
+Butang
+Butang TV
+Kuatkan Bunyi
+Perlahankan Bunyi
+Buka alat kawalan jauh TV atau hantar foto dan video dengan satu ketikan.
+Membuka alat kawalan jauh TV.
+TV Main/Jeda
+Menjeda atau memainkan pada TV.
+TV Kuatkan Bunyi
+Menjadikan TV lebih kuat.
+TV Perlahankan Bunyi
+Menjadikan TV lebih perlahan.
+Kelantangan dan jeda untuk TV anda, terus pada Skrin Utama.
+Cuba Lagi
+Tiada stesen ditemui.
+Stesen daripada radio-browser.info, direktori terbuka percuma.
+Nama stesen
+Tidak dapat memuatkan stesen. Semak sambungan internet.
+Kegemaran
+Popular
+Keputusan
+Kegemaran
+Buang
+Buang daripada Kegemaran
+Tambah ke Kegemaran
+Buang daripada Penanda Halaman
+Tambah ke Penanda Halaman
+Tukar Foto
+Sehingga 60 foto
+Foto (%lld)
+Tanpa lagu, tayangan slaid dimainkan tanpa bunyi.
+Lagu diulang jika ia lebih pendek daripada tayangan slaid.
+Gaya
+Peralihan
+Zum
+Pudar
+Gelongsor
+Setiap foto
+Mencipta tayangan slaid…
+Cipta dan Main pada TV
+iPhone menukar foto dan lagu anda menjadi video dengan peralihan lancar, kemudian TV memainkannya.
+Lagu ini dilindungi oleh Apple Music dan tidak boleh digunakan.
+Tayangan slaid tidak dapat dicipta. Cuba dengan foto yang lebih sedikit.
+Buka Alat Kawalan Jauh TV
+Gunakan alat kawalan jauh TV
+Gandingkan sekali, kemudian kawal TV anda
+Buka alat kawalan jauh
+Ketik kad besar Alat Kawalan Jauh TV dan pilih TV anda.
+Masukkan kod
+Kali pertama, TV menunjukkan kod. Taipkannya pada iPhone anda.
+Buka aplikasi dengan satu ketikan
+Gunakan butang YouTube, Netflix dan lain-lain untuk membukanya pada TV.
+Tunjukkan foto, video, muzik dan dokumen pada TV anda, dan gunakan iPhone sebagai alat kawalan jauh. Percuma, tanpa iklan.
+Main Balik
+TV berhenti menjawab.

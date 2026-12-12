@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror 會在你的 Wi-Fi 網路中查詢電視，以便在電視上顯示照片、影片和音樂，並用作遙控器。";
+"NSPhotoLibraryUsageDescription" = "選擇要在電視上顯示的照片和影片。";
+"NSLocationWhenInUseUsageDescription" = "在電子相框上顯示本地天氣。你的位置只會使用一次，絕不會被儲存。";
+"NSAppleMusicUsageDescription" = "從 iPhone 音樂資料庫中選擇歌曲，在電視上播放。";

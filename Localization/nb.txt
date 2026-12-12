@@ -1,0 +1,413 @@
+Stopp
+Pause
+Google Cast
+Smart-TV (DLNA)
+TV-en er ikke tilkoblet.
+TV-en svarte ikke i tide.
+TV-en kunne ikke åpne avspilleren (%@).
+TV-en kunne ikke spille av dette (%@).
+Start skjermdeling
+Åpner skjermdeling så du kan vise skjermen på TV-en.
+Vis bilder på TV
+Start fotoramme
+Del skjerm
+Bilder på TV
+Fotoramme
+Stopp casting
+Automatisk
+Lys
+Mørk
+iPhonen er ikke koblet til wifi.
+TV-en kunne ikke åpne strømmen.
+Skjermdeling
+Koble til en TV først.
+Video
+iPhone-skjerm
+Fra %@
+Gjest
+Send bilder til TV-en
+Navnet ditt
+Velg bilder
+Sendt! De vises på TV-en.
+TV-en avviste sammenkoblingen (%lld).
+TV-en meldte en feil.
+Kunne ikke lage sikkerhetsnøkkelen til fjernkontrollen.
+Fikk ikke kontakt med TV-en (%@).
+Koden er feil. Sjekk TV-skjermen og prøv igjen.
+Koble fjernkontrollen sammen med TV-en først.
+Cast
+Veiledning
+Innstillinger
+Søk eller skriv inn nettsted
+Videoer fra nettsteder
+Åpne et nettsted med en video og trykk på spill av. Når videoen er funnet, trykker du på «Spill av på TV». Videoer som er beskyttet av nettstedet (for eksempel Netflix eller YouTube), kan ikke sendes.
+Ingen video ennå
+Spill av på TV
+Nettleser
+Videoer på denne siden
+Mikrofon
+Vis tips
+Tillat tilgang til lokalt nettverk
+Screen Mirror trenger det for å finne TV-er. Åpne Innstillinger og slå på Lokalt nettverk.
+Åpne Innstillinger
+Leter etter TV-er på wifi-en din…
+TV-er i nærheten
+iPhonen og TV-en må være på samme wifi-nettverk.
+Koble fra
+Finner du ikke TV-en?
+Velg TV
+Ferdig
+Søk igjen
+Dokumenter og presentasjoner
+Vis PDF-, PowerPoint-, Word-, Excel-filer og bilder på TV-en, side for side. Tegn på lysbilder og bruk laserpeker.
+Velg fil
+Dokumenter
+Filen kunne ikke åpnes.
+Neste
+Flytt
+Penn
+Markeringstusj
+Laser
+Farge
+Fjern tegning
+Start her
+Cast mediene dine
+Hjelp
+Koble til TV-en
+Del skjermen
+Bilder og lysbildeserier
+Spill av videoer
+Spørsmål og svar
+Tar 10 sekunder
+Hele skjermen, med lyd
+Vis minner på storskjermen
+Med pause og spoling tilbake
+Raske løsninger som alltid hjelper
+Forsinkelse, lyd, personvern og mer
+Bruk samme wifi
+Koble iPhonen til samme wifi-nettverk som TV-en.
+Slå på TV-en
+Smart-TV-er og Chromecast blir bare funnet når de er slått på.
+Trykk på TV-knappen
+På Cast-fanen trykker du på «Koble til en TV» og velger TV-en fra listen.
+Ferdig!
+En grønn hake betyr at du er tilkoblet. Neste gang kobler appen til selv.
+Koble til en TV
+Velg TV-en først.
+Åpne Skjermdeling
+Trykk på det store Skjermdeling-kortet og deretter «Start deling».
+Start sending
+iOS åpner et vindu. Sørg for at Screen Mirror er valgt, og trykk på «Start sending».
+Bruk hvilken som helst app
+Etter noen sekunder viser TV-en skjermen din. Åpne en app, den deles med lyd.
+Trykk på den røde indikatoren øverst på skjermen, eller «Stopp deling» i appen.
+Åpne Bilder
+På Cast-fanen trykker du på Bilder og velger bilder fra biblioteket.
+Trykk for å vise
+Trykk på et bilde for å vise det på TV-en.
+Lysbildeserie
+Trykk på Lysbildeserie. Endre hastighet, tilfeldig rekkefølge og gjentakelse i Innstillinger.
+Velg en video
+På Cast-fanen trykker du på Videoer og velger en video fra biblioteket.
+Styr den
+Sett på pause, spol 10 sekunder tilbake eller dra glidebryteren hvor du vil.
+Volum
+Bruk volumglidebryteren i appen for å endre TV-volumet.
+Slik bruker du Screen Mirror
+Korte, enkle trinn. Du ser på storskjermen på under ett minutt.
+Samme wifi
+Sjekk at iPhone og TV bruker samme wifi-nettverk. Gjestenettverk og noen rutere hindrer enheter i å se hverandre.
+Tillat lokalt nettverk
+Åpne iPhone-innstillinger → Screen Mirror og slå på Lokalt nettverk.
+Start TV-en på nytt
+Slå TV-en av og på igjen. Å trekke ut kontakten i 10 sekunder hjelper enda mer.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL og Chromecast fungerer med en gang. På noen TV-er må du åpne appen Chromecast built-in én gang.
+Samsung og LG
+Slå på mediedeling (DLNA / «Del innhold» / «Enhetstilkoblingsbehandling») i TV-innstillingene.
+Slå av VPN
+En VPN på iPhone kan skjule TV-en. Slå den av mens du caster.
+Dra TV-listen ned for å søke igjen.
+Også sett på nettverket ditt: %@
+Åpne iPhone-innstillinger
+Er appen virkelig gratis?
+Ja. Ingen abonnementer, ingen kjøp og ingen reklame.
+Hvorfor ligger TV-en noen sekunder etter?
+Skjermdeling over wifi bruker en direktestrøm. 2–4 sekunders forsinkelse er normalt og spiller ingen rolle for bilder, videoer og presentasjoner.
+Det er ingen lyd på TV-en
+Slå på «Lyd fra apper» i Skjermdeling. Noen apper (for eksempel strømmetjenester) blokkerer skjermopptak og viser derfor svart eller spiller uten lyd.
+Ser andre varslene mine?
+iOS viser varsler i det delte bildet. Slå på Ikke forstyrr eller et fokus før deling for å skjule dem.
+Bruker den mobildata?
+Nei. Alt går direkte over wifi-en hjemme.
+Hvilke TV-er støttes?
+Android TV, Google TV og alle TV-er med innebygd Chromecast (Xiaomi, Sony, Philips, TCL, Hisense med flere), Chromecast-enheter og mange Samsung- og LG-TV-er via DLNA.
+Cast til TV
+Bilder
+Bilder og lysbildeserier
+Videoer
+Fra galleriet ditt
+PDF, lysbilder, laserpeker
+Musikk
+Sanger med omslag
+For spesielle øyeblikk
+Festmodus
+Gjester sender bilder via QR
+Fjernkontroll
+For Android TV og Google TV
+Klokke og vær på TV
+Screen Mirror
+Tilkoblet
+Kobler til %@…
+Tilkoblingen mislyktes
+Tilkoblet · Trykk for å bytte
+Et øyeblikk
+Trykk for å prøve igjen
+Søker på wifi-en…
+TV-er funnet i nærheten: %lld
+Skjermen din er på TV-en
+Vis hele iPhone-skjermen på TV-en, med lyd
+Velg først TV-en
+Kom så tilbake og start delingen.
+Velg
+Start deling
+Stopp deling
+I vinduet som åpnes, trykker du på «Start sending». For å stoppe trykker du på den røde indikatoren øverst eller kommer tilbake hit.
+Kvalitet
+Sparemodus
+Balansert
+Høy
+Lyd fra apper
+Sovetidtaker
+Skjul varsler fra TV-en
+Slå på Ikke forstyrr i Kontrollsenter før du deler, så meldinger ikke dukker opp på storskjermen.
+Bildet på TV-en ligger 2–4 sekunder etter telefonen. Det er normalt for deling over wifi og fungerer fint for bilder, videoer og presentasjoner.
+Klar til deling
+Ikke tilkoblet
+Trykk på «Start sending»
+Starter strømmen…
+Deling er på
+Noe gikk galt
+TV: %@
+Velg en TV for å begynne
+Velg Screen Mirror i listen og start.
+TV-en viser skjermen din om noen sekunder.
+Åpne en app. Alt på skjermen vises på TV-en.
+Av
+%lld min
+%lld t
+Ingenting spilles
+Velg sanger fra Filer
+Legg til sanger
+Sanger
+Legg til MP3, M4A, WAV eller andre musikkfiler fra Filer-appen. Sanger fra Apple Music er beskyttet og kan ikke sendes.
+Nå på TV
+TV-volum
+iPhonen din på storskjermen
+Del skjermen, vis bilder og spill av videoer på TV-en. Gratis, uten reklame.
+Samme wifi, det er alt
+Hold iPhone og TV på samme wifi. Ingen kabler, ingen ekstra bokser.
+Fungerer med TV-en din
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast og mange Samsung- og LG-TV-er.
+I neste trinn ber iOS om å finne enheter på nettverket. Trykk på «Tillat» så appen kan se TV-en.
+Kom i gang
+Fortsett
+Hopp over
+Gjestene skanner koden med mobilkameraet
+De må være på samme wifi. Bilder de sender, vises på TV-en.
+Vis nye bilder automatisk
+Avslutt festen
+Venner sender bilder fra telefonene sine til TV-en din. Ingen app trengs: De skanner bare en QR-kode.
+Start fest
+Forhåndsvisning av TV-en
+Velg bilder
+Bilder: %lld
+Bytt bilde hvert
+Klokke
+Vær
+Enheter
+Været bruker den omtrentlige posisjonen din én gang. Den blir aldri lagret eller delt.
+Stopp fotoramme
+Vis bilder på TV
+Velg bilder fra biblioteket. Trykk på ett for å vise det, eller start en lysbildeserie.
+%lld s
+Tilfeldig
+Gjenta
+Bilde %lld av %lld
+Sammenkoblet
+Trykk for å koble sammen
+Leter etter Android TV og Google TV…
+Android TV og Google TV
+Fungerer med Xiaomi, Sony, TCL, Philips, Hisense og Chromecast med Google TV. TV-en må være på samme wifi.
+Skriv inn koden fra TV-en
+En kode på 6 tegn vises nå på %@.
+Kode
+Koble sammen
+OK
+Tema
+Aksentfarge
+Utseende
+Tilbakemelding
+Vibrasjon
+Lyder
+Reduser animasjoner
+Påminnelse om Ikke forstyrr
+Sparemodus fungerer best på tregt wifi. Høy ser skarpere ut på store TV-er.
+Hastighet for lysbildeserie
+Full HD
+Bildekvalitet
+Maksimal kompatibilitet
+Konverterer videoer til et format alle TV-er kan spille av. Det tar litt lenger tid å starte.
+Tilkobling
+Koble til automatisk på nytt
+Hold iPhonen våken
+Del anonym statistikk
+Språk og tillatelser
+Personvern
+Statistikk hjelper oss å forbedre appen. Den inneholder aldri bildene, videoene eller skjermen din.
+Om
+Vurder appen
+Del med venner
+Slik bruker du den
+Vis velkomstskjermer
+Versjon
+Tilbakestill alle innstillinger
+Gratis for alltid. Ingen abonnementer, ingen kjøp, ingen reklame.
+Tilbakestille alle innstillinger?
+Tilbakestill
+Velg en video å spille av på TV-en
+Klargjør video…
+Velg video
+Velg en annen video
+Hvis TV-en viser svart bilde eller ingen lyd, slå på «Maksimal kompatibilitet» i Innstillinger → Videoer.
+Kunne ikke starte strømmen. Prøv igjen.
+Sovetidtakeren avsluttet skjermdelingen.
+Skjermdelingen stoppet.
+Start deling eller cast bilder og videoer med ett trykk.
+Trykk for å starte
+Del
+Åpne Skjermdeling.
+Stopper det som spilles på TV-en.
+Starter…
+Åpner…
+Skriv et nettstedsnavn eller lim inn en lenke
+Skriv inn nettstedsnavnet eller lim inn en lenke til siden med videoen øverst, og trykk på Gå. Start videoen på siden. Når TV-knappen blir blå, trykker du på «Spill av på TV». Videoer som er beskyttet av nettstedet (for eksempel Netflix eller YouTube), kan ikke sendes.
+Send en feilrapport
+Hvis noe ikke fungerer, send denne rapporten til utvikleren. Den inneholder ingen bilder, videoer eller personopplysninger.
+Kunne ikke sende. Sørg for at du er på samme wifi som TV-en, og prøv igjen.
+Koble sammen på nytt
+TV-en svarte ikke
+TV-en svarte ikke. Sørg for at den er slått på, og prøv igjen.
+Bokmerker og historikk
+Bokmerker
+Nylig åpnet
+Trykk på stjernen for å lagre et nettsted. Lagrede og nylige nettsteder vises her.
+Ingen bokmerker ennå. Trykk på stjernen ved adressen for å lagre et nettsted.
+Nettsteder du åpner, vises her.
+Vis
+Historikk
+Tøm
+Tilbakestill zoom
+Forstørrelsesglass
+Sanger, Spotify, YouTube Music
+Nettradio
+Tusenvis av gratis kanaler
+PDF, lysbilder, forstørrelsesglass
+Lysbildeserie med musikk
+Bilder, en sang og myke overganger
+TV-fjernkontroll
+Styr TV-en og åpne YouTube, Netflix og mer med ett trykk
+Legg til sanger, radio eller en lenke nedenfor
+Legger til sanger…
+Filer
+MP3, M4A, WAV og mer
+iPhones musikkbibliotek
+Sanger du har kjøpt eller synkronisert
+Lenke
+Adressen til en sang eller strøm
+Legg til musikk
+Musikktjenester på TV-en
+Åpner appen på Android TV eller Google TV med fjernkontrollen, så velger du musikk der. I Spotify på iPhone kan du også trykke på enhetsknappen for å spille av på TV-en. Sanger fra Apple Music er beskyttet av Apple og kan ikke sendes til TV-en av andre apper.
+Spill av en lenke
+https://…
+Avbryt
+Lim inn adressen til en sang (MP3, M4A) eller en nettradiostrøm.
+Tillat tilgang til Medier og Apple Music i iPhone-innstillinger → Screen Mirror.
+%lld sanger er beskyttet av Apple Music og kan ikke sendes til TV-en.
+Dette ser ikke ut som en lenke.
+Åpner %@ på TV-en…
+Strøm
+Kilde
+Modus
+Knapper
+Styreflate
+Tilbake
+Hjem
+Stemme
+Spol tilbake
+Spill av/pause
+Spol fremover
+Demp
+Tall
+Meny
+Apper
+En app åpnes bare hvis den er installert på TV-en.
+Sveip for å flytte, trykk for å velge
+Kanalnumre
+Trykk på TV-knapp
+Trykker på en knapp på TV-fjernkontrollen uten å åpne appen.
+Knapp
+TV-knapp
+Volum opp
+Volum ned
+Åpne TV-fjernkontrollen eller cast bilder og videoer med ett trykk.
+Åpner TV-fjernkontrollen.
+TV spill av/pause
+Setter på pause eller spiller av på TV-en.
+TV volum opp
+Gjør TV-en høyere.
+TV volum ned
+Gjør TV-en lavere.
+Volum og pause for TV-en, rett på Hjem-skjermen.
+Prøv igjen
+Fant ingen kanaler.
+Kanaler fra radio-browser.info, en gratis åpen katalog.
+Kanalnavn
+Kunne ikke laste inn kanaler. Sjekk internettforbindelsen.
+Favoritter
+Populære
+Resultater
+Favoritt
+Fjern
+Fjern fra favoritter
+Legg til i favoritter
+Fjern fra bokmerker
+Legg til i bokmerker
+Bytt bilder
+Opptil 60 bilder
+Bilder (%lld)
+Uten en sang spilles lysbildeserien uten lyd.
+Sangen gjentas hvis den er kortere enn lysbildeserien.
+Stil
+Overgang
+Zoom
+Ton
+Skyv
+Hvert bilde
+Lager lysbildeserien…
+Lag og spill av på TV
+iPhonen gjør bildene og sangen din om til en video med myke overganger, og så spiller TV-en den av.
+Denne sangen er beskyttet av Apple Music og kan ikke brukes.
+Lysbildeserien kunne ikke lages. Prøv med færre bilder.
+Åpne TV-fjernkontroll
+Bruk TV-fjernkontrollen
+Koble sammen én gang, og styr så TV-en
+Åpne fjernkontrollen
+Trykk på det store TV-fjernkontroll-kortet og velg TV-en din.
+Skriv inn koden
+Første gang viser TV-en en kode. Skriv den inn på iPhonen.
+Åpne apper med ett trykk
+Bruk knappene for YouTube, Netflix og andre for å åpne dem på TV-en.
+Vis bilder, videoer, musikk og dokumenter på TV-en, og bruk iPhonen som fjernkontroll. Gratis, uten reklame.
+Avspilling
+TV-en sluttet å svare.

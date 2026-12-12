@@ -1,0 +1,413 @@
+Zaustavi
+Pauza
+Google Cast
+Smart TV (DLNA)
+Televizor nije povezan.
+Televizor nije odgovorio na vrijeme.
+Televizor nije mogao otvoriti reproduktor (%@).
+Televizor ovo nije mogao reproducirati (%@).
+Pokreni zrcaljenje zaslona
+Otvara zrcaljenje zaslona kako biste prikazali zaslon na televizoru.
+Prikaži fotografije na TV-u
+Pokreni okvir za fotografije
+Zrcali zaslon
+Fotografije na TV-u
+Okvir za fotografije
+Zaustavi prijenos
+Automatski
+Svijetla
+Tamna
+iPhone nije spojen na Wi-Fi.
+Televizor nije mogao otvoriti stream.
+Zrcaljenje zaslona
+Najprije se povežite s televizorom.
+Video
+Zaslon iPhonea
+Od: %@
+Gost
+Pošaljite fotografije na televizor
+Vaše ime
+Odaberi fotografije
+Poslano! Pojavit će se na televizoru.
+Televizor je odbio uparivanje (%lld).
+Televizor je javio pogrešku.
+Nije moguće stvoriti sigurnosni ključ za daljinski upravljač.
+Nije moguće doći do televizora (%@).
+Kôd nije točan. Provjerite zaslon televizora i pokušajte ponovno.
+Najprije uparite daljinski upravljač s televizorom.
+Prijenos
+Vodič
+Postavke
+Pretraži ili unesi web-stranicu
+Videozapisi s web-stranica
+Otvorite web-stranicu s videozapisom i pritisnite reprodukciju. Kad se videozapis pronađe, dodirnite „Reproduciraj na TV-u”. Videozapisi zaštićeni od strane web-stranice (na primjer Netflix ili YouTube) ne mogu se poslati.
+Još nema videozapisa
+Reproduciraj na TV-u
+Preglednik
+Videozapisi na ovoj stranici
+Mikrofon
+Prikaži savjete
+Dopustite pristup lokalnoj mreži
+Screen Mirror ga treba za pronalaženje televizora. Otvorite Postavke i uključite Lokalnu mrežu.
+Otvori Postavke
+Tražimo televizore na vašem Wi-Fi-ju…
+Televizori u blizini
+iPhone i televizor moraju biti na istoj Wi-Fi mreži.
+Prekini vezu
+Ne nalazite televizor?
+Odaberi televizor
+Gotovo
+Traži ponovno
+Dokumenti i prezentacije
+Prikažite PDF, PowerPoint, Word, Excel datoteke i slike na televizoru, stranicu po stranicu. Crtajte po slajdovima i koristite laserski pokazivač.
+Odaberi datoteku
+Dokumenti
+Datoteku nije moguće otvoriti.
+Dalje
+Pomakni
+Olovka
+Marker
+Laser
+Boja
+Obriši crtež
+Počnite ovdje
+Prenesite svoje medije
+Pomoć
+Povežite se s televizorom
+Zrcalite zaslon
+Fotografije i dijaprojekcije
+Reproducirajte videozapise
+Pitanja i odgovori
+Traje 10 sekundi
+Cijeli zaslon, sa zvukom
+Prikažite uspomene na velikom zaslonu
+S pauzom i premotavanjem unatrag
+Brza rješenja koja uvijek pomažu
+Kašnjenje, zvuk, privatnost i više
+Spojite se na isti Wi-Fi
+Spojite iPhone na istu Wi-Fi mrežu kao i televizor.
+Uključite televizor
+Smart televizori i Chromecast pronalaze se samo kad su uključeni.
+Dodirnite tipku TV
+Na kartici Prijenos dodirnite „Poveži se s televizorom” i odaberite televizor s popisa.
+Gotovo!
+Zelena kvačica znači da ste povezani. Sljedeći put aplikacija se povezuje sama.
+Poveži se s televizorom
+Najprije odaberite televizor.
+Otvorite Zrcaljenje zaslona
+Dodirnite veliku karticu Zrcaljenje zaslona, a zatim „Pokreni zrcaljenje”.
+Pokreni emitiranje
+iOS otvara prozor. Provjerite je li odabran Screen Mirror i dodirnite „Pokreni emitiranje”.
+Koristite bilo koju aplikaciju
+Za nekoliko sekundi televizor prikazuje vaš zaslon. Otvorite bilo koju aplikaciju, zrcali se sa zvukom.
+Dodirnite crveni indikator na vrhu zaslona ili „Zaustavi zrcaljenje” u aplikaciji.
+Otvorite Fotografije
+Na kartici Prijenos dodirnite Fotografije i odaberite slike iz medijateke.
+Dodirnite za prikaz
+Dodirnite bilo koju fotografiju da se prikaže na televizoru.
+Dijaprojekcija
+Dodirnite Dijaprojekcija. Brzinu, nasumični redoslijed i ponavljanje promijenite u Postavkama.
+Odaberite videozapis
+Na kartici Prijenos dodirnite Videozapisi i odaberite videozapis iz medijateke.
+Upravljajte njime
+Pauzirajte, premotajte 10 sekundi unatrag ili povucite klizač bilo kamo.
+Glasnoća
+Klizačem glasnoće u aplikaciji mijenjajte glasnoću televizora.
+Kako koristiti Screen Mirror
+Kratki, jednostavni koraci. Za manje od minute gledat ćete na velikom zaslonu.
+Isti Wi-Fi
+Provjerite koriste li iPhone i televizor istu Wi-Fi mrežu. Mreže za goste i neki usmjerivači sprječavaju uređaje da se međusobno vide.
+Dopustite lokalnu mrežu
+Otvorite Postavke iPhonea → Screen Mirror i uključite Lokalnu mrežu.
+Ponovno pokrenite televizor
+Isključite i ponovno uključite televizor. Isključivanje iz struje na 10 sekundi pomaže još više.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL i Chromecast rade odmah. Na nekim televizorima jednom otvorite aplikaciju Chromecast built-in.
+Samsung i LG
+Uključite dijeljenje medija (DLNA / „Dijeljenje sadržaja” / „Upravitelj povezivanja uređaja”) u postavkama televizora.
+Isključite VPN
+VPN na iPhoneu može sakriti televizor. Isključite ga tijekom prijenosa.
+Povucite popis televizora prema dolje za ponovnu pretragu.
+Također vidljivo na vašoj mreži: %@
+Otvori Postavke iPhonea
+Je li aplikacija stvarno besplatna?
+Da. Bez pretplata, kupnji i oglasa.
+Zašto televizor kasni nekoliko sekundi?
+Zrcaljenje preko Wi-Fi-ja koristi videostream uživo. Kašnjenje od 2–4 sekunde je normalno i ne smeta za fotografije, videozapise i prezentacije.
+Na televizoru nema zvuka
+Uključite „Zvuk iz aplikacija” u Zrcaljenju zaslona. Neke aplikacije (na primjer usluge streaminga) blokiraju snimanje zaslona pa prikazuju crno ili reproduciraju bez zvuka.
+Hoće li drugi vidjeti moje obavijesti?
+iOS prikazuje obavijesti u zrcaljenoj slici. Uključite Ne uznemiravaj ili Fokus prije zrcaljenja kako biste ih sakrili.
+Troši li mobilne podatke?
+Ne. Sve ide izravno preko kućnog Wi-Fi-ja.
+Koji su televizori podržani?
+Android TV, Google TV i svaki televizor s ugrađenim Chromecastom (Xiaomi, Sony, Philips, TCL, Hisense i drugi), Chromecast uređaji te mnogi Samsung i LG televizori putem DLNA.
+Prijenos na TV
+Fotografije
+Slike i dijaprojekcije
+Videozapisi
+Iz vaše galerije
+PDF, slajdovi, laserski pokazivač
+Glazba
+Pjesme s omotom
+Za posebne trenutke
+Način zabave
+Gosti šalju fotografije putem QR-a
+Daljinski
+Za Android TV i Google TV
+Sat i vrijeme na TV-u
+Screen Mirror
+Povezano
+Povezivanje s %@…
+Povezivanje nije uspjelo
+Povezano · Dodirnite za promjenu
+Trenutak
+Dodirnite za ponovni pokušaj
+Pretraživanje Wi-Fi-ja…
+Pronađeni televizori: %lld
+Vaš zaslon je na televizoru
+Prikažite cijeli zaslon iPhonea na televizoru, sa zvukom
+Najprije odaberite televizor
+Zatim se vratite i pokrenite zrcaljenje.
+Odaberi
+Pokreni zrcaljenje
+Zaustavi zrcaljenje
+U prozoru koji se otvori dodirnite „Pokreni emitiranje”. Za zaustavljanje dodirnite crveni indikator na vrhu zaslona ili se vratite ovamo.
+Kvaliteta
+Štedljivo
+Uravnoteženo
+Visoka
+Zvuk iz aplikacija
+Mjerač vremena za spavanje
+Sakrij obavijesti s televizora
+Uključite Ne uznemiravaj u Kontrolnom centru prije zrcaljenja kako se poruke ne bi pojavljivale na velikom zaslonu.
+Slika na televizoru kasni 2–4 sekunde za telefonom. To je normalno za zrcaljenje preko Wi-Fi-ja i odlično za fotografije, videozapise i prezentacije.
+Spremno za zrcaljenje
+Nije povezano
+Dodirnite „Pokreni emitiranje”
+Pokretanje streama…
+Zrcaljenje je uključeno
+Nešto nije u redu
+TV: %@
+Odaberite televizor za početak
+Odaberite Screen Mirror na popisu i pokrenite.
+Televizor će prikazati vaš zaslon za nekoliko sekundi.
+Otvorite bilo koju aplikaciju. Sve na zaslonu prikazuje se na televizoru.
+Isključeno
+%lld min
+%lld h
+Ništa se ne reproducira
+Odaberite pjesme iz Datoteka
+Dodaj pjesme
+Pjesme
+Dodajte MP3, M4A, WAV ili druge glazbene datoteke iz aplikacije Datoteke. Pjesme iz Apple Musica zaštićene su i ne mogu se poslati.
+Sada na TV-u
+Glasnoća TV-a
+Vaš iPhone na velikom zaslonu
+Zrcalite zaslon, prikazujte fotografije i reproducirajte videozapise na televizoru. Besplatno, bez oglasa.
+Isti Wi-Fi, to je sve
+Držite iPhone i televizor na istom Wi-Fi-ju. Bez kabela, bez dodatnih uređaja.
+Radi s vašim televizorom
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast i mnogi Samsung i LG televizori.
+U sljedećem koraku iOS traži dopuštenje za pronalaženje uređaja na mreži. Dodirnite „Dopusti” kako bi aplikacija vidjela televizor.
+Započni
+Nastavi
+Preskoči
+Gosti skeniraju ovaj kôd kamerom telefona
+Moraju biti na istom Wi-Fi-ju. Fotografije koje pošalju pojavit će se na televizoru.
+Automatski prikaži nove fotografije
+Završi zabavu
+Prijatelji šalju fotografije sa svojih telefona na vaš televizor. Aplikacija nije potrebna: samo skeniraju QR kôd.
+Pokreni zabavu
+Pregled onoga što prikazuje televizor
+Odaberi fotografije
+Fotografije: %lld
+Promijeni fotografiju svakih
+Sat
+Vrijeme
+Jedinice
+Vremenska prognoza jednom koristi vašu približnu lokaciju. Nikada se ne sprema niti dijeli.
+Zaustavi okvir za fotografije
+Prikaži fotografije na TV-u
+Odaberite fotografije iz medijateke. Dodirnite jednu za prikaz ili pokrenite dijaprojekciju.
+%lld s
+Nasumično
+Ponavljaj
+Fotografija %lld od %lld
+Upareno
+Dodirnite za uparivanje
+Tražimo Android TV i Google TV…
+Android TV i Google TV
+Radi s Xiaomi, Sony, TCL, Philips, Hisense i Chromecastom s Google TV-om. Televizor mora biti na istom Wi-Fi-ju.
+Unesite kôd s televizora
+Kôd od 6 znakova sada se prikazuje na %@.
+Kôd
+Upari
+U redu
+Tema
+Boja isticanja
+Izgled
+Povratne informacije
+Vibracija
+Zvukovi
+Smanji animacije
+Podsjetnik Ne uznemiravaj
+Štedljivo najbolje radi na sporom Wi-Fi-ju. Visoka izgleda oštrije na velikim televizorima.
+Brzina dijaprojekcije
+Full HD
+Kvaliteta fotografija
+Maksimalna kompatibilnost
+Pretvara videozapise u format koji svaki televizor može reproducirati. Pokretanje traje malo duže.
+Veza
+Automatski se ponovno poveži
+Drži iPhone budnim
+Dijeli anonimnu statistiku
+Jezik i dopuštenja
+Privatnost
+Statistika nam pomaže poboljšati aplikaciju. Nikada ne uključuje vaše fotografije, videozapise ili zaslon.
+O aplikaciji
+Ocijeni aplikaciju
+Podijeli s prijateljima
+Kako koristiti
+Prikaži zaslone dobrodošlice
+Verzija
+Resetiraj sve postavke
+Zauvijek besplatno. Bez pretplata, kupnji i oglasa.
+Resetirati sve postavke?
+Resetiraj
+Odaberite videozapis za reprodukciju na televizoru
+Priprema videozapisa…
+Odaberi videozapis
+Odaberi drugi videozapis
+Ako televizor prikazuje crni zaslon ili nema zvuka, uključite „Maksimalna kompatibilnost” u Postavke → Videozapisi.
+Nije moguće pokrenuti stream. Pokušajte ponovno.
+Mjerač vremena za spavanje završio je zrcaljenje zaslona.
+Zrcaljenje zaslona je zaustavljeno.
+Pokrenite zrcaljenje ili prenesite fotografije i videozapise jednim dodirom.
+Dodirnite za pokretanje
+Zrcali
+Otvori Zrcaljenje zaslona.
+Zaustavlja ono što se reproducira na televizoru.
+Pokretanje…
+Otvaranje…
+Upišite naziv stranice ili zalijepite poveznicu
+Upišite gore naziv stranice ili zalijepite poveznicu na stranicu s videozapisom i dodirnite Idi. Pokrenite videozapis na stranici. Kad tipka TV postane plava, dodirnite „Reproduciraj na TV-u”. Videozapisi zaštićeni od strane web-stranice (na primjer Netflix ili YouTube) ne mogu se poslati.
+Pošalji izvješće o problemu
+Ako nešto ne radi, pošaljite ovo izvješće razvojnom programeru. Ne sadrži fotografije, videozapise ni osobne podatke.
+Slanje nije uspjelo. Provjerite jeste li na istom Wi-Fi-ju kao televizor i pokušajte ponovno.
+Ponovno upari
+televizor nije odgovorio
+Televizor nije odgovorio. Provjerite je li uključen i pokušajte ponovno.
+Oznake i povijest
+Oznake
+Nedavno otvoreno
+Dodirnite zvjezdicu za spremanje stranice. Spremljene i nedavne stranice pojavljuju se ovdje.
+Još nema oznaka. Dodirnite zvjezdicu pokraj adrese za spremanje stranice.
+Stranice koje otvorite pojavit će se ovdje.
+Prikaži
+Povijest
+Očisti
+Resetiraj zumiranje
+Povećalo
+Pjesme, Spotify, YouTube Music
+Internetski radio
+Tisuće besplatnih postaja
+PDF, slajdovi, povećalo
+Dijaprojekcija s glazbom
+Fotografije, pjesma i glatki prijelazi
+Daljinski za TV
+Upravljajte televizorom i otvarajte YouTube, Netflix i drugo jednim dodirom
+Dodajte pjesme, radio ili poveznicu u nastavku
+Dodavanje pjesama…
+Datoteke
+MP3, M4A, WAV i više
+Glazbena medijateka iPhonea
+Pjesme koje ste kupili ili sinkronizirali
+Poveznica
+Adresa pjesme ili streama
+Dodaj glazbu
+Glazbene usluge na TV-u
+Otvara aplikaciju na Android TV-u ili Google TV-u pomoću daljinskog, a zatim tamo odaberite glazbu. U Spotifyju na iPhoneu možete dodirnuti i tipku uređaja za reprodukciju na televizoru. Pjesme iz Apple Musica zaštićuje Apple i druge ih aplikacije ne mogu poslati na televizor.
+Reproduciraj poveznicu
+https://…
+Odustani
+Zalijepite adresu pjesme (MP3, M4A) ili streama internetskog radija.
+Dopustite pristup Medijima i Apple Musicu u Postavke iPhonea → Screen Mirror.
+Pjesme zaštićene Apple Musicom: %lld. Ne mogu se poslati na televizor.
+Ovo ne izgleda kao poveznica.
+Otvaranje %@ na televizoru…
+Uključivanje
+Ulaz
+Način
+Tipke
+Dodirna ploča
+Natrag
+Početna
+Glas
+Premotaj unatrag
+Reprodukcija/pauza
+Premotaj naprijed
+Isključi zvuk
+Brojevi
+Izbornik
+Aplikacije
+Aplikacija se otvara samo ako je instalirana na televizoru.
+Povucite za pomicanje, dodirnite za odabir
+Brojevi kanala
+Pritisni tipku TV-a
+Pritišće tipku na daljinskom upravljaču televizora bez otvaranja aplikacije.
+Tipka
+Tipka TV-a
+Pojačaj
+Utišaj
+Otvorite daljinski za TV ili prenesite fotografije i videozapise jednim dodirom.
+Otvara daljinski za TV.
+TV reprodukcija/pauza
+Pauzira ili reproducira na televizoru.
+TV pojačaj
+Pojačava televizor.
+TV utišaj
+Utišava televizor.
+Glasnoća i pauza za televizor, izravno na početnom zaslonu.
+Pokušaj ponovno
+Nema pronađenih postaja.
+Postaje s radio-browser.info, besplatnog otvorenog imenika.
+Naziv postaje
+Nije moguće učitati postaje. Provjerite internetsku vezu.
+Favoriti
+Popularno
+Rezultati
+Favorit
+Ukloni
+Ukloni iz favorita
+Dodaj u favorite
+Ukloni iz oznaka
+Dodaj u oznake
+Promijeni fotografije
+Do 60 fotografija
+Fotografije (%lld)
+Bez pjesme dijaprojekcija se reproducira bez zvuka.
+Pjesma se ponavlja ako je kraća od dijaprojekcije.
+Stil
+Prijelaz
+Zumiranje
+Blijeđenje
+Klizanje
+Svaka fotografija
+Izrada dijaprojekcije…
+Izradi i reproduciraj na TV-u
+iPhone pretvara vaše fotografije i pjesmu u videozapis s glatkim prijelazima, a zatim ga televizor reproducira.
+Ova je pjesma zaštićena Apple Musicom i ne može se koristiti.
+Dijaprojekciju nije moguće izraditi. Pokušajte s manje fotografija.
+Otvori daljinski za TV
+Koristite daljinski za TV
+Uparite jednom, a zatim upravljajte televizorom
+Otvorite daljinski
+Dodirnite veliku karticu Daljinski za TV i odaberite televizor.
+Unesite kôd
+Prvi put televizor prikazuje kôd. Upišite ga na iPhoneu.
+Otvarajte aplikacije jednim dodirom
+Koristite tipke YouTube, Netflix i druge kako biste ih otvorili na televizoru.
+Prikazujte fotografije, videozapise, glazbu i dokumente na televizoru, a iPhone koristite kao daljinski. Besplatno, bez oglasa.
+Reprodukcija
+Televizor je prestao odgovarati.

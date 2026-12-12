@@ -1,0 +1,413 @@
+Parar
+Pausar
+Google Cast
+Smart TV (DLNA)
+A TV não está ligada.
+A TV não respondeu a tempo.
+A TV não conseguiu abrir o player (%@).
+A TV não conseguiu reproduzir isto (%@).
+Iniciar espelhamento de ecrã
+Abre o espelhamento para mostrar o ecrã na TV.
+Mostrar fotos na TV
+Iniciar porta-retratos
+Espelhar ecrã
+Fotos na TV
+Porta-retratos
+Parar transmissão
+Automático
+Claro
+Escuro
+O seu iPhone não está ligado ao Wi-Fi.
+A TV não conseguiu abrir a transmissão.
+Espelhamento de ecrã
+Ligue-se a uma TV primeiro.
+Vídeo
+Ecrã do iPhone
+De %@
+Convidado
+Enviar fotos para a TV
+O seu nome
+Escolher fotos
+Enviado! Elas vão aparecer na TV.
+A TV recusou o emparelhamento (%lld).
+A TV informou um erro.
+Não foi possível criar a chave de segurança do comando.
+Não foi possível alcançar a TV (%@).
+O código não está correto. Confira o ecrã da TV e tente de novo.
+Emparelhe o comando com a sua TV primeiro.
+Transmitir
+Guia
+Definições
+Pesquise ou digite um site
+Vídeos de sites
+Abra um site com vídeo e carregue em reproduzir. Quando o vídeo for encontrado, toque em “Reproduzir na TV”. Vídeos protegidos pelo site (por exemplo Netflix ou YouTube) não podem ser enviados.
+Nenhum vídeo ainda
+Reproduzir na TV
+Navegador
+Vídeos nesta página
+Microfone
+Mostrar dicas
+Permitir acesso à rede local
+O Screen Mirror precisa disso para encontrar TVs. Abra Definições e ative Rede Local.
+Abrir Definições
+A procurar TVs no seu Wi-Fi…
+TVs por perto
+O seu iPhone e a TV têm de estar na mesma rede Wi-Fi.
+Desligar
+TV não encontrada?
+Escolher TV
+OK
+Procurar de novo
+Documentos e apresentações
+Mostre ficheiros PDF, PowerPoint, Word, Excel e imagens na TV, página por página. Desenhe nos slides e use um apontador laser.
+Escolher ficheiro
+Documentos
+Não foi possível abrir este ficheiro.
+Próximo
+Mover
+Caneta
+Marcador
+Laser
+Cor
+Apagar desenho
+Comece aqui
+Transmita as suas conteúdos
+Ajuda
+Ligue-se à TV
+Espelhe o seu ecrã
+Fotos e apresentações
+Reproduzir vídeos
+Perguntas e respostas
+Leva 10 segundos
+O ecrã inteiro, com som
+Memórias no ecrã grande
+Com pausa e retrocesso
+Soluções rápidas que sempre ajudam
+Atraso, som, privacidade e mais
+Use o mesmo Wi-Fi
+Ligue o iPhone à mesma rede Wi-Fi da TV.
+Ligue a TV
+Smart TVs e Chromecast só são encontrados quando estão ligados.
+Toque no botão da TV
+No separador Transmitir, toque em “Ligar a uma TV” e escolha a sua TV na lista.
+Pronto!
+O sinal verde indica que está ligado. Na próxima vez o app liga sozinho.
+Ligar a uma TV
+Escolha a sua TV primeiro.
+Abra o Espelhamento de ecrã
+Toque no cartão grande Espelhamento de ecrã e depois em “Iniciar espelhamento”.
+Iniciar transmissão
+O iOS abre uma janela. Verifique se o Screen Mirror está selecionado e toque em “Iniciar transmissão”.
+Use qualquer app
+Em poucos segundos a TV mostra o seu ecrã. Abra qualquer app: ele é espelhado com som.
+Toque no indicador vermelho no topo do ecrã ou em “Parar espelhamento” no app.
+Abra Fotos
+No separador Transmitir, toque em Fotos e escolha imagens da sua biblioteca.
+Toque para mostrar
+Toque em qualquer foto para mostrá-la na TV.
+Apresentação
+Toque em Apresentação. Mude velocidade, ordem aleatória e repetição em Definições.
+Escolha um vídeo
+No separador Transmitir, toque em Vídeos e escolha um vídeo da biblioteca.
+Controle
+Pause, volte 10 segundos ou arraste o controlo deslizante para saltar para qualquer ponto.
+Volume
+Use o controlo de volume no app para mudar o volume da TV.
+Como usar o Screen Mirror
+Passos curtos e simples. Em menos de um minuto estará a ver no ecrã grande.
+Mesmo Wi-Fi
+Verifique se o iPhone e a TV usam a mesma rede Wi-Fi. Redes de convidados e alguns roteadores impedem que os aparelhos se vejam.
+Permita a rede local
+Abra Definições do iPhone → Screen Mirror e ative Rede Local.
+Reinicie a TV
+Desligue e ligue a TV. Tirá-la da tomada por 10 segundos ajuda ainda mais.
+Chromecast integrado
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL e Chromecast funcionam na hora. Em algumas TVs, abra uma vez o app Chromecast built-in.
+Samsung e LG
+Ative o partilhamento de multimédia da TV (DLNA / “Partilhar conteúdo” / “Gerenciador de ligação de dispositivos”) nos ajustes da TV.
+Desative a VPN
+Uma VPN no iPhone pode esconder a TV. Desative-a enquanto transmite.
+Puxe a lista de TVs para baixo para procurar de novo.
+Também visto na sua rede: %@
+Abrir Definições do iPhone
+O app é mesmo grátis?
+Sim. Sem assinaturas, sem compras e sem anúncios.
+Por que a TV fica alguns segundos atrasada?
+O espelhamento por Wi-Fi usa um vídeo ao vivo. Um atraso de 2–4 segundos é normal e não importa para fotos, vídeos e apresentações.
+Não sai som na TV
+Ative “Som dos apps” em Espelhamento de ecrã. Alguns apps (por exemplo, serviços de streaming) bloqueiam a gravação de ecrã e mostram ecrã preto ou ficam sem som.
+As pessoas vão ver minhas notificações?
+O iOS mostra as notificações na imagem espelhada. Ative Não incomodar ou um Foco antes de espelhar para escondê-las.
+Usa dados móveis?
+Não. Tudo passa diretamente pelo Wi-Fi da sua casa.
+Quais TVs são compatíveis?
+Android TV, Google TV e toda TV com Chromecast integrado (Xiaomi, Sony, Philips, TCL, Hisense e outras), dispositivos Chromecast e muitas TVs Samsung e LG via DLNA.
+Transmitir para a TV
+Fotos
+Imagens e apresentações
+Vídeos
+Da sua galeria
+PDF, slides, apontador laser
+Música
+Músicas com capa
+Para momentos especiais
+Modo festa
+Convidados enviam fotos por QR
+Controle
+Para Android TV e Google TV
+Relógio e clima na TV
+Screen Mirror
+Ligado
+A ligar a %@…
+Falha na ligação
+Ligado · Toque para trocar
+Só um momento
+Toque para tentar de novo
+A procurar no seu Wi-Fi…
+TVs encontradas por perto: %lld
+O seu ecrã está na TV
+Mostre o ecrã inteiro do iPhone na TV, com som
+Primeiro, escolha a sua TV
+Depois volte aqui e inicie o espelhamento.
+Escolher
+Iniciar espelhamento
+Parar espelhamento
+Na janela que abrir, toque em “Iniciar transmissão”. Para parar, toque no indicador vermelho no topo do ecrã ou volte aqui.
+Qualidade
+Econômica
+Equilibrada
+Alta
+Som dos apps
+Temporizador
+Esconder notificações da TV
+Ative Não incomodar na Central de controlo antes de espelhar, para que mensagens não apareçam no ecrã grande.
+A imagem na TV fica 2–4 segundos atrás do telemóvel. Isso é normal no espelhamento por Wi-Fi e ótimo para fotos, vídeos e apresentações.
+Pronto para espelhar
+Não ligado
+Toque em “Iniciar transmissão”
+A iniciar a transmissão…
+Espelhamento ativo
+Algo deu errado
+TV: %@
+Escolha uma TV para começar
+Escolha Screen Mirror na lista e inicie.
+A TV vai mostrar o seu ecrã em alguns segundos.
+Abra qualquer app. Tudo no seu ecrã aparece na TV.
+Desligado
+%lld min
+%lld h
+Nada a reproduzir
+Escolha músicas do app Ficheiros
+Adicionar músicas
+Músicas
+Adicione ficheiros MP3, M4A, WAV ou outros ficheiros de música do app Ficheiros. Músicas do Apple Music são protegidas e não podem ser enviadas.
+Agora na TV
+Volume da TV
+O seu iPhone no ecrã grande
+Espelhe o ecrã, mostre fotos e reproduza vídeos na TV. Grátis e sem anúncios.
+Mesmo Wi-Fi, só isso
+Mantenha o iPhone e a TV no mesmo Wi-Fi. Sem cabos, sem aparelhos extras.
+Funciona com a sua TV
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast e muitas TVs Samsung e LG.
+No próximo passo, o iOS vai pedir para encontrar aparelhos na sua rede. Toque em “Permitir” para o app ver a sua TV.
+Começar
+Continuar
+Pular
+Os convidados digitalizam este código com a câmara do telemóvel
+Eles têm de estar no mesmo Wi-Fi. As fotos enviadas aparecem na TV.
+Mostrar novas fotos automaticamente
+Encerrar festa
+Amigos enviam fotos do telemóvel para a sua TV. Sem precisar de app: basta digitalizar um código QR.
+Iniciar festa
+Prévia do que a TV mostra
+Escolher fotos
+Fotos: %lld
+Trocar foto a cada
+Relógio
+Clima
+Unidades
+O clima usa a sua localização aproximada uma vez. Ela nunca é guardada nem partilhada.
+Parar porta-retratos
+Mostrar fotos na TV
+Escolha fotos da biblioteca. Toque numa para mostrá-la ou inicie uma apresentação.
+%lld s
+Aleatório
+Repetir
+Foto %lld de %lld
+Emparelhado
+Toque para emparelhar
+A procurar Android TV e Google TV…
+Android TV e Google TV
+Funciona com Xiaomi, Sony, TCL, Philips, Hisense e Chromecast com Google TV. A TV tem de estar no mesmo Wi-Fi.
+Digite o código da TV
+Um código de 6 caracteres está a ser mostrado em %@.
+Código
+Emparelhar
+OK
+Tema
+Cor de destaque
+Aparência
+Retorno
+Vibração
+Sons
+Reduzir animações
+Lembrete de Não incomodar
+Econômica funciona melhor com Wi-Fi lento. Alta fica mais nítida em TVs grandes.
+Velocidade da apresentação
+Full HD
+Qualidade das fotos
+Compatibilidade máxima
+Converte os vídeos para um formato que toda TV reproduz. Demora um pouco mais para começar.
+Ligação
+Reconectar automaticamente
+Manter iPhone acordado
+Partilhar estatísticas anônimas
+Idioma e permissões
+Privacidade
+As estatísticas ajudam-nos a melhorar o app. Elas nunca incluem as suas fotos, vídeos ou ecrã.
+Sobre
+Avaliar o app
+Partilhar com amigos
+Como usar
+Mostrar ecrãs de boas-vindas
+Versão
+Redefinir todos os ajustes
+Grátis para sempre. Sem assinaturas, sem compras, sem anúncios.
+Redefinir todos os ajustes?
+Redefinir
+Escolha um vídeo para reproduzir na TV
+A preparar o vídeo…
+Escolher vídeo
+Escolher outro vídeo
+Se a TV mostrar ecrã preto ou ficar sem som, ative “Compatibilidade máxima” em Definições → Vídeos.
+Não foi possível iniciar a transmissão. Tente de novo.
+O temporizador encerrou o espelhamento de ecrã.
+Espelhamento de ecrã parado.
+Inicie o espelhamento ou transmita fotos e vídeos com um toque.
+Toque para começar
+Espelhar
+Abrir Espelhamento de ecrã.
+Para o que está a reproduzir na TV.
+A iniciar…
+A abrir…
+Digite o nome de um site ou cole um link
+No topo, digite o nome do site ou cole o link da página com o vídeo e toque em Ir. Carregue em reproduzir no vídeo na página. Quando o botão da TV ficar azul, toque em “Reproduzir na TV”. Vídeos protegidos pelo site (por exemplo Netflix ou YouTube) não podem ser enviados.
+Enviar relatório de problema
+Se algo não funcionar, envie este relatório ao desenvolvedor. Ele não contém fotos, vídeos nem dados pessoais.
+Não foi possível enviar. Verifique se está no mesmo Wi-Fi da TV e tente de novo.
+Emparelhar novamente
+a TV não respondeu
+A TV não respondeu. Verifique se ela está ligada e tente novamente.
+Favoritos e histórico
+Favoritos
+Abertos recentemente
+Toque na estrela para guardar um site. Sites guardados e recentes aparecem aqui.
+Nenhum favorito ainda. Toque na estrela ao lado do endereço para guardar um site.
+Os sites que abrir aparecerão aqui.
+Mostrar
+Histórico
+Limpar
+Redefinir zoom
+Lupa
+Músicas, Spotify, YouTube Music
+Rádio online
+Milhares de estações grátis
+PDF, slides, lupa
+Apresentação com música
+Fotos, uma música e transições suaves
+Comando da TV
+Controle a sua TV e abra YouTube, Netflix e mais com um toque
+Adicione músicas, rádio ou um link abaixo
+A adicionar músicas…
+Ficheiros
+MP3, M4A, WAV e mais
+Biblioteca de músicas do iPhone
+Músicas compradas ou sincronizadas
+Link
+Endereço de uma música ou transmissão
+Adicionar música
+Serviços de música na TV
+Abre o app na sua Android TV ou Google TV pelo comando; escolha a música lá. No Spotify do iPhone também pode tocar no botão de dispositivos para reproduzir na TV. Músicas do Apple Music são protegidas pela Apple e não podem ser enviadas à TV por outros apps.
+Reproduzir um link
+https://…
+Cancelar
+Cole o endereço de uma música (MP3, M4A) ou de uma rádio online.
+Permita o acesso a "Multimédia e Apple Music" em Definições do iPhone → Screen Mirror.
+%lld músicas são protegidas pelo Apple Music e não podem ser enviadas à TV.
+Isso não parece um link.
+A abrir %@ na TV…
+Liga/Desliga
+Entrada
+Modo
+Botões
+Touchpad
+Voltar
+Início
+Voz
+Retroceder
+Reproduzir/Pausar
+Avançar
+Mudo
+Números
+Menu
+Apps
+Um app só abre se estiver instalado na TV.
+Deslize para mover, toque para escolher
+Números dos canais
+Pressionar botão da TV
+Pressiona um botão do comando sem abrir o app.
+Botão
+Botão da TV
+Aumentar volume
+Diminuir volume
+Abra o comando ou transmita fotos e vídeos com um toque.
+Abre o comando da TV.
+TV: reproduzir/pausar
+Pausa ou reproduz na TV.
+TV: aumentar volume
+Aumenta o volume da TV.
+TV: diminuir volume
+Diminui o volume da TV.
+Volume e pausa da TV diretamente na ecrã principal.
+Tentar novamente
+Nenhuma estação encontrada.
+Estações do radio-browser.info, um diretório aberto e gratuito.
+Nome da estação
+Não foi possível carregar as estações. Verifique a internet.
+Favoritos
+Posaltares
+Resultados
+Favoritar
+Remover
+Remover dos favoritos
+Adicionar aos favoritos
+Remover dos favoritos
+Adicionar aos favoritos
+Trocar fotos
+Até 60 fotos
+Fotos (%lld)
+Sem música, a apresentação fica sem som.
+A música se repete se for mais curta que a apresentação.
+Estilo
+Transição
+Zoom
+Esmaecer
+Deslizar
+Cada foto
+A criar a apresentação…
+Criar e reproduzir na TV
+O iPhone transforma as suas fotos e música num vídeo com transições suaves, e a TV reprodu-lo.
+Esta música é protegida pelo Apple Music e não pode ser usada.
+Não foi possível criar a apresentação. Tente menos fotos.
+Abrir comando da TV
+Usar o comando da TV
+Emparelhe uma vez e controle a sua TV
+Abra o comando
+Toque no cartão grande «Comando da TV» e escolha a sua TV.
+Digite o código
+Na primeira vez a TV mostra um código. Digite-o no iPhone.
+Abra apps com um toque
+Os botões do YouTube, Netflix e outros abrem esses apps na TV.
+Mostre fotos, vídeos, músicas e documentos na TV e use o iPhone como comando. Grátis e sem anúncios.
+Reprodução
+A TV parou de responder.

@@ -1,0 +1,413 @@
+Lopeta
+Tauko
+Google Cast
+Älytelevisio (DLNA)
+Televisiota ei ole yhdistetty.
+Televisio ei vastannut ajoissa.
+Televisio ei voinut avata soitinta (%@).
+Televisio ei voinut toistaa tätä (%@).
+Aloita näytön peilaus
+Avaa näytön peilauksen, jotta voit näyttää näytön televisiossa.
+Näytä kuvat televisiossa
+Käynnistä valokuvakehys
+Peilaa näyttö
+Kuvat televisiossa
+Valokuvakehys
+Lopeta suoratoisto
+Automaattinen
+Vaalea
+Tumma
+iPhone ei ole yhteydessä Wi-Fiin.
+Televisio ei voinut avata striimiä.
+Näytön peilaus
+Yhdistä ensin televisioon.
+Video
+iPhonen näyttö
+Lähettäjä: %@
+Vieras
+Lähetä kuvia televisioon
+Nimesi
+Valitse kuvat
+Lähetetty! Ne näkyvät televisiossa.
+Televisio hylkäsi parin muodostuksen (%lld).
+Televisio ilmoitti virheestä.
+Kaukosäätimen suojausavainta ei voitu luoda.
+Televisioon ei saatu yhteyttä (%@).
+Koodi on väärä. Tarkista television näyttö ja yritä uudelleen.
+Muodosta ensin pari kaukosäätimen ja television välille.
+Suoratoisto
+Opas
+Asetukset
+Hae tai kirjoita sivusto
+Videot verkkosivuilta
+Avaa sivusto, jolla on video, ja paina toista. Kun video löytyy, napauta ”Toista televisiossa”. Sivuston suojaamia videoita (esimerkiksi Netflix tai YouTube) ei voi lähettää.
+Ei vielä videota
+Toista televisiossa
+Selain
+Videot tällä sivulla
+Mikrofoni
+Näytä vinkit
+Salli lähiverkon käyttö
+Screen Mirror tarvitsee sitä löytääkseen televisiot. Avaa Asetukset ja laita Lähiverkko päälle.
+Avaa Asetukset
+Etsitään televisioita Wi-Fi-verkostasi…
+Lähellä olevat televisiot
+iPhonen ja television on oltava samassa Wi-Fi-verkossa.
+Katkaise yhteys
+Etkö löydä televisiota?
+Valitse televisio
+Valmis
+Hae uudelleen
+Asiakirjat ja esitykset
+Näytä PDF-, PowerPoint-, Word- ja Excel-tiedostot sekä kuvat televisiossa sivu kerrallaan. Piirrä dioihin ja käytä laserosoitinta.
+Valitse tiedosto
+Asiakirjat
+Tiedostoa ei voitu avata.
+Seuraava
+Siirrä
+Kynä
+Korostuskynä
+Laser
+Väri
+Tyhjennä piirros
+Aloita tästä
+Suoratoista mediaa
+Ohje
+Yhdistä televisioon
+Peilaa näyttö
+Kuvat ja diaesitykset
+Toista videoita
+Kysymykset ja vastaukset
+Vie 10 sekuntia
+Koko näyttö äänen kanssa
+Näytä muistot isolla ruudulla
+Tauko ja kelaus taaksepäin
+Pikakorjaukset, jotka auttavat aina
+Viive, ääni, yksityisyys ja muuta
+Liity samaan Wi-Fiin
+Yhdistä iPhone samaan Wi-Fi-verkkoon kuin televisio.
+Laita televisio päälle
+Älytelevisiot ja Chromecast löytyvät vain, kun ne ovat päällä.
+Napauta televisiopainiketta
+Napauta Suoratoisto-välilehdellä ”Yhdistä televisioon” ja valitse televisio luettelosta.
+Valmista!
+Vihreä valintamerkki tarkoittaa, että olet yhteydessä. Ensi kerralla appi yhdistää itse.
+Yhdistä televisioon
+Valitse ensin televisio.
+Avaa Näytön peilaus
+Napauta isoa Näytön peilaus -korttia ja sitten ”Aloita peilaus”.
+Aloita lähetys
+iOS avaa ikkunan. Varmista, että Screen Mirror on valittuna, ja napauta ”Aloita lähetys”.
+Käytä mitä tahansa appia
+Muutamassa sekunnissa televisio näyttää näyttösi. Avaa mikä tahansa appi, se peilataan äänen kanssa.
+Napauta näytön yläreunan punaista ilmaisinta tai apin ”Lopeta peilaus”.
+Avaa Kuvat
+Napauta Suoratoisto-välilehdellä Kuvat ja valitse kuvia kirjastosta.
+Näytä napauttamalla
+Napauta mitä tahansa kuvaa näyttääksesi sen televisiossa.
+Diaesitys
+Napauta Diaesitys. Muuta nopeutta, sekoitusta ja toistoa Asetuksissa.
+Valitse video
+Napauta Suoratoisto-välilehdellä Videot ja valitse video kirjastosta.
+Ohjaa sitä
+Pysäytä, kelaa 10 sekuntia taaksepäin tai vedä liukusäädin mihin tahansa.
+Äänenvoimakkuus
+Muuta television äänenvoimakkuutta apin liukusäätimellä.
+Screen Mirrorin käyttö
+Lyhyet, yksinkertaiset vaiheet. Katsot isolta ruudulta alle minuutissa.
+Sama Wi-Fi
+Tarkista, että iPhone ja televisio käyttävät samaa Wi-Fi-verkkoa. Vierasverkot ja jotkin reitittimet estävät laitteita näkemästä toisiaan.
+Salli lähiverkko
+Avaa iPhonen Asetukset → Screen Mirror ja laita Lähiverkko päälle.
+Käynnistä televisio uudelleen
+Sammuta televisio ja käynnistä se uudelleen. Pistokkeen irrottaminen 10 sekunniksi auttaa vielä enemmän.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL ja Chromecast toimivat heti. Joissakin televisioissa avaa Chromecast built-in -appi kerran.
+Samsung ja LG
+Laita median jakaminen päälle (DLNA / ”Sisällön jakaminen” / ”Laiteyhteyksien hallinta”) television asetuksista.
+Laita VPN pois
+iPhonen VPN voi piilottaa television. Laita se pois suoratoiston ajaksi.
+Vedä televisioluetteloa alas hakeaksesi uudelleen.
+Näkyy myös verkossasi: %@
+Avaa iPhonen Asetukset
+Onko appi todella ilmainen?
+Kyllä. Ei tilauksia, ei ostoja eikä mainoksia.
+Miksi televisio on muutaman sekunnin jäljessä?
+Peilaus Wi-Fin kautta käyttää suoraa videostriimiä. 2–4 sekunnin viive on normaali eikä haittaa kuvia, videoita ja esityksiä.
+Televisiosta ei kuulu ääntä
+Laita ”Ääni apeista” päälle Näytön peilauksessa. Jotkin apit (esimerkiksi suoratoistopalvelut) estävät näytön tallennuksen, joten ne näyttävät mustaa tai toistavat ilman ääntä.
+Näkevätkö muut ilmoitukseni?
+iOS näyttää ilmoitukset peilatussa kuvassa. Laita Älä häiritse tai keskittyminen päälle ennen peilausta piilottaaksesi ne.
+Käyttääkö se mobiilidataa?
+Ei. Kaikki kulkee suoraan kotisi Wi-Fin kautta.
+Mitä televisioita tuetaan?
+Android TV, Google TV ja kaikki televisiot, joissa on sisäänrakennettu Chromecast (Xiaomi, Sony, Philips, TCL, Hisense ja muut), Chromecast-laitteet sekä monet Samsung- ja LG-televisiot DLNA:n kautta.
+Suoratoista televisioon
+Kuvat
+Kuvat ja diaesitykset
+Videot
+Galleriastasi
+PDF, diat, laserosoitin
+Musiikki
+Kappaleet kansikuvineen
+Erityisiin hetkiin
+Juhlatila
+Vieraat lähettävät kuvia QR-koodilla
+Kaukosäädin
+Android TV:lle ja Google TV:lle
+Kello ja sää televisiossa
+Screen Mirror
+Yhdistetty
+Yhdistetään: %@…
+Yhteys epäonnistui
+Yhdistetty · Vaihda napauttamalla
+Hetkinen
+Yritä uudelleen napauttamalla
+Haetaan Wi-Fistä…
+Lähellä olevia televisioita: %lld
+Näyttösi on televisiossa
+Näytä koko iPhonen näyttö televisiossa äänen kanssa
+Valitse ensin televisio
+Palaa sitten ja aloita peilaus.
+Valitse
+Aloita peilaus
+Lopeta peilaus
+Napauta avautuvassa ikkunassa ”Aloita lähetys”. Lopeta napauttamalla yläreunan punaista ilmaisinta tai palaa tänne.
+Laatu
+Säästö
+Tasapainoinen
+Korkea
+Ääni apeista
+Uniajastin
+Piilota ilmoitukset televisiolta
+Laita Älä häiritse päälle Ohjauskeskuksesta ennen peilausta, jotta viestit eivät ponnahda isolle ruudulle.
+Kuva televisiossa on 2–4 sekuntia puhelimen jäljessä. Se on normaalia Wi-Fi-peilauksessa ja sopii hyvin kuville, videoille ja esityksille.
+Valmis peilaamaan
+Ei yhdistetty
+Napauta ”Aloita lähetys”
+Käynnistetään striimiä…
+Peilaus on päällä
+Jokin meni pieleen
+TV: %@
+Valitse televisio aloittaaksesi
+Valitse luettelosta Screen Mirror ja aloita.
+Televisio näyttää näyttösi muutamassa sekunnissa.
+Avaa mikä tahansa appi. Kaikki näytölläsi näkyy televisiossa.
+Pois
+%lld min
+%lld h
+Mitään ei toisteta
+Valitse kappaleita Tiedostoista
+Lisää kappaleita
+Kappaleet
+Lisää MP3-, M4A-, WAV- tai muita musiikkitiedostoja Tiedostot-apista. Apple Musicin kappaleet on suojattu, eikä niitä voi lähettää.
+Nyt televisiossa
+Television äänenvoimakkuus
+iPhonesi isolla ruudulla
+Peilaa näyttö, näytä kuvia ja toista videoita televisiossa. Ilmainen, ei mainoksia.
+Sama Wi-Fi riittää
+Pidä iPhone ja televisio samassa Wi-Fissä. Ei kaapeleita, ei lisälaitteita.
+Toimii televisiosi kanssa
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast sekä monet Samsung- ja LG-televisiot.
+Seuraavassa vaiheessa iOS pyytää lupaa etsiä laitteita verkosta. Napauta ”Salli”, jotta appi näkee television.
+Aloitetaan
+Jatka
+Ohita
+Vieraat skannaavat tämän koodin puhelimen kameralla
+Heidän on oltava samassa Wi-Fissä. Heidän lähettämänsä kuvat näkyvät televisiossa.
+Näytä uudet kuvat automaattisesti
+Lopeta juhlat
+Ystävät lähettävät kuvia puhelimistaan televisioosi. Appia ei tarvita: he vain skannaavat QR-koodin.
+Aloita juhlat
+Esikatselu televisiosta
+Valitse kuvat
+Kuvia: %lld
+Vaihda kuva joka
+Kello
+Sää
+Yksiköt
+Sää käyttää likimääräistä sijaintiasi kerran. Sitä ei koskaan tallenneta eikä jaeta.
+Lopeta valokuvakehys
+Näytä kuvat televisiossa
+Valitse kuvia kirjastosta. Napauta yhtä näyttääksesi sen tai aloita diaesitys.
+%lld s
+Sekoita
+Toista uudelleen
+Kuva %lld/%lld
+Pari muodostettu
+Muodosta pari napauttamalla
+Etsitään Android TV:tä ja Google TV:tä…
+Android TV ja Google TV
+Toimii Xiaomin, Sonyn, TCL:n, Philipsin, Hisensen ja Chromecast with Google TV:n kanssa. Television on oltava samassa Wi-Fissä.
+Syötä television koodi
+6 merkin koodi näkyy nyt laitteessa %@.
+Koodi
+Muodosta pari
+OK
+Teema
+Korostusväri
+Ulkoasu
+Palaute
+Värinä
+Äänet
+Vähennä animaatioita
+Älä häiritse -muistutus
+Säästö toimii parhaiten hitaassa Wi-Fissä. Korkea näyttää terävämmältä isoissa televisioissa.
+Diaesityksen nopeus
+Full HD
+Kuvanlaatu
+Paras yhteensopivuus
+Muuntaa videot muotoon, jonka jokainen televisio osaa toistaa. Käynnistys kestää vähän kauemmin.
+Yhteys
+Yhdistä automaattisesti uudelleen
+Pidä iPhone hereillä
+Jaa nimettömiä tilastoja
+Kieli ja luvat
+Yksityisyys
+Tilastot auttavat parantamaan appia. Ne eivät koskaan sisällä kuviasi, videoitasi tai näyttöäsi.
+Tietoja
+Arvioi appi
+Jaa ystäville
+Käyttöohje
+Näytä tervetulonäkymät
+Versio
+Nollaa kaikki asetukset
+Ilmainen ikuisesti. Ei tilauksia, ei ostoja, ei mainoksia.
+Nollataanko kaikki asetukset?
+Nollaa
+Valitse video toistettavaksi televisiossa
+Valmistellaan videota…
+Valitse video
+Valitse toinen video
+Jos televisio näyttää mustaa tai ääntä ei kuulu, laita ”Paras yhteensopivuus” päälle kohdassa Asetukset → Videot.
+Striimiä ei voitu käynnistää. Yritä uudelleen.
+Uniajastin lopetti näytön peilauksen.
+Näytön peilaus lopetettiin.
+Aloita peilaus tai suoratoista kuvia ja videoita yhdellä napautuksella.
+Aloita napauttamalla
+Peilaa
+Avaa Näytön peilaus.
+Pysäyttää televisiossa toistettavan.
+Käynnistetään…
+Avataan…
+Kirjoita sivuston nimi tai liitä linkki
+Kirjoita ylös sivuston nimi tai liitä linkki videon sisältävälle sivulle ja napauta Siirry. Käynnistä video sivulla. Kun televisiopainike muuttuu siniseksi, napauta ”Toista televisiossa”. Sivuston suojaamia videoita (esimerkiksi Netflix tai YouTube) ei voi lähettää.
+Lähetä ongelmaraportti
+Jos jokin ei toimi, lähetä tämä raportti kehittäjälle. Se ei sisällä kuvia, videoita tai henkilötietoja.
+Lähetys epäonnistui. Varmista, että olet samassa Wi-Fissä kuin televisio, ja yritä uudelleen.
+Muodosta pari uudelleen
+televisio ei vastannut
+Televisio ei vastannut. Varmista, että se on päällä, ja yritä uudelleen.
+Kirjanmerkit ja historia
+Kirjanmerkit
+Viimeksi avatut
+Tallenna sivusto napauttamalla tähteä. Tallennetut ja viimeisimmät sivustot näkyvät tässä.
+Ei vielä kirjanmerkkejä. Tallenna sivusto napauttamalla osoitteen vieressä olevaa tähteä.
+Avaamasi sivustot näkyvät tässä.
+Näytä
+Historia
+Tyhjennä
+Nollaa zoomaus
+Suurennuslasi
+Kappaleet, Spotify, YouTube Music
+Nettiradio
+Tuhansia ilmaisia asemia
+PDF, diat, suurennuslasi
+Diaesitys musiikilla
+Kuvat, kappale ja pehmeät siirtymät
+Television kaukosäädin
+Ohjaa televisiota ja avaa YouTube, Netflix ja muut yhdellä napautuksella
+Lisää kappaleita, radiota tai linkki alta
+Lisätään kappaleita…
+Tiedostot
+MP3, M4A, WAV ja muut
+iPhonen musiikkikirjasto
+Ostamasi tai synkronoimasi kappaleet
+Linkki
+Kappaleen tai striimin osoite
+Lisää musiikkia
+Musiikkipalvelut televisiossa
+Avaa apin Android TV:ssä tai Google TV:ssä kaukosäätimellä, ja valitset musiikin siellä. iPhonen Spotifyssa voit myös napauttaa laitepainiketta toistaaksesi televisiossa. Apple Musicin kappaleet on Applen suojaamia, eivätkä muut apit voi lähettää niitä televisioon.
+Toista linkki
+https://…
+Kumoa
+Liitä kappaleen (MP3, M4A) tai nettiradiostriimin osoite.
+Salli Media ja Apple Music -käyttö kohdassa iPhonen Asetukset → Screen Mirror.
+Apple Musicin suojaamia kappaleita: %lld. Niitä ei voi lähettää televisioon.
+Tämä ei näytä linkiltä.
+Avataan %@ televisiossa…
+Virta
+Tulo
+Tila
+Painikkeet
+Kosketuslevy
+Takaisin
+Koti
+Ääni
+Kelaa taaksepäin
+Toista/tauko
+Kelaa eteenpäin
+Mykistä
+Numerot
+Valikko
+Apit
+Appi avautuu vain, jos se on asennettu televisioon.
+Liikuta pyyhkäisemällä, valitse napauttamalla
+Kanavanumerot
+Paina television painiketta
+Painaa television kaukosäätimen painiketta avaamatta appia.
+Painike
+Television painike
+Äänenvoimakkuus ylös
+Äänenvoimakkuus alas
+Avaa television kaukosäädin tai suoratoista kuvia ja videoita yhdellä napautuksella.
+Avaa television kaukosäätimen.
+TV toista/tauko
+Pysäyttää tai toistaa televisiossa.
+TV äänenvoimakkuus ylös
+Lisää television äänenvoimakkuutta.
+TV äänenvoimakkuus alas
+Vähentää television äänenvoimakkuutta.
+Television äänenvoimakkuus ja tauko suoraan Koti-valikossa.
+Yritä uudelleen
+Asemia ei löytynyt.
+Asemat palvelusta radio-browser.info, ilmainen avoin hakemisto.
+Aseman nimi
+Asemia ei voitu ladata. Tarkista internetyhteys.
+Suosikit
+Suositut
+Tulokset
+Suosikki
+Poista
+Poista suosikeista
+Lisää suosikkeihin
+Poista kirjanmerkeistä
+Lisää kirjanmerkkeihin
+Vaihda kuvat
+Enintään 60 kuvaa
+Kuvat (%lld)
+Ilman kappaletta diaesitys toistetaan äänettä.
+Kappale toistetaan uudelleen, jos se on diaesitystä lyhyempi.
+Tyyli
+Siirtymä
+Zoomaus
+Häivytys
+Liuku
+Jokainen kuva
+Luodaan diaesitystä…
+Luo ja toista televisiossa
+iPhone tekee kuvistasi ja kappaleestasi videon pehmeillä siirtymillä, ja sitten televisio toistaa sen.
+Tämä kappale on Apple Musicin suojaama eikä sitä voi käyttää.
+Diaesitystä ei voitu luoda. Kokeile vähemmillä kuvilla.
+Avaa television kaukosäädin
+Käytä television kaukosäädintä
+Muodosta pari kerran ja ohjaa sitten televisiota
+Avaa kaukosäädin
+Napauta isoa Television kaukosäädin -korttia ja valitse televisiosi.
+Syötä koodi
+Ensimmäisellä kerralla televisio näyttää koodin. Kirjoita se iPhoneen.
+Avaa apit yhdellä napautuksella
+Avaa YouTube, Netflix ja muut televisioon niiden painikkeilla.
+Näytä kuvia, videoita, musiikkia ja asiakirjoja televisiossa ja käytä iPhonea kaukosäätimenä. Ilmainen, ei mainoksia.
+Toisto
+Televisio lakkasi vastaamasta.

@@ -1,0 +1,413 @@
+Zastaviť
+Pozastaviť
+Google Cast
+Smart TV (DLNA)
+Televízor nie je pripojený.
+Televízor neodpovedal včas.
+Televízor nemohol otvoriť prehrávač (%@).
+Televízor to nemohol prehrať (%@).
+Spustiť zrkadlenie obrazovky
+Otvorí zrkadlenie, aby ste mohli ukázať obrazovku na televízore.
+Zobraziť fotky na TV
+Spustiť fotorámik
+Zrkadliť obrazovku
+Fotky na TV
+Fotorámik
+Zastaviť prenos
+Automaticky
+Svetlý
+Tmavý
+iPhone nie je pripojený k Wi-Fi.
+Televízor nemohol otvoriť stream.
+Zrkadlenie obrazovky
+Najprv sa pripojte k televízoru.
+Video
+Obrazovka iPhonu
+Od: %@
+Hosť
+Poslať fotky na televízor
+Vaše meno
+Vybrať fotky
+Odoslané! Zobrazia sa na televízore.
+Televízor odmietol spárovanie (%lld).
+Televízor nahlásil chybu.
+Nepodarilo sa vytvoriť bezpečnostný kľúč pre ovládač.
+Nepodarilo sa spojiť s televízorom (%@).
+Kód nie je správny. Skontrolujte obrazovku televízora a skúste to znova.
+Najprv spárujte ovládač s televízorom.
+Prenos
+Návod
+Nastavenia
+Hľadať alebo zadať web
+Videá z webov
+Otvorte web s videom a spustite ho. Keď sa video nájde, ťuknite na „Prehrať na TV“. Videá chránené webom (napríklad Netflix alebo YouTube) nie je možné odoslať.
+Zatiaľ žiadne video
+Prehrať na TV
+Prehliadač
+Videá na tejto stránke
+Mikrofón
+Zobrazovať tipy
+Povoľte prístup k miestnej sieti
+Screen Mirror ho potrebuje na hľadanie televízorov. Otvorte Nastavenia a zapnite Miestnu sieť.
+Otvoriť Nastavenia
+Hľadáme televízory vo vašej Wi-Fi…
+Televízory nablízku
+iPhone a televízor musia byť v rovnakej sieti Wi-Fi.
+Odpojiť
+Televízor sa nenašiel?
+Vybrať televízor
+Hotovo
+Hľadať znova
+Dokumenty a prezentácie
+Zobrazte na televízore súbory PDF, PowerPoint, Word, Excel a obrázky stranu po strane. Kreslite do snímok a používajte laserové ukazovadlo.
+Vybrať súbor
+Dokumenty
+Tento súbor sa nepodarilo otvoriť.
+Ďalej
+Posun
+Pero
+Zvýrazňovač
+Laser
+Farba
+Vymazať kresbu
+Začnite tu
+Prenášajte médiá
+Pomoc
+Pripojte sa k televízoru
+Zrkadlite obrazovku
+Fotky a prezentácie
+Prehrávajte videá
+Otázky a odpovede
+Trvá 10 sekúnd
+Celá obrazovka so zvukom
+Ukážte spomienky na veľkej obrazovke
+S pauzou a pretáčaním
+Rýchle riešenia, ktoré vždy pomôžu
+Oneskorenie, zvuk, súkromie a ďalšie
+Pripojte sa k rovnakej Wi-Fi
+Pripojte iPhone k rovnakej sieti Wi-Fi ako televízor.
+Zapnite televízor
+Smart TV a Chromecast sa nájdu, iba keď sú zapnuté.
+Ťuknite na tlačidlo TV
+Na karte Prenos ťuknite na „Pripojiť k televízoru“ a vyberte televízor zo zoznamu.
+Hotovo!
+Zelená fajka znamená, že ste pripojení. Nabudúce sa aplikácia pripojí sama.
+Pripojiť k televízoru
+Najprv vyberte televízor.
+Otvorte Zrkadlenie obrazovky
+Ťuknite na veľkú kartu Zrkadlenie obrazovky a potom na „Spustiť zrkadlenie“.
+Spustiť vysielanie
+iOS otvorí okno. Uistite sa, že je vybraný Screen Mirror, a ťuknite na „Spustiť vysielanie“.
+Použite ľubovoľnú aplikáciu
+O pár sekúnd televízor ukáže vašu obrazovku. Otvorte ľubovoľnú aplikáciu, zrkadlí sa aj so zvukom.
+Ťuknite na červený indikátor hore na obrazovke alebo na „Zastaviť zrkadlenie“ v aplikácii.
+Otvorte Fotky
+Na karte Prenos ťuknite na Fotky a vyberte snímky z knižnice.
+Ťuknutím zobrazíte
+Ťuknite na ľubovoľnú fotku a zobrazí sa na televízore.
+Prezentácia
+Ťuknite na Prezentácia. Rýchlosť, náhodné poradie a opakovanie zmeníte v Nastaveniach.
+Vyberte video
+Na karte Prenos ťuknite na Videá a vyberte video z knižnice.
+Ovládajte ho
+Pozastavte, pretočte 10 sekúnd späť alebo potiahnite posúvač kamkoľvek.
+Hlasitosť
+Hlasitosť televízora meňte posúvačom v aplikácii.
+Ako používať Screen Mirror
+Krátke jednoduché kroky. O necelú minútu budete pozerať na veľkej obrazovke.
+Rovnaká Wi-Fi
+Skontrolujte, či iPhone a televízor používajú rovnakú sieť Wi-Fi. Siete pre hostí a niektoré routery bránia zariadeniam, aby sa navzájom videli.
+Povoľte miestnu sieť
+Otvorte Nastavenia iPhonu → Screen Mirror a zapnite Miestnu sieť.
+Reštartujte televízor
+Vypnite televízor a znova ho zapnite. Ešte viac pomôže odpojiť ho na 10 sekúnd zo zásuvky.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL a Chromecast fungujú hneď. Na niektorých televízoroch raz otvorte aplikáciu Chromecast built-in.
+Samsung a LG
+V nastaveniach televízora zapnite zdieľanie médií (DLNA / „Zdieľanie obsahu“ / „Správca pripojenia zariadení“).
+Vypnite VPN
+VPN na iPhone môže televízor skryť. Počas prenosu ju vypnite.
+Potiahnite zoznam televízorov nadol a hľadajte znova.
+Vo vašej sieti je aj: %@
+Otvoriť Nastavenia iPhonu
+Je aplikácia naozaj zadarmo?
+Áno. Žiadne predplatné, nákupy ani reklamy.
+Prečo je televízor o pár sekúnd pozadu?
+Zrkadlenie cez Wi-Fi používa živý videostream. Oneskorenie 2–4 sekundy je normálne a pri fotkách, videách a prezentáciách nevadí.
+Televízor nehrá zvuk
+V Zrkadlení obrazovky zapnite „Zvuk z aplikácií“. Niektoré aplikácie (napríklad streamovacie služby) blokujú záznam obrazovky, takže ukazujú čiernu alebo hrajú bez zvuku.
+Uvidia ľudia moje upozornenia?
+iOS zobrazuje upozornenia aj v zrkadlenom obraze. Pred zrkadlením zapnite Nerušiť alebo režim sústredenia.
+Spotrebúva mobilné dáta?
+Nie. Všetko ide priamo cez domácu Wi-Fi.
+Ktoré televízory sú podporované?
+Android TV, Google TV a všetky televízory so vstavaným Chromecastom (Xiaomi, Sony, Philips, TCL, Hisense a ďalšie), Chromecast adaptéry a mnoho televízorov Samsung a LG cez DLNA.
+Na televízor
+Fotky
+Snímky a prezentácie
+Videá
+Z vašej galérie
+PDF, snímky, laserové ukazovadlo
+Hudba
+Skladby s obalom
+Na výnimočné chvíle
+Režim večierka
+Hostia posielajú fotky cez QR
+Ovládač
+Pre Android TV a Google TV
+Hodiny a počasie na TV
+Screen Mirror
+Pripojené
+Pripája sa k %@…
+Pripojenie zlyhalo
+Pripojené · Ťuknutím zmeníte
+Moment
+Ťuknutím skúsite znova
+Hľadáme vo vašej Wi-Fi…
+Nájdené televízory: %lld
+Vaša obrazovka je na televízore
+Ukážte celú obrazovku iPhonu na televízore so zvukom
+Najprv vyberte televízor
+Potom sa vráťte a spustite zrkadlenie.
+Vybrať
+Spustiť zrkadlenie
+Zastaviť zrkadlenie
+V okne, ktoré sa otvorí, ťuknite na „Spustiť vysielanie“. Zastavíte ho ťuknutím na červený indikátor hore alebo návratom sem.
+Kvalita
+Úsporná
+Vyvážená
+Vysoká
+Zvuk z aplikácií
+Časovač vypnutia
+Skryť upozornenia pred televízorom
+Pred zrkadlením zapnite Nerušiť v Ovládacom centre, aby sa správy nezobrazovali na veľkej obrazovke.
+Obraz na televízore je 2–4 sekundy za telefónom. Pri zrkadlení cez Wi-Fi je to normálne a skvele sa to hodí na fotky, videá a prezentácie.
+Pripravené na zrkadlenie
+Nepripojené
+Ťuknite na „Spustiť vysielanie“
+Spúšťa sa stream…
+Zrkadlenie je zapnuté
+Niečo sa pokazilo
+TV: %@
+Vyberte televízor a začnite
+Vyberte v zozname Screen Mirror a spustite.
+Televízor o pár sekúnd ukáže vašu obrazovku.
+Otvorte ľubovoľnú aplikáciu. Všetko na obrazovke sa ukáže na televízore.
+Vyp.
+%lld min
+%lld h
+Nič nehrá
+Vyberte skladby zo Súborov
+Pridať skladby
+Skladby
+Pridajte MP3, M4A, WAV alebo iné hudobné súbory z aplikácie Súbory. Skladby z Apple Music sú chránené a nie je možné ich odoslať.
+Teraz na TV
+Hlasitosť TV
+Váš iPhone na veľkej obrazovke
+Zrkadlite obrazovku, ukazujte fotky a prehrávajte videá na televízore. Zadarmo a bez reklám.
+Rovnaká Wi-Fi a hotovo
+Majte iPhone a televízor v rovnakej Wi-Fi. Žiadne káble ani krabičky navyše.
+Funguje s vaším televízorom
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast a mnoho televízorov Samsung a LG.
+V ďalšom kroku iOS požiada o hľadanie zariadení v sieti. Ťuknite na „Povoliť“, aby aplikácia videla televízor.
+Začať
+Pokračovať
+Preskočiť
+Hostia naskenujú tento kód fotoaparátom telefónu
+Musia byť v rovnakej Wi-Fi. Fotky, ktoré pošlú, sa zobrazia na televízore.
+Zobrazovať nové fotky automaticky
+Ukončiť večierok
+Priatelia posielajú fotky zo svojich telefónov na váš televízor. Nepotrebujú aplikáciu, stačí naskenovať QR kód.
+Spustiť večierok
+Náhľad toho, čo ukazuje televízor
+Vybrať fotky
+Fotky: %lld
+Meniť fotku každých
+Hodiny
+Počasie
+Jednotky
+Počasie raz použije vašu približnú polohu. Nikdy sa neukladá ani nezdieľa.
+Zastaviť fotorámik
+Zobraziť fotky na TV
+Vyberte fotky z knižnice. Ťuknutím jednu zobrazíte, alebo spustite prezentáciu.
+%lld s
+Náhodne
+Opakovať
+Fotka %lld z %lld
+Spárované
+Ťuknutím spárujete
+Hľadáme Android TV a Google TV…
+Android TV a Google TV
+Funguje s Xiaomi, Sony, TCL, Philips, Hisense a Chromecastom s Google TV. Televízor musí byť v rovnakej Wi-Fi.
+Zadajte kód z televízora
+Na %@ sa teraz zobrazuje šesťmiestny kód.
+Kód
+Spárovať
+OK
+Motív
+Farba zvýraznenia
+Vzhľad
+Odozva
+Vibrácie
+Zvuky
+Obmedziť animácie
+Pripomienka Nerušiť
+Úsporná funguje najlepšie na pomalej Wi-Fi. Vysoká vyzerá ostrejšie na veľkých televízoroch.
+Rýchlosť prezentácie
+Full HD
+Kvalita fotiek
+Maximálna kompatibilita
+Prevedie videá do formátu, ktorý prehrá každý televízor. Spustenie trvá o niečo dlhšie.
+Pripojenie
+Automaticky znova pripojiť
+Nenechať iPhone uspať
+Zdieľať anonymné štatistiky
+Jazyk a povolenia
+Súkromie
+Štatistiky nám pomáhajú vylepšovať aplikáciu. Nikdy neobsahujú vaše fotky, videá ani obrazovku.
+O aplikácii
+Ohodnotiť aplikáciu
+Zdieľať s priateľmi
+Ako používať
+Zobraziť uvítacie obrazovky
+Verzia
+Obnoviť všetky nastavenia
+Navždy zadarmo. Žiadne predplatné, nákupy ani reklamy.
+Obnoviť všetky nastavenia?
+Obnoviť
+Vyberte video, ktoré sa prehrá na televízore
+Pripravuje sa video…
+Vybrať video
+Vybrať iné video
+Ak televízor ukazuje čierny obraz alebo nehrá zvuk, zapnite „Maximálna kompatibilita“ v Nastavenia → Videá.
+Stream sa nepodarilo spustiť. Skúste to znova.
+Časovač vypnutia ukončil zrkadlenie obrazovky.
+Zrkadlenie obrazovky bolo zastavené.
+Spustite zrkadlenie alebo preneste fotky a videá jedným ťuknutím.
+Ťuknutím spustíte
+Zrkadliť
+Otvoriť Zrkadlenie obrazovky.
+Zastaví, čo hrá na televízore.
+Spúšťa sa…
+Otvára sa…
+Napíšte názov webu alebo vložte odkaz
+Napíšte hore názov webu alebo vložte odkaz na stránku s videom a ťuknite na Prejsť. Spustite video na stránke. Keď tlačidlo TV zmodrie, ťuknite na „Prehrať na TV“. Videá chránené webom (napríklad Netflix alebo YouTube) nie je možné odoslať.
+Odoslať hlásenie o probléme
+Ak niečo nefunguje, pošlite toto hlásenie vývojárovi. Neobsahuje žiadne fotky, videá ani osobné údaje.
+Odoslanie zlyhalo. Uistite sa, že ste v rovnakej Wi-Fi ako televízor, a skúste to znova.
+Znova spárovať
+televízor neodpovedal
+Televízor neodpovedal. Uistite sa, že je zapnutý, a skúste to znova.
+Záložky a história
+Záložky
+Nedávno otvorené
+Ťuknutím na hviezdičku web uložíte. Uložené a nedávne weby sa zobrazia tu.
+Zatiaľ žiadne záložky. Ťuknutím na hviezdičku vedľa adresy web uložíte.
+Weby, ktoré otvoríte, sa zobrazia tu.
+Zobraziť
+História
+Vymazať
+Obnoviť priblíženie
+Lupa
+Skladby, Spotify, YouTube Music
+Internetové rádio
+Tisíce staníc zadarmo
+PDF, snímky, lupa
+Prezentácia s hudbou
+Fotky, skladba a plynulé prechody
+Ovládač TV
+Ovládajte televízor a otvárajte YouTube, Netflix a ďalšie jedným ťuknutím
+Nižšie pridajte skladby, rádio alebo odkaz
+Pridávajú sa skladby…
+Súbory
+MP3, M4A, WAV a ďalšie
+Hudobná knižnica iPhonu
+Kúpené alebo synchronizované skladby
+Odkaz
+Adresa skladby alebo streamu
+Pridať hudbu
+Hudobné služby na TV
+Otvorí aplikáciu na Android TV alebo Google TV pomocou ovládača, potom tam vyberte hudbu. V Spotify na iPhone môžete tiež ťuknúť na tlačidlo zariadení a prehrávať na televízore. Skladby z Apple Music chráni Apple a iné aplikácie ich na televízor poslať nemôžu.
+Prehrať odkaz
+https://…
+Zrušiť
+Vložte adresu skladby (MP3, M4A) alebo streamu internetového rádia.
+Povoľte prístup k Médiám a Apple Music v Nastaveniach iPhonu → Screen Mirror.
+Skladby chránené Apple Music: %lld. Nie je možné ich poslať na televízor.
+Toto nevyzerá ako odkaz.
+Otvára sa %@ na televízore…
+Napájanie
+Vstup
+Režim
+Tlačidlá
+Touchpad
+Späť
+Domov
+Hlas
+Pretočiť späť
+Prehrať/pozastaviť
+Pretočiť dopredu
+Stlmiť
+Čísla
+Menu
+Aplikácie
+Aplikácia sa otvorí, iba ak je nainštalovaná v televízore.
+Ťahajte na pohyb, ťuknite na výber
+Čísla kanálov
+Stlačiť tlačidlo TV
+Stlačí tlačidlo ovládača televízora bez otvorenia aplikácie.
+Tlačidlo
+Tlačidlo TV
+Zosilniť
+Zoslabiť
+Otvorte ovládač TV alebo preneste fotky a videá jedným ťuknutím.
+Otvorí ovládač televízora.
+TV prehrať/pozastaviť
+Pozastaví alebo spustí prehrávanie na televízore.
+TV zosilniť
+Zosilní televízor.
+TV zoslabiť
+Zoslabí televízor.
+Hlasitosť a pauza pre televízor priamo na ploche.
+Skúsiť znova
+Nenašli sa žiadne stanice.
+Stanice z radio-browser.info, bezplatného otvoreného katalógu.
+Názov stanice
+Stanice sa nepodarilo načítať. Skontrolujte pripojenie k internetu.
+Obľúbené
+Populárne
+Výsledky
+Obľúbená
+Odstrániť
+Odstrániť z obľúbených
+Pridať do obľúbených
+Odstrániť zo záložiek
+Pridať do záložiek
+Zmeniť fotky
+Až 60 fotiek
+Fotky (%lld)
+Bez skladby sa prezentácia prehrá potichu.
+Skladba sa opakuje, ak je kratšia ako prezentácia.
+Štýl
+Prechod
+Priblíženie
+Prelínanie
+Posun
+Každá fotka
+Vytvára sa prezentácia…
+Vytvoriť a prehrať na TV
+iPhone urobí z vašich fotiek a skladby video s plynulými prechodmi a televízor ho potom prehrá.
+Táto skladba je chránená Apple Music a nie je možné ju použiť.
+Prezentáciu sa nepodarilo vytvoriť. Skúste menej fotiek.
+Otvoriť ovládač TV
+Používajte ovládač TV
+Raz spárujte a potom ovládajte televízor
+Otvorte ovládač
+Ťuknite na veľkú kartu Ovládač TV a vyberte televízor.
+Zadajte kód
+Prvýkrát televízor ukáže kód. Napíšte ho na iPhone.
+Otvárajte aplikácie jedným ťuknutím
+Tlačidlá YouTube, Netflix a ďalšie ich otvoria na televízore.
+Zobrazujte fotky, videá, hudbu a dokumenty na televízore a používajte iPhone ako ovládač. Zadarmo a bez reklám.
+Prehrávanie
+Televízor prestal odpovedať.

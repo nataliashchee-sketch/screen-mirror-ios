@@ -62,7 +62,7 @@ targets:
         CFBundleDisplayName: Screen Mirror
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        CFBundleLocalizations: [en, uk, de, fr, es, it, pt-BR, pl, tr, ja, ko, zh-Hans, ru, nl, sv, da, cs, ro, hu, vi, id, th]
+        CFBundleLocalizations: [en, uk, de, fr, es, it, pt-BR, pl, tr, ja, ko, zh-Hans, ru, nl, sv, da, cs, ro, hu, vi, id, th, ar, he, zh-Hant, el, fi, nb, sk, hr, ca, hi, ms, pt-PT]
         NSSupportsLiveActivities: true
         UIBackgroundModes: [audio]
         CFBundleURLTypes:
