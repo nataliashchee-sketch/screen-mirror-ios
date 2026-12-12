@@ -1,0 +1,413 @@
+Dừng
+Tạm dừng
+Google Cast
+Smart TV (DLNA)
+TV chưa được kết nối.
+TV không trả lời kịp.
+TV không mở được trình phát (%@).
+TV không phát được nội dung này (%@).
+Bắt đầu phản chiếu màn hình
+Mở phản chiếu màn hình để hiển thị màn hình lên TV.
+Chiếu ảnh lên TV
+Bắt đầu khung ảnh
+Phản chiếu màn hình
+Ảnh trên TV
+Khung ảnh
+Dừng truyền
+Tự động
+Sáng
+Tối
+iPhone chưa kết nối Wi-Fi.
+TV không mở được luồng phát.
+Phản chiếu màn hình
+Hãy kết nối với TV trước.
+Video
+Màn hình iPhone
+Từ %@
+Khách
+Gửi ảnh lên TV
+Tên của bạn
+Chọn ảnh
+Đã gửi! Ảnh sẽ hiện trên TV.
+TV từ chối ghép nối (%lld).
+TV báo lỗi.
+Không tạo được khóa bảo mật cho điều khiển.
+Không kết nối được với TV (%@).
+Mã không đúng. Kiểm tra màn hình TV và thử lại.
+Hãy ghép nối điều khiển với TV trước.
+Truyền
+Hướng dẫn
+Cài đặt
+Tìm kiếm hoặc nhập trang web
+Video từ trang web
+Mở trang web có video và nhấn phát. Khi tìm thấy video, chạm “Phát trên TV”. Video được trang web bảo vệ (ví dụ Netflix hoặc YouTube) không thể gửi được.
+Chưa có video
+Phát trên TV
+Trình duyệt
+Video trên trang này
+Micrô
+Hiện mẹo
+Cho phép truy cập mạng cục bộ
+Screen Mirror cần quyền này để tìm TV. Mở Cài đặt và bật Mạng cục bộ.
+Mở Cài đặt
+Đang tìm TV trong mạng Wi-Fi…
+TV ở gần
+iPhone và TV phải dùng cùng một mạng Wi-Fi.
+Ngắt kết nối
+Không thấy TV?
+Chọn TV
+Xong
+Tìm lại
+Tài liệu và bài thuyết trình
+Hiển thị tệp PDF, PowerPoint, Word, Excel và hình ảnh lên TV từng trang. Vẽ lên trang chiếu và dùng bút laser.
+Chọn tệp
+Tài liệu
+Không mở được tệp này.
+Tiếp
+Di chuyển
+Bút
+Bút đánh dấu
+Laser
+Màu
+Xóa hình vẽ
+Bắt đầu tại đây
+Truyền nội dung của bạn
+Trợ giúp
+Kết nối với TV
+Phản chiếu màn hình
+Ảnh và trình chiếu
+Phát video
+Hỏi và đáp
+Chỉ mất 10 giây
+Toàn màn hình, có âm thanh
+Chiếu kỷ niệm lên màn hình lớn
+Có tạm dừng và tua lại
+Cách khắc phục nhanh luôn hiệu quả
+Độ trễ, âm thanh, quyền riêng tư và hơn thế
+Dùng cùng Wi-Fi
+Kết nối iPhone với cùng mạng Wi-Fi với TV.
+Bật TV
+Smart TV và Chromecast chỉ được tìm thấy khi đang bật.
+Chạm nút TV
+Ở tab Truyền, chạm “Kết nối với TV” và chọn TV trong danh sách.
+Xong!
+Dấu tích xanh nghĩa là đã kết nối. Lần sau ứng dụng tự kết nối.
+Kết nối với TV
+Hãy chọn TV trước.
+Mở Phản chiếu màn hình
+Chạm thẻ lớn Phản chiếu màn hình, rồi “Bắt đầu phản chiếu”.
+Bắt đầu phát sóng
+iOS mở một cửa sổ. Đảm bảo Screen Mirror được chọn và chạm “Bắt đầu phát sóng”.
+Dùng ứng dụng bất kỳ
+Vài giây sau TV hiện màn hình của bạn. Mở ứng dụng bất kỳ, nó được phản chiếu kèm âm thanh.
+Chạm chỉ báo màu đỏ ở đầu màn hình hoặc “Dừng phản chiếu” trong ứng dụng.
+Mở Ảnh
+Ở tab Truyền, chạm Ảnh và chọn ảnh từ thư viện.
+Chạm để hiển thị
+Chạm vào ảnh bất kỳ để hiển thị trên TV.
+Trình chiếu
+Chạm Trình chiếu. Đổi tốc độ, trộn và lặp lại trong Cài đặt.
+Chọn video
+Ở tab Truyền, chạm Video và chọn video từ thư viện.
+Điều khiển
+Tạm dừng, tua lại 10 giây hoặc kéo thanh trượt đến bất kỳ đâu.
+Âm lượng
+Dùng thanh âm lượng trong ứng dụng để đổi âm lượng TV.
+Cách dùng Screen Mirror
+Các bước ngắn, đơn giản. Chưa đến một phút bạn đã xem trên màn hình lớn.
+Cùng Wi-Fi
+Kiểm tra iPhone và TV dùng cùng một mạng Wi-Fi. Mạng khách và một số router chặn các thiết bị nhìn thấy nhau.
+Cho phép mạng cục bộ
+Mở Cài đặt iPhone → Screen Mirror và bật Mạng cục bộ.
+Khởi động lại TV
+Tắt TV rồi bật lại. Rút điện 10 giây còn hiệu quả hơn.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL và Chromecast dùng được ngay. Trên một số TV, hãy mở ứng dụng Chromecast built-in một lần.
+Samsung và LG
+Bật chia sẻ phương tiện (DLNA / “Chia sẻ nội dung” / “Quản lý kết nối thiết bị”) trong cài đặt TV.
+Tắt VPN
+VPN trên iPhone có thể làm ẩn TV. Hãy tắt khi truyền.
+Kéo danh sách TV xuống để tìm lại.
+Cũng thấy trong mạng của bạn: %@
+Mở Cài đặt iPhone
+Ứng dụng thật sự miễn phí?
+Đúng vậy. Không gói đăng ký, không mua hàng và không quảng cáo.
+Tại sao TV chậm vài giây?
+Phản chiếu qua Wi-Fi dùng luồng video trực tiếp. Trễ 2–4 giây là bình thường và không ảnh hưởng đến ảnh, video và bài thuyết trình.
+TV không có tiếng
+Bật “Âm thanh từ ứng dụng” trong Phản chiếu màn hình. Một số ứng dụng (ví dụ dịch vụ xem phim) chặn ghi màn hình nên hiện màn hình đen hoặc phát không có tiếng.
+Người khác có thấy thông báo của tôi?
+iOS hiện thông báo trong hình phản chiếu. Bật Không làm phiền hoặc Tập trung trước khi phản chiếu để ẩn chúng.
+Có dùng dữ liệu di động không?
+Không. Mọi thứ đi trực tiếp qua Wi-Fi nhà bạn.
+Hỗ trợ những TV nào?
+Android TV, Google TV và mọi TV có Chromecast tích hợp (Xiaomi, Sony, Philips, TCL, Hisense và nhiều hãng khác), thiết bị Chromecast và nhiều TV Samsung, LG qua DLNA.
+Truyền lên TV
+Ảnh
+Ảnh và trình chiếu
+Video
+Từ thư viện của bạn
+PDF, trang chiếu, bút laser
+Nhạc
+Bài hát có ảnh bìa
+Cho những khoảnh khắc đặc biệt
+Chế độ tiệc
+Khách gửi ảnh qua mã QR
+Điều khiển
+Cho Android TV và Google TV
+Đồng hồ và thời tiết trên TV
+Screen Mirror
+Đã kết nối
+Đang kết nối với %@…
+Kết nối thất bại
+Đã kết nối · Chạm để đổi
+Chờ một chút
+Chạm để thử lại
+Đang tìm trong Wi-Fi…
+Tìm thấy TV ở gần: %lld
+Màn hình của bạn đang trên TV
+Hiển thị toàn bộ màn hình iPhone lên TV, có âm thanh
+Trước tiên, chọn TV
+Sau đó quay lại và bắt đầu phản chiếu.
+Chọn
+Bắt đầu phản chiếu
+Dừng phản chiếu
+Trong cửa sổ mở ra, chạm “Bắt đầu phát sóng”. Để dừng, chạm chỉ báo màu đỏ ở đầu màn hình hoặc quay lại đây.
+Chất lượng
+Tiết kiệm
+Cân bằng
+Cao
+Âm thanh từ ứng dụng
+Hẹn giờ tắt
+Ẩn thông báo khỏi TV
+Bật Không làm phiền trong Trung tâm điều khiển trước khi phản chiếu để tin nhắn không hiện lên màn hình lớn.
+Hình trên TV chậm hơn điện thoại 2–4 giây. Điều đó là bình thường khi phản chiếu qua Wi-Fi và rất phù hợp cho ảnh, video và bài thuyết trình.
+Sẵn sàng phản chiếu
+Chưa kết nối
+Chạm “Bắt đầu phát sóng”
+Đang khởi động luồng…
+Đang phản chiếu
+Đã xảy ra lỗi
+TV: %@
+Chọn TV để bắt đầu
+Chọn Screen Mirror trong danh sách và bắt đầu.
+Vài giây nữa TV sẽ hiện màn hình của bạn.
+Mở ứng dụng bất kỳ. Mọi thứ trên màn hình đều hiện trên TV.
+Tắt
+%lld phút
+%lld giờ
+Không có gì đang phát
+Chọn bài hát từ Tệp
+Thêm bài hát
+Bài hát
+Thêm tệp MP3, M4A, WAV hoặc tệp nhạc khác từ ứng dụng Tệp. Bài hát từ Apple Music được bảo vệ và không thể gửi.
+Đang trên TV
+Âm lượng TV
+iPhone của bạn trên màn hình lớn
+Phản chiếu màn hình, chiếu ảnh và phát video trên TV. Miễn phí, không quảng cáo.
+Chỉ cần cùng Wi-Fi
+Để iPhone và TV trên cùng Wi-Fi. Không dây cáp, không cần thêm thiết bị.
+Hoạt động với TV của bạn
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast và nhiều TV Samsung, LG.
+Ở bước tiếp theo, iOS hỏi quyền tìm thiết bị trong mạng. Chạm “Cho phép” để ứng dụng thấy TV.
+Bắt đầu
+Tiếp tục
+Bỏ qua
+Khách quét mã này bằng camera điện thoại
+Họ phải dùng cùng Wi-Fi. Ảnh họ gửi sẽ hiện trên TV.
+Tự động hiện ảnh mới
+Kết thúc tiệc
+Bạn bè gửi ảnh từ điện thoại của họ lên TV của bạn. Không cần ứng dụng: chỉ cần quét mã QR.
+Bắt đầu tiệc
+Xem trước màn hình TV
+Chọn ảnh
+Ảnh: %lld
+Đổi ảnh mỗi
+Đồng hồ
+Thời tiết
+Đơn vị
+Thời tiết dùng vị trí gần đúng của bạn một lần. Không bao giờ được lưu hay chia sẻ.
+Dừng khung ảnh
+Chiếu ảnh lên TV
+Chọn ảnh từ thư viện. Chạm một ảnh để hiển thị, hoặc bắt đầu trình chiếu.
+%lld giây
+Trộn
+Lặp lại
+Ảnh %lld / %lld
+Đã ghép nối
+Chạm để ghép nối
+Đang tìm Android TV và Google TV…
+Android TV và Google TV
+Hoạt động với Xiaomi, Sony, TCL, Philips, Hisense và Chromecast với Google TV. TV phải dùng cùng Wi-Fi.
+Nhập mã từ TV
+Mã 6 ký tự đang hiện trên %@.
+Mã
+Ghép nối
+OK
+Chủ đề
+Màu nhấn
+Giao diện
+Phản hồi
+Rung
+Âm thanh
+Giảm hiệu ứng động
+Nhắc Không làm phiền
+Tiết kiệm phù hợp nhất với Wi-Fi chậm. Cao nét hơn trên TV lớn.
+Tốc độ trình chiếu
+Full HD
+Chất lượng ảnh
+Tương thích tối đa
+Chuyển video sang định dạng mọi TV đều phát được. Khởi động lâu hơn một chút.
+Kết nối
+Tự động kết nối lại
+Giữ iPhone không ngủ
+Chia sẻ thống kê ẩn danh
+Ngôn ngữ và quyền
+Quyền riêng tư
+Thống kê giúp chúng tôi cải thiện ứng dụng. Không bao giờ bao gồm ảnh, video hay màn hình của bạn.
+Giới thiệu
+Đánh giá ứng dụng
+Chia sẻ với bạn bè
+Cách sử dụng
+Hiện màn hình chào mừng
+Phiên bản
+Đặt lại tất cả cài đặt
+Miễn phí mãi mãi. Không gói đăng ký, không mua hàng, không quảng cáo.
+Đặt lại tất cả cài đặt?
+Đặt lại
+Chọn video để phát trên TV
+Đang chuẩn bị video…
+Chọn video
+Chọn video khác
+Nếu TV hiện màn hình đen hoặc không có tiếng, hãy bật “Tương thích tối đa” trong Cài đặt → Video.
+Không khởi động được luồng phát. Vui lòng thử lại.
+Hẹn giờ tắt đã dừng phản chiếu màn hình.
+Đã dừng phản chiếu màn hình.
+Bắt đầu phản chiếu hoặc truyền ảnh và video chỉ với một chạm.
+Chạm để bắt đầu
+Phản chiếu
+Mở Phản chiếu màn hình.
+Dừng nội dung đang phát trên TV.
+Đang khởi động…
+Đang mở…
+Nhập tên trang hoặc dán liên kết
+Nhập tên trang hoặc dán liên kết đến trang có video ở phía trên và chạm Đi. Bắt đầu phát video trên trang. Khi nút TV chuyển sang màu xanh, chạm “Phát trên TV”. Video được trang web bảo vệ (ví dụ Netflix hoặc YouTube) không thể gửi được.
+Gửi báo cáo sự cố
+Nếu có gì không hoạt động, hãy gửi báo cáo này cho nhà phát triển. Báo cáo không chứa ảnh, video hay dữ liệu cá nhân.
+Không gửi được. Hãy chắc chắn bạn dùng cùng Wi-Fi với TV và thử lại.
+Ghép nối lại
+TV không trả lời
+TV không trả lời. Hãy chắc chắn TV đang bật và thử lại.
+Dấu trang và lịch sử
+Dấu trang
+Mở gần đây
+Chạm ngôi sao để lưu trang. Trang đã lưu và gần đây sẽ hiện ở đây.
+Chưa có dấu trang. Chạm ngôi sao cạnh địa chỉ để lưu trang.
+Các trang bạn mở sẽ hiện ở đây.
+Hiển thị
+Lịch sử
+Xóa
+Đặt lại thu phóng
+Kính lúp
+Bài hát, Spotify, YouTube Music
+Radio Internet
+Hàng nghìn đài miễn phí
+PDF, trang chiếu, kính lúp
+Trình chiếu kèm nhạc
+Ảnh, một bài hát và chuyển cảnh mượt
+Điều khiển TV
+Điều khiển TV và mở YouTube, Netflix và hơn thế chỉ với một chạm
+Thêm bài hát, radio hoặc liên kết bên dưới
+Đang thêm bài hát…
+Tệp
+MP3, M4A, WAV và hơn thế
+Thư viện nhạc iPhone
+Bài hát bạn đã mua hoặc đồng bộ
+Liên kết
+Địa chỉ bài hát hoặc luồng phát
+Thêm nhạc
+Dịch vụ nhạc trên TV
+Mở ứng dụng trên Android TV hoặc Google TV bằng điều khiển, rồi chọn nhạc ở đó. Trong Spotify trên iPhone, bạn cũng có thể chạm nút thiết bị để phát trên TV. Bài hát Apple Music được Apple bảo vệ và ứng dụng khác không thể gửi lên TV.
+Phát liên kết
+https://…
+Hủy
+Dán địa chỉ bài hát (MP3, M4A) hoặc luồng radio Internet.
+Cho phép truy cập Phương tiện & Apple Music trong Cài đặt iPhone → Screen Mirror.
+Bài hát được Apple Music bảo vệ: %lld. Không thể gửi lên TV.
+Đây có vẻ không phải là liên kết.
+Đang mở %@ trên TV…
+Nguồn điện
+Đầu vào
+Chế độ
+Nút
+Bàn di chuột
+Quay lại
+Trang chủ
+Giọng nói
+Tua lại
+Phát/Tạm dừng
+Tua nhanh
+Tắt tiếng
+Số
+Menu
+Ứng dụng
+Ứng dụng chỉ mở được nếu đã cài trên TV.
+Vuốt để di chuyển, chạm để chọn
+Số kênh
+Nhấn nút TV
+Nhấn một nút trên điều khiển TV mà không cần mở ứng dụng.
+Nút
+Nút TV
+Tăng âm lượng
+Giảm âm lượng
+Mở điều khiển TV hoặc truyền ảnh và video chỉ với một chạm.
+Mở điều khiển TV.
+TV Phát/Tạm dừng
+Tạm dừng hoặc phát trên TV.
+TV tăng âm lượng
+Làm TV to hơn.
+TV giảm âm lượng
+Làm TV nhỏ hơn.
+Âm lượng và tạm dừng cho TV, ngay trên Màn hình chính.
+Thử lại
+Không tìm thấy đài nào.
+Các đài từ radio-browser.info, danh mục mở miễn phí.
+Tên đài
+Không tải được danh sách đài. Kiểm tra kết nối Internet.
+Yêu thích
+Phổ biến
+Kết quả
+Yêu thích
+Xóa
+Xóa khỏi Yêu thích
+Thêm vào Yêu thích
+Xóa khỏi Dấu trang
+Thêm vào Dấu trang
+Đổi ảnh
+Tối đa 60 ảnh
+Ảnh (%lld)
+Không có bài hát, trình chiếu sẽ phát không tiếng.
+Bài hát lặp lại nếu ngắn hơn trình chiếu.
+Kiểu
+Chuyển cảnh
+Thu phóng
+Mờ dần
+Trượt
+Mỗi ảnh
+Đang tạo trình chiếu…
+Tạo và phát trên TV
+iPhone biến ảnh và bài hát của bạn thành video có chuyển cảnh mượt, rồi TV phát video đó.
+Bài hát này được Apple Music bảo vệ và không thể dùng.
+Không tạo được trình chiếu. Hãy thử ít ảnh hơn.
+Mở điều khiển TV
+Dùng điều khiển TV
+Ghép nối một lần, rồi điều khiển TV
+Mở điều khiển
+Chạm thẻ lớn Điều khiển TV và chọn TV của bạn.
+Nhập mã
+Lần đầu, TV hiện một mã. Nhập mã đó trên iPhone.
+Mở ứng dụng chỉ với một chạm
+Dùng các nút YouTube, Netflix và khác để mở chúng trên TV.
+Chiếu ảnh, video, nhạc và tài liệu lên TV và dùng iPhone làm điều khiển. Miễn phí, không quảng cáo.
+Phát lại
+TV đã ngừng phản hồi.

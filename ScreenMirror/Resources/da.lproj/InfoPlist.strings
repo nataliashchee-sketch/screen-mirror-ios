@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror leder efter tv på dit wifinetværk, så den kan vise dine billeder, videoer og musik på dem og fungere som fjernbetjening.";
+"NSPhotoLibraryUsageDescription" = "Vælg billeder og videoer, der skal vises på dit tv.";
+"NSLocationWhenInUseUsageDescription" = "Vis det lokale vejr på tv'ets fotoramme. Din placering bruges én gang og gemmes aldrig.";
+"NSAppleMusicUsageDescription" = "Vælg sange fra iPhones musikbibliotek, der skal afspilles på tv'et.";

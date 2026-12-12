@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror tìm TV trong mạng Wi-Fi của bạn để chiếu ảnh, video, nhạc và làm điều khiển.";
+"NSPhotoLibraryUsageDescription" = "Chọn ảnh và video để chiếu lên TV.";
+"NSLocationWhenInUseUsageDescription" = "Hiển thị thời tiết địa phương trên khung ảnh TV. Vị trí chỉ được dùng một lần và không bao giờ được lưu.";
+"NSAppleMusicUsageDescription" = "Chọn bài hát từ thư viện nhạc iPhone để phát trên TV.";

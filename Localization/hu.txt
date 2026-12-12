@@ -1,0 +1,413 @@
+Leállítás
+Szünet
+Google Cast
+Smart TV (DLNA)
+A tévé nincs csatlakoztatva.
+A tévé nem válaszolt időben.
+A tévé nem tudta megnyitni a lejátszót (%@).
+A tévé nem tudta lejátszani ezt (%@).
+Képernyőtükrözés indítása
+Megnyitja a képernyőtükrözést, hogy a képernyőt a tévén mutasd.
+Fotók a tévén
+Fotókeret indítása
+Képernyő tükrözése
+Fotók a tévén
+Fotókeret
+Küldés leállítása
+Automatikus
+Világos
+Sötét
+Az iPhone nem csatlakozik Wi-Fi-hez.
+A tévé nem tudta megnyitni a streamet.
+Képernyőtükrözés
+Előbb csatlakozz egy tévéhez.
+Videó
+iPhone képernyője
+Küldte: %@
+Vendég
+Fotók küldése a tévére
+A neved
+Fotók kiválasztása
+Elküldve! Megjelennek a tévén.
+A tévé elutasította a párosítást (%lld).
+A tévé hibát jelzett.
+Nem sikerült létrehozni a távirányító biztonsági kulcsát.
+Nem érhető el a tévé (%@).
+A kód nem helyes. Nézd meg a tévé képernyőjét, és próbáld újra.
+Előbb párosítsd a távirányítót a tévével.
+Küldés
+Útmutató
+Beállítások
+Keresés vagy webcím
+Videók weboldalakról
+Nyiss meg egy videót tartalmazó oldalt, és indítsd el. Amikor a videó megvan, koppints a „Lejátszás a tévén” gombra. Az oldal által védett videók (például Netflix vagy YouTube) nem küldhetők.
+Még nincs videó
+Lejátszás a tévén
+Böngésző
+Videók ezen az oldalon
+Mikrofon
+Tippek megjelenítése
+Engedélyezd a helyi hálózatot
+A Screen Mirrornak erre van szüksége a tévék kereséséhez. Nyisd meg a Beállításokat, és kapcsold be a Helyi hálózatot.
+Beállítások megnyitása
+Tévék keresése a Wi-Fi-hálózaton…
+Közeli tévék
+Az iPhone-nak és a tévének ugyanazon a Wi-Fi-hálózaton kell lennie.
+Leválasztás
+Nem találod a tévét?
+Tévé kiválasztása
+Kész
+Keresés újra
+Dokumentumok és bemutatók
+PDF-, PowerPoint-, Word-, Excel-fájlok és képek megjelenítése a tévén oldalanként. Rajzolj a diákra, és használj lézermutatót.
+Fájl kiválasztása
+Dokumentumok
+A fájlt nem sikerült megnyitni.
+Tovább
+Mozgatás
+Toll
+Kiemelő
+Lézer
+Szín
+Rajz törlése
+Kezdd itt
+Médiák küldése
+Súgó
+Csatlakozz a tévéhez
+Tükrözd a képernyőt
+Fotók és diavetítések
+Videók lejátszása
+Kérdések és válaszok
+10 másodperc
+A teljes képernyő, hanggal
+Mutasd az emlékeket a nagy képernyőn
+Szünettel és visszatekeréssel
+Gyors megoldások, amelyek mindig segítenek
+Késés, hang, adatvédelem és más
+Ugyanaz a Wi-Fi
+Csatlakoztasd az iPhone-t ugyanahhoz a Wi-Fi-hálózathoz, mint a tévét.
+Kapcsold be a tévét
+A smart tévék és a Chromecast csak bekapcsolva találhatók meg.
+Koppints a tévé gombra
+A Küldés lapon koppints a „Csatlakozás tévéhez” gombra, és válaszd ki a tévét a listából.
+Kész!
+A zöld pipa azt jelenti, hogy csatlakozva vagy. Legközelebb az app magától csatlakozik.
+Csatlakozás tévéhez
+Előbb válaszd ki a tévét.
+Nyisd meg a Képernyőtükrözést
+Koppints a nagy Képernyőtükrözés kártyára, majd a „Tükrözés indítása” gombra.
+Közvetítés indítása
+Az iOS megnyit egy ablakot. Ellenőrizd, hogy a Screen Mirror van kiválasztva, és koppints a „Közvetítés indítása” gombra.
+Használj bármilyen appot
+Pár másodperc múlva a tévé mutatja a képernyődet. Nyiss meg bármilyen appot, hanggal együtt tükröződik.
+Koppints a képernyő tetején lévő piros jelzőre, vagy a „Tükrözés leállítása” gombra az appban.
+Nyisd meg a Fotókat
+A Küldés lapon koppints a Fotók elemre, és válassz képeket a könyvtárból.
+Koppints a megjelenítéshez
+Koppints bármelyik fotóra, hogy megjelenjen a tévén.
+Diavetítés
+Koppints a Diavetítésre. A sebességet, keverést és ismétlést a Beállításokban módosíthatod.
+Válassz videót
+A Küldés lapon koppints a Videók elemre, és válassz videót a könyvtárból.
+Irányítsd
+Szüneteltesd, tekerj vissza 10 másodpercet, vagy húzd a csúszkát bárhová.
+Hangerő
+Az appban lévő csúszkával állíthatod a tévé hangerejét.
+A Screen Mirror használata
+Rövid, egyszerű lépések. Egy percen belül a nagy képernyőn nézed.
+Ugyanaz a Wi-Fi
+Ellenőrizd, hogy az iPhone és a tévé ugyanazt a Wi-Fi-hálózatot használja. A vendéghálózatok és néhány router nem engedi, hogy az eszközök lássák egymást.
+Engedélyezd a helyi hálózatot
+Nyisd meg az iPhone Beállítások → Screen Mirror menüt, és kapcsold be a Helyi hálózatot.
+Indítsd újra a tévét
+Kapcsold ki, majd be a tévét. Ha 10 másodpercre kihúzod a konnektorból, az még jobban segít.
+Chromecast built-in
+Az Android TV, Google TV, Xiaomi, Sony, Philips, TCL és Chromecast azonnal működik. Néhány tévén egyszer nyisd meg a Chromecast built-in appot.
+Samsung és LG
+Kapcsold be a médiamegosztást (DLNA / „Tartalommegosztás” / „Eszközkapcsolat-kezelő”) a tévé beállításaiban.
+Kapcsold ki a VPN-t
+Az iPhone-on futó VPN elrejtheti a tévét. Küldés közben kapcsold ki.
+Húzd le a tévék listáját az újrakereséshez.
+A hálózaton látható még: %@
+iPhone Beállítások megnyitása
+Tényleg ingyenes az app?
+Igen. Nincs előfizetés, vásárlás és reklám.
+Miért késik a tévé néhány másodpercet?
+A Wi-Fi-s tükrözés élő videostreamet használ. A 2–4 másodperces késés normális, és fotóknál, videóknál, bemutatóknál nem számít.
+Nincs hang a tévén
+Kapcsold be az „Appok hangja” opciót a Képernyőtükrözésben. Egyes appok (például streamingszolgáltatások) tiltják a képernyőfelvételt, ezért feketét mutatnak vagy hang nélkül játszanak.
+Látják mások az értesítéseimet?
+Az iOS a tükrözött képen is mutatja az értesítéseket. Tükrözés előtt kapcsold be a Ne zavarjanak vagy egy Fókusz módot, hogy elrejtsd őket.
+Használ mobiladatot?
+Nem. Minden közvetlenül az otthoni Wi-Fi-n megy.
+Mely tévék támogatottak?
+Android TV, Google TV és minden beépített Chromecasttel rendelkező tévé (Xiaomi, Sony, Philips, TCL, Hisense és mások), Chromecast eszközök, valamint sok Samsung és LG tévé DLNA-n keresztül.
+Küldés a tévére
+Fotók
+Képek és diavetítések
+Videók
+A galériádból
+PDF, diák, lézermutató
+Zene
+Dalok borítóval
+Különleges pillanatokra
+Buli mód
+A vendégek QR-kóddal küldenek fotót
+Távirányító
+Android TV-hez és Google TV-hez
+Óra és időjárás a tévén
+Screen Mirror
+Csatlakozva
+Csatlakozás: %@…
+A csatlakozás sikertelen
+Csatlakozva · Koppints a módosításhoz
+Egy pillanat
+Koppints az újrapróbáláshoz
+Keresés a Wi-Fi-n…
+Talált közeli tévék: %lld
+A képernyőd a tévén van
+Mutasd a teljes iPhone-képernyőt a tévén, hanggal
+Előbb válaszd ki a tévét
+Utána gyere vissza, és indítsd el a tükrözést.
+Kiválasztás
+Tükrözés indítása
+Tükrözés leállítása
+A megnyíló ablakban koppints a „Közvetítés indítása” gombra. Leállításhoz koppints a felül lévő piros jelzőre, vagy gyere vissza ide.
+Minőség
+Takarékos
+Kiegyensúlyozott
+Magas
+Appok hangja
+Elalváskapcsoló
+Értesítések elrejtése a tévé elől
+Tükrözés előtt kapcsold be a Ne zavarjanak módot a Vezérlőközpontban, hogy az üzenetek ne ugorjanak fel a nagy képernyőn.
+A tévén a kép 2–4 másodpercet késik a telefonhoz képest. Ez Wi-Fi-s tükrözésnél normális, és fotókhoz, videókhoz, bemutatókhoz kiváló.
+Tükrözésre kész
+Nincs csatlakozva
+Koppints a „Közvetítés indítása” gombra
+Stream indítása…
+A tükrözés be van kapcsolva
+Valami hiba történt
+Tévé: %@
+Válassz tévét a kezdéshez
+Válaszd a Screen Mirrort a listában, és indítsd el.
+A tévé néhány másodpercen belül mutatja a képernyődet.
+Nyiss meg bármilyen appot. Minden, ami a képernyőn van, megjelenik a tévén.
+Ki
+%lld perc
+%lld óra
+Nem szól semmi
+Válassz dalokat a Fájlokból
+Dalok hozzáadása
+Dalok
+Adj hozzá MP3, M4A, WAV vagy más zenefájlokat a Fájlok appból. Az Apple Music dalai védettek, nem küldhetők.
+Most a tévén
+Tévé hangereje
+Az iPhone-od a nagy képernyőn
+Tükrözd a képernyőt, mutass fotókat és játssz le videókat a tévén. Ingyen, reklámok nélkül.
+Ugyanaz a Wi-Fi, ennyi
+Tartsd az iPhone-t és a tévét ugyanazon a Wi-Fi-n. Nincs kábel, nincs plusz doboz.
+Működik a tévéddel
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast és sok Samsung és LG tévé.
+A következő lépésben az iOS engedélyt kér az eszközök kereséséhez a hálózaton. Koppints az „Engedélyezés” gombra, hogy az app lássa a tévét.
+Kezdjük
+Folytatás
+Kihagyás
+A vendégek beolvassák ezt a kódot a telefon kamerájával
+Ugyanazon a Wi-Fi-n kell lenniük. Az elküldött fotók megjelennek a tévén.
+Új fotók automatikus megjelenítése
+Buli vége
+A barátok a saját telefonjukról küldenek fotókat a tévédre. Nem kell app: csak beolvasnak egy QR-kódot.
+Buli indítása
+A tévén látható kép előnézete
+Fotók kiválasztása
+Fotók: %lld
+Fotóváltás ennyi időnként
+Óra
+Időjárás
+Mértékegységek
+Az időjáráshoz egyszer használjuk a hozzávetőleges helyzetedet. Soha nem mentjük és nem osztjuk meg.
+Fotókeret leállítása
+Fotók a tévén
+Válassz fotókat a könyvtárból. Koppints egyre a megjelenítéshez, vagy indíts diavetítést.
+%lld mp
+Keverés
+Ismétlés
+%lld. fotó / %lld
+Párosítva
+Koppints a párosításhoz
+Android TV és Google TV keresése…
+Android TV és Google TV
+Működik Xiaomi, Sony, TCL, Philips, Hisense tévékkel és Chromecast with Google TV-vel. A tévének ugyanazon a Wi-Fi-n kell lennie.
+Írd be a tévén látható kódot
+Egy 6 karakteres kód látható most ezen: %@.
+Kód
+Párosítás
+OK
+Téma
+Kiemelőszín
+Megjelenés
+Visszajelzés
+Rezgés
+Hangok
+Kevesebb animáció
+Ne zavarjanak emlékeztető
+A Takarékos lassú Wi-Fi-n működik a legjobban. A Magas élesebb a nagy tévéken.
+Diavetítés sebessége
+Full HD
+Fotóminőség
+Maximális kompatibilitás
+A videókat olyan formátumba alakítja, amelyet minden tévé lejátszik. Az indítás kicsit tovább tart.
+Kapcsolat
+Automatikus újracsatlakozás
+iPhone ébren tartása
+Névtelen statisztikák küldése
+Nyelv és engedélyek
+Adatvédelem
+A statisztikák segítenek fejleszteni az appot. Soha nem tartalmazzák a fotóidat, videóidat vagy a képernyődet.
+Névjegy
+Értékeld az appot
+Megosztás barátokkal
+Használat
+Üdvözlőképernyők megjelenítése
+Verzió
+Minden beállítás visszaállítása
+Örökké ingyenes. Nincs előfizetés, vásárlás, reklám.
+Visszaállítod az összes beállítást?
+Visszaállítás
+Válassz videót a tévén való lejátszáshoz
+Videó előkészítése…
+Videó kiválasztása
+Másik videó kiválasztása
+Ha a tévé fekete képet mutat vagy nincs hang, kapcsold be a „Maximális kompatibilitás” opciót a Beállítások → Videók menüben.
+Nem sikerült elindítani a streamet. Próbáld újra.
+Az elalváskapcsoló befejezte a képernyőtükrözést.
+A képernyőtükrözés leállt.
+Indítsd a tükrözést, vagy küldj fotókat és videókat egy koppintással.
+Koppints az indításhoz
+Tükrözés
+Képernyőtükrözés megnyitása.
+Leállítja, ami a tévén szól.
+Indítás…
+Megnyitás…
+Írj be egy oldalnevet, vagy illessz be egy linket
+Írd be felül az oldal nevét, vagy illeszd be a videót tartalmazó oldal linkjét, és koppints az Ugrás gombra. Indítsd el a videót az oldalon. Amikor a tévé gomb kékre vált, koppints a „Lejátszás a tévén” gombra. Az oldal által védett videók (például Netflix vagy YouTube) nem küldhetők.
+Hibajelentés küldése
+Ha valami nem működik, küldd el ezt a jelentést a fejlesztőnek. Nem tartalmaz fotókat, videókat vagy személyes adatokat.
+Nem sikerült elküldeni. Ellenőrizd, hogy ugyanazon a Wi-Fi-n vagy, mint a tévé, és próbáld újra.
+Újrapárosítás
+a tévé nem válaszolt
+A tévé nem válaszolt. Ellenőrizd, hogy be van-e kapcsolva, és próbáld újra.
+Könyvjelzők és előzmények
+Könyvjelzők
+Nemrég megnyitott
+Koppints a csillagra egy oldal mentéséhez. A mentett és a legutóbbi oldalak itt jelennek meg.
+Még nincs könyvjelző. Koppints a cím melletti csillagra egy oldal mentéséhez.
+A megnyitott oldalak itt jelennek meg.
+Megjelenítés
+Előzmények
+Törlés
+Nagyítás visszaállítása
+Nagyító
+Dalok, Spotify, YouTube Music
+Internetes rádió
+Több ezer ingyenes állomás
+PDF, diák, nagyító
+Diavetítés zenével
+Fotók, egy dal és finom áttűnések
+Tévé-távirányító
+Irányítsd a tévét, és nyisd meg a YouTube-ot, a Netflixet és mást egy koppintással
+Adj hozzá lent dalokat, rádiót vagy linket
+Dalok hozzáadása…
+Fájlok
+MP3, M4A, WAV és más
+iPhone zenekönyvtár
+Vásárolt vagy szinkronizált dalok
+Link
+Dal vagy stream címe
+Zene hozzáadása
+Zeneszolgáltatások a tévén
+Megnyitja az appot az Android TV-n vagy Google TV-n a távirányítóval, ott válaszd ki a zenét. Az iPhone-on a Spotifyban az eszközök gombra koppintva is lejátszhatsz a tévén. Az Apple Music dalait az Apple védi, más appok nem küldhetik a tévére.
+Link lejátszása
+https://…
+Mégsem
+Illeszd be egy dal (MP3, M4A) vagy internetes rádióstream címét.
+Engedélyezd a Média és Apple Music elérését az iPhone Beállítások → Screen Mirror menüben.
+Apple Music által védett dalok: %lld. Ezek nem küldhetők a tévére.
+Ez nem tűnik linknek.
+%@ megnyitása a tévén…
+Bekapcsolás
+Bemenet
+Mód
+Gombok
+Érintőpad
+Vissza
+Kezdőlap
+Hang
+Visszatekerés
+Lejátszás/szünet
+Előretekerés
+Némítás
+Számok
+Menü
+Appok
+Egy app csak akkor nyílik meg, ha telepítve van a tévén.
+Húzd a mozgatáshoz, koppints a kiválasztáshoz
+Csatornaszámok
+Tévégomb megnyomása
+Megnyom egy gombot a tévé távirányítóján az app megnyitása nélkül.
+Gomb
+Tévégomb
+Hangerő fel
+Hangerő le
+Nyisd meg a tévé-távirányítót, vagy küldj fotókat és videókat egy koppintással.
+Megnyitja a tévé-távirányítót.
+Tévé lejátszás/szünet
+Szünetel vagy lejátszik a tévén.
+Tévé hangerő fel
+Hangosabbra veszi a tévét.
+Tévé hangerő le
+Halkabbra veszi a tévét.
+Hangerő és szünet a tévéhez, közvetlenül a Főképernyőn.
+Újrapróbálás
+Nem található állomás.
+Állomások a radio-browser.info ingyenes, nyílt katalógusából.
+Állomás neve
+Nem sikerült betölteni az állomásokat. Ellenőrizd az internetkapcsolatot.
+Kedvencek
+Népszerű
+Találatok
+Kedvenc
+Eltávolítás
+Eltávolítás a kedvencekből
+Hozzáadás a kedvencekhez
+Eltávolítás a könyvjelzőkből
+Hozzáadás a könyvjelzőkhöz
+Fotók módosítása
+Legfeljebb 60 fotó
+Fotók (%lld)
+Dal nélkül a diavetítés hang nélkül megy.
+A dal ismétlődik, ha rövidebb a diavetítésnél.
+Stílus
+Áttűnés
+Nagyítás
+Elhalványítás
+Csúsztatás
+Minden fotó
+Diavetítés készítése…
+Elkészítés és lejátszás a tévén
+Az iPhone a fotóidból és a dalból finom áttűnésekkel videót készít, majd a tévé lejátssza.
+Ezt a dalt az Apple Music védi, nem használható.
+Nem sikerült elkészíteni a diavetítést. Próbáld kevesebb fotóval.
+Tévé-távirányító megnyitása
+Használd a tévé-távirányítót
+Egyszer párosítsd, utána irányítsd a tévét
+Nyisd meg a távirányítót
+Koppints a nagy Tévé-távirányító kártyára, és válaszd ki a tévét.
+Írd be a kódot
+Első alkalommal a tévé kódot mutat. Írd be az iPhone-on.
+Appok megnyitása egy koppintással
+A YouTube, Netflix és más gombokkal megnyithatod őket a tévén.
+Mutass fotókat, videókat, zenét és dokumentumokat a tévén, és használd az iPhone-t távirányítóként. Ingyen, reklámok nélkül.
+Lejátszás
+A tévé nem válaszol tovább.

@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Screen Mirror";
+"NSLocalNetworkUsageDescription" = "Screen Mirror caută televizoare în rețeaua ta Wi-Fi ca să arate pe ele poze, videoclipuri și muzică și să funcționeze ca telecomandă.";
+"NSPhotoLibraryUsageDescription" = "Alege poze și videoclipuri pe care să le arăți pe televizor.";
+"NSLocationWhenInUseUsageDescription" = "Arată vremea locală pe rama foto a televizorului. Locația ta e folosită o singură dată și nu e salvată niciodată.";
+"NSAppleMusicUsageDescription" = "Alege melodii din biblioteca muzicală a iPhone-ului ca să le redai pe televizor.";

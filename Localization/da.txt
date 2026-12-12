@@ -1,0 +1,413 @@
+Stop
+Pause
+Google Cast
+Smart-tv (DLNA)
+Tv'et er ikke forbundet.
+Tv'et svarede ikke i tide.
+Tv'et kunne ikke åbne afspilleren (%@).
+Tv'et kunne ikke afspille dette (%@).
+Start skærmdeling
+Åbner skærmdeling, så du kan vise din skærm på tv'et.
+Vis billeder på tv
+Start fotoramme
+Del skærm
+Billeder på tv
+Fotoramme
+Stop casting
+Automatisk
+Lys
+Mørk
+Din iPhone er ikke forbundet til wifi.
+Tv'et kunne ikke åbne streamen.
+Skærmdeling
+Forbind til et tv først.
+Video
+iPhone-skærm
+Fra %@
+Gæst
+Send billeder til tv'et
+Dit navn
+Vælg billeder
+Sendt! De vises på tv'et.
+Tv'et afviste parring (%lld).
+Tv'et meldte en fejl.
+Kunne ikke oprette sikkerhedsnøglen til fjernbetjeningen.
+Kunne ikke nå tv'et (%@).
+Koden er forkert. Tjek tv-skærmen, og prøv igen.
+Par fjernbetjeningen med dit tv først.
+Cast
+Guide
+Indstillinger
+Søg eller indtast websted
+Videoer fra websteder
+Åbn et websted med en video, og tryk på afspil. Når videoen er fundet, skal du trykke på "Afspil på tv". Videoer, der er beskyttet af webstedet (for eksempel Netflix eller YouTube), kan ikke sendes.
+Ingen video endnu
+Afspil på tv
+Browser
+Videoer på denne side
+Mikrofon
+Vis tips
+Tillad adgang til lokalt netværk
+Screen Mirror skal bruge det til at finde tv. Åbn Indstillinger, og slå Lokalt netværk til.
+Åbn Indstillinger
+Leder efter tv på dit wifi…
+Tv i nærheden
+Din iPhone og dit tv skal være på samme wifinetværk.
+Afbryd
+Kan du ikke finde tv'et?
+Vælg tv
+Færdig
+Søg igen
+Dokumenter og præsentationer
+Vis PDF-, PowerPoint-, Word-, Excel-filer og billeder på tv'et side for side. Tegn på slides, og brug en laserpointer.
+Vælg fil
+Dokumenter
+Filen kunne ikke åbnes.
+Næste
+Flyt
+Pen
+Overstregningspen
+Laser
+Farve
+Ryd tegning
+Start her
+Cast dine medier
+Hjælp
+Forbind til dit tv
+Del din skærm
+Billeder og diasshows
+Afspil videoer
+Spørgsmål og svar
+Tager 10 sekunder
+Hele skærmen, med lyd
+Vis minder på den store skærm
+Med pause og tilbagespoling
+Hurtige løsninger, der altid hjælper
+Forsinkelse, lyd, privatliv og mere
+Brug samme wifi
+Forbind din iPhone til samme wifinetværk som dit tv.
+Tænd tv'et
+Smart-tv og Chromecast findes kun, når de er tændt.
+Tryk på tv-knappen
+På fanen Cast skal du trykke på "Forbind til et tv" og vælge dit tv på listen.
+Færdig!
+Et grønt flueben betyder, at du er forbundet. Næste gang forbinder appen selv.
+Forbind til et tv
+Vælg dit tv først.
+Åbn Skærmdeling
+Tryk på det store kort Skærmdeling og derefter på "Start deling".
+Start udsendelse
+iOS åbner et vindue. Sørg for, at Screen Mirror er valgt, og tryk på "Start udsendelse".
+Brug en hvilken som helst app
+Efter få sekunder viser tv'et din skærm. Åbn en app, den deles med lyd.
+Tryk på den røde indikator øverst på skærmen eller på "Stop deling" i appen.
+Åbn Billeder
+På fanen Cast skal du trykke på Billeder og vælge billeder fra dit bibliotek.
+Tryk for at vise
+Tryk på et billede for at vise det på tv'et.
+Diasshow
+Tryk på Diasshow. Skift hastighed, bland og gentag i Indstillinger.
+Vælg en video
+På fanen Cast skal du trykke på Videoer og vælge en video fra dit bibliotek.
+Styr den
+Sæt på pause, spol 10 sekunder tilbage, eller træk i skyderen for at springe hvorhen du vil.
+Lydstyrke
+Brug lydstyrkeskyderen i appen til at ændre tv'ets lydstyrke.
+Sådan bruger du Screen Mirror
+Korte, enkle trin. Du ser på den store skærm på under et minut.
+Samme wifi
+Tjek, at iPhone og tv bruger samme wifinetværk. Gæstenetværk og nogle routere forhindrer enheder i at se hinanden.
+Tillad lokalt netværk
+Åbn iPhone-indstillinger → Screen Mirror, og slå Lokalt netværk til.
+Genstart tv'et
+Sluk tv'et, og tænd det igen. Det hjælper endnu mere at tage stikket ud i 10 sekunder.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL og Chromecast virker med det samme. På nogle tv skal du åbne appen Chromecast built-in én gang.
+Samsung og LG
+Slå mediedeling til (DLNA / "Del indhold" / "Enhedsforbindelsesstyring") i tv'ets indstillinger.
+Slå VPN fra
+En VPN på iPhone kan skjule tv'et. Slå den fra, mens du caster.
+Træk tv-listen ned for at søge igen.
+Også set på dit netværk: %@
+Åbn iPhone-indstillinger
+Er appen virkelig gratis?
+Ja. Ingen abonnementer, ingen køb og ingen reklamer.
+Hvorfor er tv'et et par sekunder bagud?
+Skærmdeling via wifi bruger en live videostream. 2–4 sekunders forsinkelse er normalt og betyder intet for billeder, videoer og præsentationer.
+Der er ingen lyd på tv'et
+Slå "Lyd fra apps" til i Skærmdeling. Nogle apps (for eksempel streamingtjenester) blokerer skærmoptagelse og viser derfor sort eller afspiller uden lyd.
+Kan andre se mine notifikationer?
+iOS viser notifikationer i det delte billede. Slå Forstyr ikke eller et fokus til, før du deler, for at skjule dem.
+Bruger den mobildata?
+Nej. Alt går direkte over dit wifi derhjemme.
+Hvilke tv understøttes?
+Android TV, Google TV og alle tv med Chromecast built-in (Xiaomi, Sony, Philips, TCL, Hisense og flere), Chromecast-dongler og mange Samsung- og LG-tv via DLNA.
+Cast til tv
+Billeder
+Billeder og diasshows
+Videoer
+Fra dit galleri
+PDF, slides, laserpointer
+Musik
+Sange med cover
+Til særlige øjeblikke
+Festtilstand
+Gæster sender billeder via QR
+Fjernbetjening
+Til Android TV og Google TV
+Ur og vejr på tv
+Screen Mirror
+Forbundet
+Forbinder til %@…
+Forbindelsen mislykkedes
+Forbundet · Tryk for at skifte
+Et øjeblik
+Tryk for at prøve igen
+Søger på dit wifi…
+Tv fundet i nærheden: %lld
+Din skærm er på tv'et
+Vis hele din iPhone-skærm på tv'et, med lyd
+Vælg først dit tv
+Kom derefter tilbage, og start delingen.
+Vælg
+Start deling
+Stop deling
+Tryk på "Start udsendelse" i vinduet, der åbnes. Tryk på den røde indikator øverst på skærmen, eller kom tilbage hertil for at stoppe.
+Kvalitet
+Spare
+Balanceret
+Høj
+Lyd fra apps
+Sleep-timer
+Skjul notifikationer fra tv'et
+Slå Forstyr ikke til i Kontrolcenter, før du deler, så beskeder ikke dukker op på den store skærm.
+Billedet på tv'et er 2–4 sekunder bagud i forhold til telefonen. Det er normalt for deling via wifi og fint til billeder, videoer og præsentationer.
+Klar til deling
+Ikke forbundet
+Tryk på "Start udsendelse"
+Starter streamen…
+Deling er slået til
+Noget gik galt
+Tv: %@
+Vælg et tv for at begynde
+Vælg Screen Mirror på listen, og start.
+Tv'et viser din skærm om få sekunder.
+Åbn en app. Alt på din skærm vises på tv'et.
+Fra
+%lld min
+%lld t
+Intet afspilles
+Vælg sange fra Filer
+Tilføj sange
+Sange
+Tilføj MP3-, M4A-, WAV- eller andre musikfiler fra appen Filer. Sange fra Apple Music er beskyttede og kan ikke sendes.
+Nu på tv
+Tv-lydstyrke
+Din iPhone på den store skærm
+Del din skærm, vis billeder og afspil videoer på dit tv. Gratis og uden reklamer.
+Samme wifi, det er alt
+Hold din iPhone og dit tv på samme wifi. Ingen kabler, ingen ekstra bokse.
+Virker med dit tv
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast og mange Samsung- og LG-tv.
+I næste trin beder iOS om at finde enheder på dit netværk. Tryk på "Tillad", så appen kan se dit tv.
+Kom i gang
+Fortsæt
+Spring over
+Gæster scanner denne kode med telefonens kamera
+De skal være på samme wifi. Billeder, de sender, vises på tv'et.
+Vis nye billeder automatisk
+Afslut festen
+Venner sender billeder fra deres telefoner til dit tv. Ingen app nødvendig: De scanner bare en QR-kode.
+Start fest
+Forhåndsvisning af tv'et
+Vælg billeder
+Billeder: %lld
+Skift billede hver
+Ur
+Vejr
+Enheder
+Vejret bruger din omtrentlige placering én gang. Den gemmes eller deles aldrig.
+Stop fotoramme
+Vis billeder på tv
+Vælg billeder fra dit bibliotek. Tryk på et for at vise det, eller start et diasshow.
+%lld s
+Bland
+Gentag
+Billede %lld af %lld
+Parret
+Tryk for at parre
+Leder efter Android TV og Google TV…
+Android TV og Google TV
+Virker med Xiaomi, Sony, TCL, Philips, Hisense og Chromecast med Google TV. Tv'et skal være på samme wifi.
+Indtast koden fra tv'et
+En kode på 6 tegn vises nu på %@.
+Kode
+Par
+OK
+Tema
+Accentfarve
+Udseende
+Feedback
+Vibration
+Lyde
+Reducer animationer
+Påmindelse om Forstyr ikke
+Spare virker bedst på langsomt wifi. Høj ser skarpere ud på store tv.
+Diasshowets hastighed
+Full HD
+Billedkvalitet
+Maksimal kompatibilitet
+Konverterer videoer til et format, som alle tv kan afspille. Tager lidt længere tid at starte.
+Forbindelse
+Genforbind automatisk
+Hold iPhone vågen
+Del anonym statistik
+Sprog og tilladelser
+Privatliv
+Statistik hjælper os med at forbedre appen. Den indeholder aldrig dine billeder, videoer eller din skærm.
+Om
+Bedøm appen
+Del med venner
+Sådan bruges den
+Vis velkomstskærme
+Version
+Nulstil alle indstillinger
+Gratis for altid. Ingen abonnementer, ingen køb, ingen reklamer.
+Nulstil alle indstillinger?
+Nulstil
+Vælg en video for at afspille den på tv'et
+Forbereder video…
+Vælg video
+Vælg en anden video
+Hvis tv'et viser sort skærm eller ingen lyd, så slå "Maksimal kompatibilitet" til i Indstillinger → Videoer.
+Kunne ikke starte streamen. Prøv igen.
+Sleep-timeren stoppede skærmdelingen.
+Skærmdeling stoppet.
+Start deling, eller cast billeder og videoer med ét tryk.
+Tryk for at starte
+Del
+Åbn Skærmdeling.
+Stopper det, der afspilles på tv'et.
+Starter…
+Åbner…
+Skriv et webstedsnavn, eller indsæt et link
+Skriv webstedets navn, eller indsæt et link til siden med videoen øverst, og tryk på Gå. Start videoen på siden. Når tv-knappen bliver blå, skal du trykke på "Afspil på tv". Videoer, der er beskyttet af webstedet (for eksempel Netflix eller YouTube), kan ikke sendes.
+Send en fejlrapport
+Hvis noget ikke virker, så send denne rapport til udvikleren. Den indeholder ingen billeder, videoer eller personlige data.
+Kunne ikke sende. Sørg for, at du er på samme wifi som tv'et, og prøv igen.
+Par igen
+tv'et svarede ikke
+Tv'et svarede ikke. Sørg for, at det er tændt, og prøv igen.
+Bogmærker og historik
+Bogmærker
+Senest åbnet
+Tryk på stjernen for at gemme et websted. Gemte og seneste websteder vises her.
+Ingen bogmærker endnu. Tryk på stjernen ved adressen for at gemme et websted.
+Websteder, du åbner, vises her.
+Vis
+Historik
+Ryd
+Nulstil zoom
+Lup
+Sange, Spotify, YouTube Music
+Internetradio
+Tusindvis af gratis stationer
+PDF, slides, lup
+Diasshow med musik
+Billeder, en sang og bløde overgange
+Tv-fjernbetjening
+Styr dit tv, og åbn YouTube, Netflix og mere med ét tryk
+Tilføj sange, radio eller et link nedenfor
+Tilføjer sange…
+Filer
+MP3, M4A, WAV og mere
+iPhones musikbibliotek
+Sange, du har købt eller synkroniseret
+Link
+Adressen på en sang eller stream
+Tilføj musik
+Musiktjenester på tv'et
+Åbner appen på dit Android TV eller Google TV med fjernbetjeningen, vælg så musik der. I Spotify på din iPhone kan du også trykke på enhedsknappen for at afspille på tv'et. Sange fra Apple Music er beskyttet af Apple og kan ikke sendes til tv'et af andre apps.
+Afspil et link
+https://…
+Annuller
+Indsæt adressen på en sang (MP3, M4A) eller en internetradiostream.
+Tillad adgang til Medier og Apple Music i iPhone-indstillinger → Screen Mirror.
+%lld sange er beskyttet af Apple Music og kan ikke sendes til tv'et.
+Det ligner ikke et link.
+Åbner %@ på tv'et…
+Tænd/sluk
+Kilde
+Tilstand
+Knapper
+Touchpad
+Tilbage
+Hjem
+Stemme
+Spol tilbage
+Afspil/pause
+Spol frem
+Lyd fra
+Tal
+Menu
+Apps
+En app åbnes kun, hvis den er installeret på tv'et.
+Stryg for at flytte, tryk for at vælge
+Kanalnumre
+Tryk på tv-knap
+Trykker på en knap på tv-fjernbetjeningen uden at åbne appen.
+Knap
+Tv-knap
+Lydstyrke op
+Lydstyrke ned
+Åbn tv-fjernbetjeningen, eller cast billeder og videoer med ét tryk.
+Åbner tv-fjernbetjeningen.
+Tv afspil/pause
+Sætter på pause eller afspiller på tv'et.
+Tv lydstyrke op
+Skruer op for tv'et.
+Tv lydstyrke ned
+Skruer ned for tv'et.
+Lydstyrke og pause til dit tv, direkte på hjemmeskærmen.
+Prøv igen
+Ingen stationer fundet.
+Stationer fra radio-browser.info, et gratis åbent katalog.
+Stationsnavn
+Kunne ikke indlæse stationer. Tjek internetforbindelsen.
+Favoritter
+Populære
+Resultater
+Favorit
+Fjern
+Fjern fra favoritter
+Føj til favoritter
+Fjern fra bogmærker
+Føj til bogmærker
+Skift billeder
+Op til 60 billeder
+Billeder (%lld)
+Uden en sang afspilles diasshowet uden lyd.
+Sangen gentages, hvis den er kortere end diasshowet.
+Stil
+Overgang
+Zoom
+Fade
+Glid
+Hvert billede
+Opretter diasshowet…
+Opret og afspil på tv
+iPhone laver dine billeder og din sang om til en video med bløde overgange, og derefter afspiller tv'et den.
+Sangen er beskyttet af Apple Music og kan ikke bruges.
+Diasshowet kunne ikke oprettes. Prøv med færre billeder.
+Åbn tv-fjernbetjening
+Brug tv-fjernbetjeningen
+Par én gang, og styr så dit tv
+Åbn fjernbetjeningen
+Tryk på det store kort Tv-fjernbetjening, og vælg dit tv.
+Indtast koden
+Første gang viser tv'et en kode. Skriv den på din iPhone.
+Åbn apps med ét tryk
+Brug knapperne til YouTube, Netflix og andre for at åbne dem på tv'et.
+Vis billeder, videoer, musik og dokumenter på dit tv, og brug din iPhone som fjernbetjening. Gratis og uden reklamer.
+Afspilning
+Tv'et holdt op med at svare.

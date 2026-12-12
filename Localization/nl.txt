@@ -1,0 +1,413 @@
+Stop
+Pauze
+Google Cast
+Smart TV (DLNA)
+De tv is niet verbonden.
+De tv reageerde niet op tijd.
+De tv kon de speler niet openen (%@).
+De tv kon dit niet afspelen (%@).
+Schermdeling starten
+Opent schermdeling zodat je je scherm op de tv kunt tonen.
+Foto's tonen op tv
+Fotolijst starten
+Scherm delen
+Foto's op tv
+Fotolijst
+Casten stoppen
+Automatisch
+Licht
+Donker
+Je iPhone is niet verbonden met wifi.
+De tv kon de stream niet openen.
+Schermdeling
+Maak eerst verbinding met een tv.
+Video
+iPhone-scherm
+Van %@
+Gast
+Stuur foto's naar de tv
+Je naam
+Kies foto's
+Verstuurd! Ze verschijnen op de tv.
+De tv weigerde het koppelen (%lld).
+De tv meldde een fout.
+Kon de beveiligingssleutel voor de afstandsbediening niet maken.
+Kon de tv niet bereiken (%@).
+De code klopt niet. Controleer het tv-scherm en probeer het opnieuw.
+Koppel eerst de afstandsbediening met je tv.
+Casten
+Uitleg
+Instellingen
+Zoek of voer website in
+Video's van websites
+Open een website met een video en druk op afspelen. Als de video is gevonden, tik je op 'Afspelen op tv'. Video's die door de website beschermd zijn (bijvoorbeeld Netflix of YouTube) kunnen niet worden verstuurd.
+Nog geen video
+Afspelen op tv
+Browser
+Video's op deze pagina
+Microfoon
+Tips tonen
+Sta toegang tot lokaal netwerk toe
+Screen Mirror heeft dit nodig om tv's te vinden. Open Instellingen en zet Lokaal netwerk aan.
+Open Instellingen
+Zoeken naar tv's op je wifi…
+Tv's in de buurt
+Je iPhone en tv moeten op hetzelfde wifinetwerk zitten.
+Verbreken
+Tv niet gevonden?
+Kies tv
+Gereed
+Opnieuw zoeken
+Documenten en presentaties
+Toon PDF-, PowerPoint-, Word-, Excel-bestanden en afbeeldingen pagina voor pagina op de tv. Teken op dia's en gebruik een laserpointer.
+Kies bestand
+Documenten
+Dit bestand kon niet worden geopend.
+Volgende
+Verplaatsen
+Pen
+Markeerstift
+Laser
+Kleur
+Tekening wissen
+Begin hier
+Cast je media
+Hulp
+Verbind met je tv
+Deel je scherm
+Foto's en diavoorstellingen
+Video's afspelen
+Vragen en antwoorden
+Duurt 10 seconden
+Je hele scherm, met geluid
+Toon herinneringen op het grote scherm
+Met pauze en terugspoelen
+Snelle oplossingen die altijd helpen
+Vertraging, geluid, privacy en meer
+Gebruik dezelfde wifi
+Verbind je iPhone met hetzelfde wifinetwerk als je tv.
+Zet de tv aan
+Smart-tv's en Chromecast worden alleen gevonden als ze aan staan.
+Tik op de tv-knop
+Tik op het tabblad Casten op 'Verbind met een tv' en kies je tv uit de lijst.
+Klaar!
+Een groen vinkje betekent dat je verbonden bent. De volgende keer maakt de app zelf verbinding.
+Verbind met een tv
+Kies eerst je tv.
+Open Schermdeling
+Tik op de grote kaart Schermdeling en dan op 'Delen starten'.
+Uitzending starten
+iOS opent een venster. Zorg dat Screen Mirror is geselecteerd en tik op 'Start uitzending'.
+Gebruik elke app
+Binnen een paar seconden toont de tv je scherm. Open een app, die wordt met geluid gedeeld.
+Tik op de rode indicator boven in het scherm, of op 'Delen stoppen' in de app.
+Open Foto's
+Tik op het tabblad Casten op Foto's en kies foto's uit je bibliotheek.
+Tik om te tonen
+Tik op een foto om hem op de tv te tonen.
+Diavoorstelling
+Tik op Diavoorstelling. Wijzig snelheid, willekeurig en herhalen in Instellingen.
+Kies een video
+Tik op het tabblad Casten op Video's en kies een video uit je bibliotheek.
+Bedien hem
+Pauzeer, spoel 10 seconden terug of sleep de schuifbalk om ergens heen te springen.
+Volume
+Gebruik de volumeschuif in de app om het tv-volume te wijzigen.
+Zo gebruik je Screen Mirror
+Korte, simpele stappen. Binnen een minuut kijk je op het grote scherm.
+Dezelfde wifi
+Controleer of iPhone en tv hetzelfde wifinetwerk gebruiken. Gastnetwerken en sommige routers laten apparaten elkaar niet zien.
+Lokaal netwerk toestaan
+Open iPhone-instellingen → Screen Mirror en zet Lokaal netwerk aan.
+Herstart de tv
+Zet de tv uit en weer aan. 10 seconden de stekker eruit helpt nog beter.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL en Chromecast werken meteen. Open op sommige tv's één keer de app Chromecast built-in.
+Samsung en LG
+Zet media delen aan in de tv-instellingen (DLNA / 'Inhoud delen' / 'Apparaatverbindingsbeheer').
+Zet VPN uit
+Een VPN op de iPhone kan de tv verbergen. Zet hem uit tijdens het casten.
+Trek de tv-lijst omlaag om opnieuw te zoeken.
+Ook gezien op je netwerk: %@
+Open iPhone-instellingen
+Is de app echt gratis?
+Ja. Geen abonnementen, geen aankopen en geen advertenties.
+Waarom loopt de tv een paar seconden achter?
+Scherm delen via wifi gebruikt een live videostream. 2–4 seconden vertraging is normaal en maakt niet uit voor foto's, video's en presentaties.
+Er is geen geluid op de tv
+Zet 'Geluid van apps' aan bij Schermdeling. Sommige apps (bijvoorbeeld streamingdiensten) blokkeren schermopname en tonen dus zwart of spelen zonder geluid.
+Zien mensen mijn meldingen?
+iOS toont meldingen in het gedeelde beeld. Zet Niet storen of een focus aan vóór het delen om ze te verbergen.
+Gebruikt het mobiele data?
+Nee. Alles gaat rechtstreeks via je wifi thuis.
+Welke tv's worden ondersteund?
+Android TV, Google TV en elke tv met Chromecast built-in (Xiaomi, Sony, Philips, TCL, Hisense en meer), Chromecast-dongles en veel Samsung- en LG-tv's via DLNA.
+Naar tv casten
+Foto's
+Foto's en diavoorstellingen
+Video's
+Uit je galerij
+PDF, dia's, laserpointer
+Muziek
+Nummers met albumhoes
+Voor speciale momenten
+Feestmodus
+Gasten sturen foto's via QR
+Afstandsbediening
+Voor Android TV en Google TV
+Klok en weer op tv
+Screen Mirror
+Verbonden
+Verbinden met %@…
+Verbinden mislukt
+Verbonden · Tik om te wijzigen
+Een moment
+Tik om opnieuw te proberen
+Zoeken op je wifi…
+Tv's in de buurt gevonden: %lld
+Je scherm staat op de tv
+Toon je hele iPhone-scherm op de tv, met geluid
+Kies eerst je tv
+Kom daarna terug en start het delen.
+Kies
+Delen starten
+Delen stoppen
+Tik in het venster dat opent op 'Start uitzending'. Om te stoppen tik je op de rode indicator boven in het scherm of kom je hier terug.
+Kwaliteit
+Zuinig
+Gebalanceerd
+Hoog
+Geluid van apps
+Slaaptimer
+Meldingen verbergen voor de tv
+Zet Niet storen aan in het bedieningspaneel vóór het delen, zodat berichten niet op het grote scherm verschijnen.
+Het beeld op de tv loopt 2–4 seconden achter op de telefoon. Dat is normaal bij delen via wifi en prima voor foto's, video's en presentaties.
+Klaar om te delen
+Niet verbonden
+Tik op 'Start uitzending'
+Stream starten…
+Delen staat aan
+Er ging iets mis
+Tv: %@
+Kies een tv om te beginnen
+Kies Screen Mirror in de lijst en start.
+De tv toont je scherm binnen een paar seconden.
+Open een app. Alles op je scherm wordt op de tv getoond.
+Uit
+%lld min
+%lld u
+Er speelt niets
+Kies nummers uit Bestanden
+Nummers toevoegen
+Nummers
+Voeg MP3-, M4A-, WAV- of andere muziekbestanden toe uit de app Bestanden. Nummers uit Apple Music zijn beschermd en kunnen niet worden verstuurd.
+Nu op tv
+Tv-volume
+Je iPhone op het grote scherm
+Deel je scherm, toon foto's en speel video's af op je tv. Gratis, zonder advertenties.
+Dezelfde wifi, meer niet
+Houd je iPhone en tv op dezelfde wifi. Geen kabels, geen extra kastjes.
+Werkt met je tv
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast en veel Samsung- en LG-tv's.
+In de volgende stap vraagt iOS om apparaten op je netwerk te zoeken. Tik op 'Sta toe' zodat de app je tv kan zien.
+Aan de slag
+Ga verder
+Sla over
+Gasten scannen deze code met hun telefooncamera
+Ze moeten op dezelfde wifi zitten. Foto's die ze sturen verschijnen op de tv.
+Nieuwe foto's automatisch tonen
+Feest beëindigen
+Vrienden sturen foto's van hun telefoon naar je tv. Geen app nodig: ze scannen gewoon een QR-code.
+Feest starten
+Voorbeeld van wat de tv toont
+Kies foto's
+Foto's: %lld
+Wissel foto elke
+Klok
+Weer
+Eenheden
+Het weer gebruikt eenmalig je globale locatie. Die wordt nooit bewaard of gedeeld.
+Fotolijst stoppen
+Toon foto's op tv
+Kies foto's uit je bibliotheek. Tik op een foto om hem te tonen, of start een diavoorstelling.
+%lld s
+Willekeurig
+Herhalen
+Foto %lld van %lld
+Gekoppeld
+Tik om te koppelen
+Zoeken naar Android TV en Google TV…
+Android TV en Google TV
+Werkt met Xiaomi, Sony, TCL, Philips, Hisense en Chromecast met Google TV. De tv moet op dezelfde wifi zitten.
+Voer de code van de tv in
+Er staat nu een code van 6 tekens op %@.
+Code
+Koppel
+OK
+Thema
+Accentkleur
+Weergave
+Feedback
+Trillen
+Geluiden
+Minder animaties
+Herinnering Niet storen
+Zuinig werkt het best op trage wifi. Hoog ziet er scherper uit op grote tv's.
+Snelheid diavoorstelling
+Full HD
+Fotokwaliteit
+Maximale compatibiliteit
+Zet video's om naar een formaat dat elke tv kan afspelen. Het starten duurt iets langer.
+Verbinding
+Automatisch opnieuw verbinden
+iPhone wakker houden
+Anonieme statistieken delen
+Taal en toegang
+Privacy
+Statistieken helpen ons de app te verbeteren. Ze bevatten nooit je foto's, video's of scherm.
+Over
+Beoordeel de app
+Deel met vrienden
+Zo werkt het
+Welkomstschermen tonen
+Versie
+Alle instellingen herstellen
+Altijd gratis. Geen abonnementen, geen aankopen, geen advertenties.
+Alle instellingen herstellen?
+Herstel
+Kies een video om op de tv af te spelen
+Video voorbereiden…
+Kies video
+Kies een andere video
+Als de tv zwart beeld of geen geluid geeft, zet dan 'Maximale compatibiliteit' aan in Instellingen → Video's.
+Kon de stream niet starten. Probeer het opnieuw.
+De slaaptimer heeft het scherm delen beëindigd.
+Scherm delen is gestopt.
+Start het delen of cast foto's en video's met één tik.
+Tik om te starten
+Delen
+Open Schermdeling.
+Stopt wat er op de tv speelt.
+Starten…
+Openen…
+Typ een sitenaam of plak een link
+Typ de sitenaam of plak bovenaan een link naar de pagina met de video en tik op Ga. Start de video op de pagina. Als de tv-knop blauw wordt, tik je op 'Afspelen op tv'. Video's die door de website beschermd zijn (bijvoorbeeld Netflix of YouTube) kunnen niet worden verstuurd.
+Stuur een probleemrapport
+Als iets niet werkt, stuur dit rapport naar de ontwikkelaar. Het bevat geen foto's, video's of persoonlijke gegevens.
+Versturen mislukt. Zorg dat je op dezelfde wifi zit als de tv en probeer het opnieuw.
+Opnieuw koppelen
+de tv reageerde niet
+De tv reageerde niet. Controleer of hij aan staat en probeer het opnieuw.
+Bladwijzers en geschiedenis
+Bladwijzers
+Recent geopend
+Tik op de ster om een site te bewaren. Bewaarde en recente sites verschijnen hier.
+Nog geen bladwijzers. Tik op de ster naast het adres om een site te bewaren.
+Sites die je opent verschijnen hier.
+Toon
+Geschiedenis
+Wis
+Zoom herstellen
+Vergrootglas
+Nummers, Spotify, YouTube Music
+Internetradio
+Duizenden gratis zenders
+PDF, dia's, vergrootglas
+Diavoorstelling met muziek
+Foto's, een nummer en vloeiende overgangen
+Tv-afstandsbediening
+Bedien je tv en open YouTube, Netflix en meer met één tik
+Voeg hieronder nummers, radio of een link toe
+Nummers toevoegen…
+Bestanden
+MP3, M4A, WAV en meer
+iPhone-muziekbibliotheek
+Nummers die je kocht of synchroniseerde
+Link
+Adres van een nummer of stream
+Muziek toevoegen
+Muziekdiensten op de tv
+Opent de app op je Android TV of Google TV met de afstandsbediening; kies daar je muziek. In Spotify op je iPhone kun je ook op de apparatenknop tikken om op de tv af te spelen. Apple Music-nummers zijn beschermd door Apple en kunnen niet door andere apps naar de tv worden gestuurd.
+Speel een link af
+https://…
+Annuleer
+Plak het adres van een nummer (MP3, M4A) of een internetradiostream.
+Sta toegang tot Media en Apple Music toe in iPhone-instellingen → Screen Mirror.
+%lld nummers zijn beschermd door Apple Music en kunnen niet naar de tv worden gestuurd.
+Dit lijkt geen link.
+%@ openen op de tv…
+Aan/uit
+Bron
+Modus
+Knoppen
+Touchpad
+Terug
+Home
+Spraak
+Terugspoelen
+Afspelen/pauze
+Vooruitspoelen
+Geluid uit
+Cijfers
+Menu
+Apps
+Een app opent alleen als hij op de tv is geïnstalleerd.
+Veeg om te bewegen, tik om te kiezen
+Zendernummers
+Tv-knop indrukken
+Drukt op een knop van de tv-afstandsbediening zonder de app te openen.
+Knop
+Tv-knop
+Volume omhoog
+Volume omlaag
+Open de tv-afstandsbediening of cast foto's en video's met één tik.
+Opent de tv-afstandsbediening.
+Tv afspelen/pauze
+Pauzeert of speelt af op de tv.
+Tv volume omhoog
+Zet de tv harder.
+Tv volume omlaag
+Zet de tv zachter.
+Volume en pauze voor je tv, direct op het beginscherm.
+Probeer opnieuw
+Geen zenders gevonden.
+Zenders van radio-browser.info, een gratis open lijst.
+Naam van zender
+Kon zenders niet laden. Controleer de internetverbinding.
+Favorieten
+Populair
+Resultaten
+Favoriet
+Verwijder
+Verwijder uit favorieten
+Voeg toe aan favorieten
+Verwijder uit bladwijzers
+Voeg toe aan bladwijzers
+Wijzig foto's
+Tot 60 foto's
+Foto's (%lld)
+Zonder nummer speelt de diavoorstelling zonder geluid.
+Het nummer herhaalt als het korter is dan de diavoorstelling.
+Stijl
+Overgang
+Zoom
+Vervagen
+Schuiven
+Elke foto
+Diavoorstelling maken…
+Maak en speel af op tv
+De iPhone maakt van je foto's en nummer een video met vloeiende overgangen, daarna speelt de tv die af.
+Dit nummer is beschermd door Apple Music en kan niet worden gebruikt.
+De diavoorstelling kon niet worden gemaakt. Probeer minder foto's.
+Open tv-afstandsbediening
+Gebruik de tv-afstandsbediening
+Eén keer koppelen, daarna bedien je je tv
+Open de afstandsbediening
+Tik op de grote kaart Tv-afstandsbediening en kies je tv.
+Voer de code in
+De eerste keer toont de tv een code. Typ die op je iPhone.
+Open apps met één tik
+Gebruik de knoppen YouTube, Netflix en andere om ze op de tv te openen.
+Toon foto's, video's, muziek en documenten op je tv en gebruik je iPhone als afstandsbediening. Gratis, zonder advertenties.
+Afspelen
+De tv reageert niet meer.

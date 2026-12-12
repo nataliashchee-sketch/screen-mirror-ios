@@ -1,0 +1,413 @@
+Hentikan
+Jeda
+Google Cast
+Smart TV (DLNA)
+TV tidak terhubung.
+TV tidak menjawab tepat waktu.
+TV tidak dapat membuka pemutar (%@).
+TV tidak dapat memutar ini (%@).
+Mulai Pencerminan Layar
+Membuka Pencerminan Layar agar Anda bisa menampilkan layar di TV.
+Tampilkan Foto di TV
+Mulai Bingkai Foto
+Cerminkan Layar
+Foto di TV
+Bingkai Foto
+Hentikan Transmisi
+Otomatis
+Terang
+Gelap
+iPhone Anda tidak terhubung ke Wi-Fi.
+TV tidak dapat membuka stream.
+Pencerminan Layar
+Hubungkan ke TV terlebih dahulu.
+Video
+Layar iPhone
+Dari %@
+Tamu
+Kirim foto ke TV
+Nama Anda
+Pilih foto
+Terkirim! Foto akan muncul di TV.
+TV menolak pemasangan (%lld).
+TV melaporkan kesalahan.
+Tidak dapat membuat kunci keamanan untuk remote.
+Tidak dapat menjangkau TV (%@).
+Kode tidak benar. Periksa layar TV dan coba lagi.
+Pasangkan remote dengan TV terlebih dahulu.
+Transmisi
+Panduan
+Pengaturan
+Cari atau masukkan situs web
+Video dari situs web
+Buka situs web dengan video lalu tekan putar. Saat video ditemukan, ketuk “Putar di TV”. Video yang dilindungi situs web (misalnya Netflix atau YouTube) tidak dapat dikirim.
+Belum ada video
+Putar di TV
+Browser
+Video di halaman ini
+Mikrofon
+Tampilkan tips
+Izinkan akses Jaringan Lokal
+Screen Mirror membutuhkannya untuk menemukan TV. Buka Pengaturan dan aktifkan Jaringan Lokal.
+Buka Pengaturan
+Mencari TV di Wi-Fi Anda…
+TV di sekitar
+iPhone dan TV harus berada di jaringan Wi-Fi yang sama.
+Putuskan
+TV tidak ditemukan?
+Pilih TV
+Selesai
+Cari lagi
+Dokumen dan presentasi
+Tampilkan file PDF, PowerPoint, Word, Excel, dan gambar di TV halaman demi halaman. Gambar di slide dan gunakan penunjuk laser.
+Pilih File
+Dokumen
+File ini tidak dapat dibuka.
+Berikutnya
+Geser
+Pena
+Spidol
+Laser
+Warna
+Hapus gambar
+Mulai di sini
+Transmisikan media Anda
+Bantuan
+Hubungkan ke TV Anda
+Cerminkan layar Anda
+Foto dan tayangan slide
+Putar video
+Tanya jawab
+Hanya 10 detik
+Seluruh layar, dengan suara
+Tampilkan kenangan di layar besar
+Dengan jeda dan putar mundur
+Solusi cepat yang selalu membantu
+Jeda, suara, privasi, dan lainnya
+Gunakan Wi-Fi yang sama
+Hubungkan iPhone ke jaringan Wi-Fi yang sama dengan TV.
+Nyalakan TV
+Smart TV dan Chromecast hanya ditemukan saat menyala.
+Ketuk tombol TV
+Di tab Transmisi, ketuk “Hubungkan ke TV” lalu pilih TV Anda dari daftar.
+Selesai!
+Centang hijau berarti Anda terhubung. Lain kali aplikasi terhubung sendiri.
+Hubungkan ke TV
+Pilih TV Anda terlebih dahulu.
+Buka Pencerminan Layar
+Ketuk kartu besar Pencerminan Layar, lalu “Mulai Mencerminkan”.
+Mulai Siaran
+iOS membuka jendela. Pastikan Screen Mirror dipilih lalu ketuk “Mulai Siaran”.
+Gunakan aplikasi apa saja
+Dalam beberapa detik TV menampilkan layar Anda. Buka aplikasi apa saja, akan dicerminkan dengan suara.
+Ketuk indikator merah di bagian atas layar, atau “Hentikan Pencerminan” di aplikasi.
+Buka Foto
+Di tab Transmisi, ketuk Foto lalu pilih gambar dari galeri.
+Ketuk untuk menampilkan
+Ketuk foto mana saja untuk menampilkannya di TV.
+Tayangan Slide
+Ketuk Tayangan Slide. Ubah kecepatan, acak, dan ulangi di Pengaturan.
+Pilih video
+Di tab Transmisi, ketuk Video lalu pilih video dari galeri.
+Kendalikan
+Jeda, putar mundur 10 detik, atau seret penggeser untuk melompat ke mana saja.
+Volume
+Gunakan penggeser volume di aplikasi untuk mengubah volume TV.
+Cara menggunakan Screen Mirror
+Langkah singkat dan mudah. Dalam kurang dari semenit Anda sudah menonton di layar besar.
+Wi-Fi yang sama
+Pastikan iPhone dan TV menggunakan jaringan Wi-Fi yang sama. Jaringan tamu dan beberapa router menghalangi perangkat saling melihat.
+Izinkan Jaringan Lokal
+Buka Pengaturan iPhone → Screen Mirror lalu aktifkan Jaringan Lokal.
+Mulai ulang TV
+Matikan TV lalu nyalakan lagi. Mencabut steker selama 10 detik lebih membantu.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, dan Chromecast langsung berfungsi. Di beberapa TV, buka aplikasi Chromecast built-in sekali.
+Samsung dan LG
+Aktifkan berbagi media (DLNA / “Bagikan konten” / “Pengelola koneksi perangkat”) di pengaturan TV.
+Matikan VPN
+VPN di iPhone dapat menyembunyikan TV. Matikan saat mentransmisikan.
+Tarik daftar TV ke bawah untuk mencari lagi.
+Juga terlihat di jaringan Anda: %@
+Buka Pengaturan iPhone
+Apakah aplikasi ini benar-benar gratis?
+Ya. Tanpa langganan, tanpa pembelian, dan tanpa iklan.
+Mengapa TV tertinggal beberapa detik?
+Pencerminan lewat Wi-Fi menggunakan stream video langsung. Jeda 2–4 detik itu normal dan tidak masalah untuk foto, video, dan presentasi.
+Tidak ada suara di TV
+Aktifkan “Suara dari aplikasi” di Pencerminan Layar. Beberapa aplikasi (misalnya layanan streaming) memblokir perekaman layar, sehingga tampil hitam atau diputar tanpa suara.
+Apakah orang lain melihat notifikasi saya?
+iOS menampilkan notifikasi di gambar yang dicerminkan. Aktifkan Jangan Ganggu atau Fokus sebelum mencerminkan untuk menyembunyikannya.
+Apakah memakai data seluler?
+Tidak. Semuanya langsung lewat Wi-Fi rumah Anda.
+TV apa saja yang didukung?
+Android TV, Google TV, dan semua TV dengan Chromecast bawaan (Xiaomi, Sony, Philips, TCL, Hisense, dan lainnya), perangkat Chromecast, serta banyak TV Samsung dan LG melalui DLNA.
+Transmisi ke TV
+Foto
+Gambar dan tayangan slide
+Video
+Dari galeri Anda
+PDF, slide, penunjuk laser
+Musik
+Lagu dengan sampul album
+Untuk momen spesial
+Mode Pesta
+Tamu mengirim foto lewat QR
+Remote
+Untuk Android TV dan Google TV
+Jam dan cuaca di TV
+Screen Mirror
+Terhubung
+Menghubungkan ke %@…
+Koneksi gagal
+Terhubung · Ketuk untuk mengganti
+Tunggu sebentar
+Ketuk untuk mencoba lagi
+Mencari di Wi-Fi Anda…
+TV ditemukan di sekitar: %lld
+Layar Anda ada di TV
+Tampilkan seluruh layar iPhone di TV, dengan suara
+Pertama, pilih TV Anda
+Lalu kembali dan mulai mencerminkan.
+Pilih
+Mulai Mencerminkan
+Hentikan Pencerminan
+Di jendela yang terbuka, ketuk “Mulai Siaran”. Untuk berhenti, ketuk indikator merah di bagian atas layar atau kembali ke sini.
+Kualitas
+Hemat
+Seimbang
+Tinggi
+Suara dari aplikasi
+Timer tidur
+Sembunyikan notifikasi dari TV
+Aktifkan Jangan Ganggu di Pusat Kontrol sebelum mencerminkan, agar pesan tidak muncul di layar besar.
+Gambar di TV tertinggal 2–4 detik dari ponsel. Itu normal untuk pencerminan lewat Wi-Fi dan cocok untuk foto, video, dan presentasi.
+Siap mencerminkan
+Tidak terhubung
+Ketuk “Mulai Siaran”
+Memulai stream…
+Pencerminan aktif
+Terjadi kesalahan
+TV: %@
+Pilih TV untuk memulai
+Pilih Screen Mirror di daftar lalu mulai.
+TV akan menampilkan layar Anda dalam beberapa detik.
+Buka aplikasi apa saja. Semua di layar Anda tampil di TV.
+Mati
+%lld mnt
+%lld jam
+Tidak ada yang diputar
+Pilih lagu dari File
+Tambah Lagu
+Lagu
+Tambahkan MP3, M4A, WAV, atau file musik lain dari aplikasi File. Lagu dari Apple Music dilindungi dan tidak dapat dikirim.
+Sedang di TV
+Volume TV
+iPhone Anda di layar besar
+Cerminkan layar, tampilkan foto, dan putar video di TV. Gratis, tanpa iklan.
+Wi-Fi yang sama, itu saja
+Biarkan iPhone dan TV di Wi-Fi yang sama. Tanpa kabel, tanpa kotak tambahan.
+Bekerja dengan TV Anda
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast, serta banyak TV Samsung dan LG.
+Di langkah berikutnya iOS meminta izin mencari perangkat di jaringan. Ketuk “Izinkan” agar aplikasi bisa melihat TV.
+Mulai
+Lanjutkan
+Lewati
+Tamu memindai kode ini dengan kamera ponsel
+Mereka harus di Wi-Fi yang sama. Foto yang mereka kirim muncul di TV.
+Tampilkan foto baru otomatis
+Akhiri Pesta
+Teman mengirim foto dari ponsel mereka ke TV Anda. Tanpa aplikasi: cukup pindai kode QR.
+Mulai Pesta
+Pratinjau tampilan TV
+Pilih Foto
+Foto: %lld
+Ganti foto setiap
+Jam
+Cuaca
+Satuan
+Cuaca menggunakan perkiraan lokasi Anda sekali. Tidak pernah disimpan atau dibagikan.
+Hentikan Bingkai Foto
+Tampilkan foto di TV
+Pilih foto dari galeri. Ketuk satu untuk menampilkannya, atau mulai tayangan slide.
+%lld dtk
+Acak
+Ulangi
+Foto %lld dari %lld
+Terpasang
+Ketuk untuk memasangkan
+Mencari Android TV dan Google TV…
+Android TV dan Google TV
+Bekerja dengan Xiaomi, Sony, TCL, Philips, Hisense, dan Chromecast dengan Google TV. TV harus di Wi-Fi yang sama.
+Masukkan kode dari TV
+Kode 6 karakter kini tampil di %@.
+Kode
+Pasangkan
+OK
+Tema
+Warna aksen
+Tampilan
+Umpan balik
+Getaran
+Suara
+Kurangi animasi
+Pengingat Jangan Ganggu
+Hemat paling baik untuk Wi-Fi lambat. Tinggi terlihat lebih tajam di TV besar.
+Kecepatan tayangan slide
+Full HD
+Kualitas foto
+Kompatibilitas maksimum
+Mengubah video ke format yang bisa diputar semua TV. Mulainya sedikit lebih lama.
+Koneksi
+Sambung ulang otomatis
+Jaga iPhone tetap aktif
+Bagikan statistik anonim
+Bahasa dan izin
+Privasi
+Statistik membantu kami meningkatkan aplikasi. Tidak pernah berisi foto, video, atau layar Anda.
+Tentang
+Beri nilai aplikasi
+Bagikan ke teman
+Cara menggunakan
+Tampilkan layar sambutan
+Versi
+Atur Ulang Semua Pengaturan
+Gratis selamanya. Tanpa langganan, tanpa pembelian, tanpa iklan.
+Atur ulang semua pengaturan?
+Atur ulang
+Pilih video untuk diputar di TV
+Menyiapkan video…
+Pilih Video
+Pilih Video Lain
+Jika TV menampilkan layar hitam atau tanpa suara, aktifkan “Kompatibilitas maksimum” di Pengaturan → Video.
+Tidak dapat memulai stream. Silakan coba lagi.
+Timer tidur menghentikan pencerminan layar.
+Pencerminan layar dihentikan.
+Mulai mencerminkan atau transmisikan foto dan video dengan sekali ketuk.
+Ketuk untuk memulai
+Cerminkan
+Buka Pencerminan Layar.
+Menghentikan yang sedang diputar di TV.
+Memulai…
+Membuka…
+Ketik nama situs atau tempel tautan
+Ketik nama situs atau tempel tautan halaman video di bagian atas lalu ketuk Buka. Putar video di halaman. Saat tombol TV berubah biru, ketuk “Putar di TV”. Video yang dilindungi situs web (misalnya Netflix atau YouTube) tidak dapat dikirim.
+Kirim laporan masalah
+Jika ada yang tidak berfungsi, kirim laporan ini ke pengembang. Laporan tidak berisi foto, video, atau data pribadi.
+Tidak dapat mengirim. Pastikan Anda di Wi-Fi yang sama dengan TV lalu coba lagi.
+Pasangkan lagi
+TV tidak menjawab
+TV tidak menjawab. Pastikan TV menyala lalu coba lagi.
+Bookmark dan Riwayat
+Bookmark
+Baru Dibuka
+Ketuk bintang untuk menyimpan situs. Situs tersimpan dan terbaru muncul di sini.
+Belum ada bookmark. Ketuk bintang di samping alamat untuk menyimpan situs.
+Situs yang Anda buka akan muncul di sini.
+Tampilkan
+Riwayat
+Hapus
+Atur ulang zoom
+Kaca Pembesar
+Lagu, Spotify, YouTube Music
+Radio Internet
+Ribuan stasiun gratis
+PDF, slide, kaca pembesar
+Tayangan Slide dengan Musik
+Foto, lagu, dan transisi halus
+Remote TV
+Kendalikan TV dan buka YouTube, Netflix, dan lainnya dengan sekali ketuk
+Tambahkan lagu, radio, atau tautan di bawah
+Menambahkan lagu…
+File
+MP3, M4A, WAV, dan lainnya
+Perpustakaan Musik iPhone
+Lagu yang Anda beli atau sinkronkan
+Tautan
+Alamat lagu atau stream
+Tambah Musik
+Layanan Musik di TV
+Membuka aplikasi di Android TV atau Google TV dengan remote, lalu pilih musik di sana. Di Spotify pada iPhone, Anda juga bisa mengetuk tombol perangkat untuk memutar di TV. Lagu Apple Music dilindungi oleh Apple dan tidak dapat dikirim ke TV oleh aplikasi lain.
+Putar tautan
+https://…
+Batal
+Tempel alamat lagu (MP3, M4A) atau stream radio internet.
+Izinkan akses ke Media & Apple Music di Pengaturan iPhone → Screen Mirror.
+Lagu dilindungi Apple Music: %lld. Tidak dapat dikirim ke TV.
+Ini sepertinya bukan tautan.
+Membuka %@ di TV…
+Daya
+Input
+Mode
+Tombol
+Touchpad
+Kembali
+Beranda
+Suara
+Putar mundur
+Putar/Jeda
+Maju cepat
+Bisukan
+Angka
+Menu
+Aplikasi
+Aplikasi hanya terbuka jika sudah terpasang di TV.
+Usap untuk menggerakkan, ketuk untuk memilih
+Nomor saluran
+Tekan Tombol TV
+Menekan tombol di remote TV tanpa membuka aplikasi.
+Tombol
+Tombol TV
+Volume Naik
+Volume Turun
+Buka remote TV atau transmisikan foto dan video dengan sekali ketuk.
+Membuka remote TV.
+TV Putar/Jeda
+Menjeda atau memutar di TV.
+TV Volume Naik
+Membuat TV lebih keras.
+TV Volume Turun
+Membuat TV lebih pelan.
+Volume dan jeda untuk TV, langsung di Layar Utama.
+Coba Lagi
+Tidak ada stasiun ditemukan.
+Stasiun dari radio-browser.info, direktori terbuka gratis.
+Nama stasiun
+Tidak dapat memuat stasiun. Periksa koneksi internet.
+Favorit
+Populer
+Hasil
+Favorit
+Hapus
+Hapus dari Favorit
+Tambahkan ke Favorit
+Hapus dari Bookmark
+Tambahkan ke Bookmark
+Ganti Foto
+Hingga 60 foto
+Foto (%lld)
+Tanpa lagu, tayangan slide diputar tanpa suara.
+Lagu diulang jika lebih pendek dari tayangan slide.
+Gaya
+Transisi
+Zoom
+Pudar
+Geser
+Setiap foto
+Membuat tayangan slide…
+Buat dan Putar di TV
+iPhone mengubah foto dan lagu Anda menjadi video dengan transisi halus, lalu TV memutarnya.
+Lagu ini dilindungi Apple Music dan tidak dapat digunakan.
+Tayangan slide tidak dapat dibuat. Coba lebih sedikit foto.
+Buka Remote TV
+Gunakan remote TV
+Pasangkan sekali, lalu kendalikan TV
+Buka remote
+Ketuk kartu besar Remote TV lalu pilih TV Anda.
+Masukkan kode
+Pertama kali, TV menampilkan kode. Ketik di iPhone Anda.
+Buka aplikasi dengan sekali ketuk
+Gunakan tombol YouTube, Netflix, dan lainnya untuk membukanya di TV.
+Tampilkan foto, video, musik, dan dokumen di TV, dan gunakan iPhone sebagai remote. Gratis, tanpa iklan.
+Pemutaran
+TV berhenti merespons.

@@ -1,0 +1,413 @@
+Oprește
+Pauză
+Google Cast
+Smart TV (DLNA)
+Televizorul nu este conectat.
+Televizorul nu a răspuns la timp.
+Televizorul nu a putut deschide playerul (%@).
+Televizorul nu a putut reda acest conținut (%@).
+Pornește oglindirea ecranului
+Deschide oglindirea ca să poți arăta ecranul pe televizor.
+Arată poze pe TV
+Pornește rama foto
+Oglindește ecranul
+Poze pe TV
+Ramă foto
+Oprește transmisia
+Automat
+Luminos
+Întunecat
+iPhone-ul nu este conectat la Wi-Fi.
+Televizorul nu a putut deschide fluxul.
+Oglindirea ecranului
+Conectează-te mai întâi la un televizor.
+Video
+Ecranul iPhone
+De la %@
+Invitat
+Trimite poze la televizor
+Numele tău
+Alege poze
+Trimise! Vor apărea pe televizor.
+Televizorul a refuzat asocierea (%lld).
+Televizorul a raportat o eroare.
+Nu s-a putut crea cheia de securitate pentru telecomandă.
+Televizorul nu a putut fi contactat (%@).
+Codul nu este corect. Verifică ecranul televizorului și încearcă din nou.
+Asociază mai întâi telecomanda cu televizorul.
+Transmite
+Ghid
+Setări
+Caută sau introdu un site
+Videoclipuri de pe site-uri
+Deschide un site cu un videoclip și apasă redare. Când videoclipul este găsit, atinge „Redă pe TV”. Videoclipurile protejate de site (de exemplu Netflix sau YouTube) nu pot fi trimise.
+Niciun videoclip încă
+Redă pe TV
+Browser
+Videoclipuri pe această pagină
+Microfon
+Arată sfaturi
+Permite accesul la rețeaua locală
+Screen Mirror are nevoie de el ca să găsească televizoare. Deschide Setări și activează Rețea locală.
+Deschide Setări
+Căutăm televizoare în rețeaua ta Wi-Fi…
+Televizoare din apropiere
+iPhone-ul și televizorul trebuie să fie în aceeași rețea Wi-Fi.
+Deconectează
+Nu găsești televizorul?
+Alege televizorul
+Gata
+Caută din nou
+Documente și prezentări
+Arată pe televizor fișiere PDF, PowerPoint, Word, Excel și imagini, pagină cu pagină. Desenează pe diapozitive și folosește un indicator laser.
+Alege fișierul
+Documente
+Fișierul nu a putut fi deschis.
+Înainte
+Mută
+Stilou
+Marker
+Laser
+Culoare
+Șterge desenul
+Începe aici
+Transmite-ți conținutul
+Ajutor
+Conectează-te la televizor
+Oglindește ecranul
+Poze și prezentări
+Redă videoclipuri
+Întrebări și răspunsuri
+Durează 10 secunde
+Tot ecranul, cu sunet
+Arată amintirile pe ecranul mare
+Cu pauză și derulare înapoi
+Soluții rapide care ajută mereu
+Întârziere, sunet, confidențialitate și altele
+Conectează-te la același Wi-Fi
+Conectează iPhone-ul la aceeași rețea Wi-Fi ca televizorul.
+Pornește televizorul
+Smart TV-urile și Chromecast sunt găsite doar când sunt pornite.
+Atinge butonul TV
+În fila Transmite, atinge „Conectează-te la un televizor” și alege-l din listă.
+Gata!
+O bifă verde înseamnă că ești conectat. Data viitoare aplicația se conectează singură.
+Conectează-te la un televizor
+Alege mai întâi televizorul.
+Deschide Oglindirea ecranului
+Atinge cardul mare Oglindirea ecranului, apoi „Pornește oglindirea”.
+Pornește difuzarea
+iOS deschide o fereastră. Asigură-te că Screen Mirror este selectat și atinge „Pornește difuzarea”.
+Folosește orice aplicație
+În câteva secunde televizorul arată ecranul tău. Deschide orice aplicație, este oglindită cu sunet.
+Atinge indicatorul roșu din partea de sus a ecranului sau „Oprește oglindirea” în aplicație.
+Deschide Poze
+În fila Transmite, atinge Poze și alege imagini din bibliotecă.
+Atinge pentru a arăta
+Atinge orice poză ca s-o arăți pe televizor.
+Prezentare
+Atinge Prezentare. Schimbă viteza, ordinea aleatorie și repetarea în Setări.
+Alege un videoclip
+În fila Transmite, atinge Videoclipuri și alege un videoclip din bibliotecă.
+Controlează-l
+Pune pauză, derulează înapoi 10 secunde sau trage cursorul oriunde.
+Volum
+Folosește cursorul de volum din aplicație ca să schimbi volumul televizorului.
+Cum folosești Screen Mirror
+Pași scurți și simpli. În mai puțin de un minut te uiți pe ecranul mare.
+Același Wi-Fi
+Verifică dacă iPhone-ul și televizorul folosesc aceeași rețea Wi-Fi. Rețelele pentru invitați și unele routere împiedică dispozitivele să se vadă între ele.
+Permite rețeaua locală
+Deschide Setările iPhone → Screen Mirror și activează Rețea locală.
+Repornește televizorul
+Oprește televizorul și pornește-l din nou. Scos din priză 10 secunde ajută și mai mult.
+Chromecast built-in
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL și Chromecast funcționează imediat. Pe unele televizoare deschide o dată aplicația Chromecast built-in.
+Samsung și LG
+Activează partajarea media (DLNA / „Partajare conținut” / „Manager conexiune dispozitive”) în setările televizorului.
+Oprește VPN-ul
+Un VPN pe iPhone poate ascunde televizorul. Oprește-l cât timp transmiți.
+Trage lista de televizoare în jos ca să cauți din nou.
+Văzut și în rețeaua ta: %@
+Deschide Setările iPhone
+Aplicația e chiar gratuită?
+Da. Fără abonamente, fără cumpărături și fără reclame.
+De ce televizorul e cu câteva secunde în urmă?
+Oglindirea prin Wi-Fi folosește un flux video live. O întârziere de 2–4 secunde e normală și nu contează pentru poze, videoclipuri și prezentări.
+Nu se aude sunet la televizor
+Activează „Sunet din aplicații” în Oglindirea ecranului. Unele aplicații (de exemplu serviciile de streaming) blochează înregistrarea ecranului, așa că arată negru sau redau fără sunet.
+Vor vedea alții notificările mele?
+iOS arată notificările în imaginea oglindită. Activează Nu deranja sau un mod Concentrare înainte de oglindire ca să le ascunzi.
+Folosește date mobile?
+Nu. Totul merge direct prin Wi-Fi-ul de acasă.
+Ce televizoare sunt compatibile?
+Android TV, Google TV și orice televizor cu Chromecast integrat (Xiaomi, Sony, Philips, TCL, Hisense și altele), adaptoare Chromecast și multe televizoare Samsung și LG prin DLNA.
+Pe televizor
+Poze
+Imagini și prezentări
+Videoclipuri
+Din galeria ta
+PDF, diapozitive, indicator laser
+Muzică
+Melodii cu copertă
+Pentru momente speciale
+Mod petrecere
+Invitații trimit poze prin QR
+Telecomandă
+Pentru Android TV și Google TV
+Ceas și vreme pe TV
+Screen Mirror
+Conectat
+Se conectează la %@…
+Conectarea a eșuat
+Conectat · Atinge pentru a schimba
+O clipă
+Atinge pentru a reîncerca
+Căutăm în rețeaua ta Wi-Fi…
+Televizoare găsite: %lld
+Ecranul tău e pe televizor
+Arată tot ecranul iPhone pe televizor, cu sunet
+Mai întâi alege televizorul
+Apoi revino și pornește oglindirea.
+Alege
+Pornește oglindirea
+Oprește oglindirea
+În fereastra care se deschide, atinge „Pornește difuzarea”. Ca să oprești, atinge indicatorul roșu de sus sau revino aici.
+Calitate
+Economic
+Echilibrat
+Înaltă
+Sunet din aplicații
+Temporizator oprire
+Ascunde notificările de pe televizor
+Activează Nu deranja în Centrul de control înainte de oglindire, ca mesajele să nu apară pe ecranul mare.
+Imaginea de pe televizor e cu 2–4 secunde în urma telefonului. E normal pentru oglindirea prin Wi-Fi și merge foarte bine pentru poze, videoclipuri și prezentări.
+Gata de oglindire
+Neconectat
+Atinge „Pornește difuzarea”
+Se pornește fluxul…
+Oglindirea e activă
+Ceva n-a mers bine
+TV: %@
+Alege un televizor ca să începi
+Alege Screen Mirror din listă și pornește.
+Televizorul îți va arăta ecranul în câteva secunde.
+Deschide orice aplicație. Tot ce e pe ecran apare pe televizor.
+Dezactivat
+%lld min
+%lld h
+Nu se redă nimic
+Alege melodii din Fișiere
+Adaugă melodii
+Melodii
+Adaugă MP3, M4A, WAV sau alte fișiere muzicale din aplicația Fișiere. Melodiile din Apple Music sunt protejate și nu pot fi trimise.
+Acum pe TV
+Volum TV
+iPhone-ul tău pe ecranul mare
+Oglindește ecranul, arată poze și redă videoclipuri pe televizor. Gratuit, fără reclame.
+Același Wi-Fi, atât
+Ține iPhone-ul și televizorul pe același Wi-Fi. Fără cabluri, fără cutii în plus.
+Funcționează cu televizorul tău
+Android TV, Google TV, Xiaomi, Sony, Philips, TCL, Chromecast și multe televizoare Samsung și LG.
+La pasul următor iOS cere permisiunea de a găsi dispozitive în rețea. Atinge „Permite” ca aplicația să vadă televizorul.
+Să începem
+Continuă
+Omite
+Invitații scanează acest cod cu camera telefonului
+Trebuie să fie pe același Wi-Fi. Pozele trimise apar pe televizor.
+Arată automat pozele noi
+Încheie petrecerea
+Prietenii trimit poze de pe telefoanele lor pe televizorul tău. Nu au nevoie de aplicație: doar scanează un cod QR.
+Pornește petrecerea
+Previzualizare a televizorului
+Alege poze
+Poze: %lld
+Schimbă poza la fiecare
+Ceas
+Vreme
+Unități
+Vremea folosește o dată locația ta aproximativă. Nu e salvată și nici partajată niciodată.
+Oprește rama foto
+Arată poze pe TV
+Alege poze din bibliotecă. Atinge una ca s-o arăți sau pornește o prezentare.
+%lld s
+Aleatoriu
+Repetă
+Poza %lld din %lld
+Asociat
+Atinge pentru asociere
+Căutăm Android TV și Google TV…
+Android TV și Google TV
+Funcționează cu Xiaomi, Sony, TCL, Philips, Hisense și Chromecast cu Google TV. Televizorul trebuie să fie pe același Wi-Fi.
+Introdu codul de pe televizor
+Un cod de 6 caractere apare acum pe %@.
+Cod
+Asociază
+OK
+Temă
+Culoare de accent
+Aspect
+Feedback
+Vibrații
+Sunete
+Reduce animațiile
+Memento Nu deranja
+Economic merge cel mai bine pe Wi-Fi lent. Înaltă arată mai clar pe televizoare mari.
+Viteza prezentării
+Full HD
+Calitatea pozelor
+Compatibilitate maximă
+Convertește videoclipurile într-un format pe care îl redă orice televizor. Pornirea durează puțin mai mult.
+Conexiune
+Reconectare automată
+Ține iPhone-ul treaz
+Trimite statistici anonime
+Limbă și permisiuni
+Confidențialitate
+Statisticile ne ajută să îmbunătățim aplicația. Nu includ niciodată pozele, videoclipurile sau ecranul tău.
+Despre
+Evaluează aplicația
+Trimite prietenilor
+Cum se folosește
+Arată ecranele de bun venit
+Versiune
+Resetează toate setările
+Gratuit pentru totdeauna. Fără abonamente, fără cumpărături, fără reclame.
+Resetezi toate setările?
+Resetează
+Alege un videoclip ca să-l redai pe televizor
+Se pregătește videoclipul…
+Alege videoclip
+Alege alt videoclip
+Dacă televizorul arată ecran negru sau nu are sunet, activează „Compatibilitate maximă” în Setări → Videoclipuri.
+Fluxul nu a putut porni. Încearcă din nou.
+Temporizatorul a oprit oglindirea ecranului.
+Oglindirea ecranului s-a oprit.
+Pornește oglindirea sau transmite poze și videoclipuri dintr-o atingere.
+Atinge pentru a porni
+Oglindește
+Deschide Oglindirea ecranului.
+Oprește ce se redă pe televizor.
+Se pornește…
+Se deschide…
+Scrie numele unui site sau lipește un link
+Scrie sus numele site-ului sau lipește linkul paginii cu videoclipul și atinge Mergi. Pornește videoclipul pe pagină. Când butonul TV devine albastru, atinge „Redă pe TV”. Videoclipurile protejate de site (de exemplu Netflix sau YouTube) nu pot fi trimise.
+Trimite un raport de problemă
+Dacă ceva nu funcționează, trimite acest raport dezvoltatorului. Nu conține poze, videoclipuri sau date personale.
+Nu s-a putut trimite. Asigură-te că ești pe același Wi-Fi ca televizorul și încearcă din nou.
+Asociază din nou
+televizorul nu a răspuns
+Televizorul nu a răspuns. Asigură-te că e pornit și încearcă din nou.
+Marcaje și istoric
+Marcaje
+Deschise recent
+Atinge steaua ca să salvezi un site. Site-urile salvate și recente apar aici.
+Niciun marcaj încă. Atinge steaua de lângă adresă ca să salvezi un site.
+Site-urile pe care le deschizi apar aici.
+Arată
+Istoric
+Șterge
+Resetează zoomul
+Lupă
+Melodii, Spotify, YouTube Music
+Radio pe internet
+Mii de posturi gratuite
+PDF, diapozitive, lupă
+Prezentare cu muzică
+Poze, o melodie și tranziții line
+Telecomandă TV
+Controlează televizorul și deschide YouTube, Netflix și altele dintr-o atingere
+Adaugă mai jos melodii, radio sau un link
+Se adaugă melodiile…
+Fișiere
+MP3, M4A, WAV și altele
+Biblioteca muzicală iPhone
+Melodii cumpărate sau sincronizate
+Link
+Adresa unei melodii sau a unui flux
+Adaugă muzică
+Servicii de muzică pe TV
+Deschide aplicația pe Android TV sau Google TV cu telecomanda, apoi alege muzica acolo. În Spotify pe iPhone poți atinge și butonul de dispozitive ca să redai pe televizor. Melodiile Apple Music sunt protejate de Apple și nu pot fi trimise pe televizor de alte aplicații.
+Redă un link
+https://…
+Anulează
+Lipește adresa unei melodii (MP3, M4A) sau a unui flux de radio pe internet.
+Permite accesul la Media și Apple Music în Setările iPhone → Screen Mirror.
+Melodii protejate de Apple Music: %lld. Nu pot fi trimise pe televizor.
+Nu pare a fi un link.
+Se deschide %@ pe televizor…
+Pornire
+Sursă
+Mod
+Butoane
+Touchpad
+Înapoi
+Acasă
+Voce
+Derulează înapoi
+Redare/pauză
+Derulează înainte
+Fără sunet
+Cifre
+Meniu
+Aplicații
+O aplicație se deschide doar dacă e instalată pe televizor.
+Glisează ca să muți, atinge ca să alegi
+Numere de canal
+Apasă un buton TV
+Apasă un buton al telecomenzii TV fără să deschidă aplicația.
+Buton
+Buton TV
+Volum mai tare
+Volum mai încet
+Deschide telecomanda TV sau transmite poze și videoclipuri dintr-o atingere.
+Deschide telecomanda TV.
+TV redare/pauză
+Pune pauză sau redă pe televizor.
+TV volum mai tare
+Dă televizorul mai tare.
+TV volum mai încet
+Dă televizorul mai încet.
+Volum și pauză pentru televizor, direct pe ecranul principal.
+Încearcă din nou
+Nu s-au găsit posturi.
+Posturi de pe radio-browser.info, un catalog deschis și gratuit.
+Numele postului
+Posturile nu s-au putut încărca. Verifică conexiunea la internet.
+Favorite
+Populare
+Rezultate
+Favorit
+Elimină
+Elimină din favorite
+Adaugă la favorite
+Elimină din marcaje
+Adaugă la marcaje
+Schimbă pozele
+Până la 60 de poze
+Poze (%lld)
+Fără melodie, prezentarea rulează fără sunet.
+Melodia se repetă dacă e mai scurtă decât prezentarea.
+Stil
+Tranziție
+Zoom
+Estompare
+Glisare
+Fiecare poză
+Se creează prezentarea…
+Creează și redă pe TV
+iPhone-ul transformă pozele și melodia într-un videoclip cu tranziții line, apoi televizorul îl redă.
+Această melodie e protejată de Apple Music și nu poate fi folosită.
+Prezentarea nu a putut fi creată. Încearcă mai puține poze.
+Deschide telecomanda TV
+Folosește telecomanda TV
+Asociază o dată, apoi controlează televizorul
+Deschide telecomanda
+Atinge cardul mare Telecomandă TV și alege televizorul.
+Introdu codul
+Prima dată televizorul arată un cod. Scrie-l pe iPhone.
+Deschide aplicații dintr-o atingere
+Folosește butoanele YouTube, Netflix și altele ca să le deschizi pe televizor.
+Arată poze, videoclipuri, muzică și documente pe televizor și folosește iPhone-ul ca telecomandă. Gratuit, fără reclame.
+Redare
+Televizorul nu mai răspunde.
