@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Le téléviseur n’a pas répondu à temps.";
 "The TV could not open the player (%@)." = "Le téléviseur n’a pas pu ouvrir le lecteur (%@).";
 "The TV could not play this (%@)." = "Le téléviseur n’a pas pu lire ce contenu (%@).";
-"Start Screen Mirroring" = "Lancer la recopie de l’écran";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Ouvre la recopie de l’écran pour afficher votre écran sur le téléviseur.";
+"Start TV Casting" = "Lancer la recopie de l’écran";
+"Opens TV Casting so you can show your screen on the TV." = "Ouvre la recopie de l’écran pour afficher votre écran sur le téléviseur.";
 "Show Photos on TV" = "Afficher des photos sur la TV";
 "Start Photo Frame" = "Lancer le cadre photo";
 "Mirror Screen" = "Recopier l’écran";
@@ -19,7 +19,7 @@
 "Dark" = "Sombre";
 "Your iPhone is not connected to Wi-Fi." = "Votre iPhone n’est pas connecté au Wi-Fi.";
 "The TV could not open the stream." = "Le téléviseur n’a pas pu ouvrir le flux.";
-"Screen Mirroring" = "Recopie de l’écran";
+"TV Casting" = "Recopie de l’écran";
 "Connect to a TV first." = "Connectez-vous d’abord à un téléviseur.";
 "Video" = "Vidéo";
 "iPhone Screen" = "Écran de l’iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Micro";
 "Show tips" = "Afficher les astuces";
 "Allow Local Network access" = "Autoriser l’accès au réseau local";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».";
 "Open Settings" = "Ouvrir Réglages";
 "Looking for TVs on your Wi-Fi…" = "Recherche de téléviseurs sur votre Wi-Fi…";
 "TVs nearby" = "Téléviseurs à proximité";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Une coche verte indique que vous êtes connecté. La prochaine fois, l’app se connecte toute seule.";
 "Connect to a TV" = "Se connecter à un téléviseur";
 "Choose your TV first." = "Choisissez d’abord votre téléviseur.";
-"Open Screen Mirroring" = "Ouvrez la recopie de l’écran";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Touchez la grande carte Recopie de l’écran, puis « Lancer la recopie ».";
+"Open TV Casting" = "Ouvrez la recopie de l’écran";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Touchez la grande carte Recopie de l’écran, puis « Lancer la recopie ».";
 "Start Broadcast" = "Commencer la diffusion";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS ouvre une fenêtre. Vérifiez que Screen Mirror est sélectionné et touchez « Commencer la diffusion ».";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS ouvre une fenêtre. Vérifiez que TV Cast est sélectionné et touchez « Commencer la diffusion ».";
 "Use any app" = "Utilisez n’importe quelle app";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "En quelques secondes, la TV affiche votre écran. Ouvrez n’importe quelle app, elle est recopiée avec le son.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Touchez l’indicateur rouge en haut de l’écran ou « Arrêter la recopie » dans l’app.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Mettez en pause, reculez de 10 secondes ou faites glisser le curseur n’importe où.";
 "Volume" = "Volume";
 "Use the volume slider in the app to change the TV volume." = "Utilisez le curseur de volume de l’app pour régler le son de la TV.";
-"How to use Screen Mirror" = "Comment utiliser Screen Mirror";
+"How to use TV Cast" = "Comment utiliser TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Des étapes courtes et simples. Vous regarderez sur grand écran en moins d’une minute.";
 "Same Wi-Fi" = "Même réseau Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Vérifiez que l’iPhone et la TV utilisent le même Wi-Fi. Les réseaux invités et certains routeurs empêchent les appareils de se voir.";
 "Allow Local Network" = "Autorisez le réseau local";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Ouvrez Réglages de l’iPhone → Screen Mirror et activez « Réseau local ».";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Ouvrez Réglages de l’iPhone → TV Cast et activez « Réseau local ».";
 "Restart the TV" = "Redémarrez le téléviseur";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Éteignez puis rallumez la TV. La débrancher 10 secondes aide encore plus.";
 "Chromecast built-in" = "Chromecast intégré";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Pourquoi la TV a-t-elle quelques secondes de retard ?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "La recopie via Wi-Fi utilise un flux vidéo en direct. Un délai de 2 à 4 secondes est normal et ne gêne pas pour les photos, vidéos et présentations.";
 "There is no sound on the TV" = "Pas de son sur la TV";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Activez « Son des apps » dans Recopie de l’écran. Certaines apps (par exemple de streaming) bloquent l’enregistrement et affichent du noir ou jouent sans son.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Activez « Son des apps » dans Recopie de l’écran. Certaines apps (par exemple de streaming) bloquent l’enregistrement et affichent du noir ou jouent sans son.";
 "Will people see my notifications?" = "Les autres verront-ils mes notifications ?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS affiche les notifications dans l’image recopiée. Activez Ne pas déranger ou un mode de concentration avant de recopier pour les masquer.";
 "Does it use mobile data?" = "Est-ce que ça consomme des données mobiles ?";
@@ -156,7 +156,7 @@
 "Remote" = "Télécommande";
 "For Android TV and Google TV" = "Pour Android TV et Google TV";
 "Clock and weather on TV" = "Horloge et météo sur la TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Connecté";
 "Connecting to %@…" = "Connexion à %@…";
 "Connection failed" = "Échec de la connexion";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Une erreur s’est produite";
 "TV: %@" = "TV : %@";
 "Choose a TV to begin" = "Choisissez un téléviseur pour commencer";
-"Pick Screen Mirror in the list and start." = "Choisissez Screen Mirror dans la liste et lancez.";
+"Pick TV Cast in the list and start." = "Choisissez TV Cast dans la liste et lancez.";
 "The TV will show your screen in a few seconds." = "La TV affichera votre écran dans quelques secondes.";
 "Open any app. Everything on your screen is shown on the TV." = "Ouvrez n’importe quelle app. Tout votre écran s’affiche sur la TV.";
 "Off" = "Désactivée";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Recopie, photos et vidéos sur la TV en un geste.";
 "Tap to start" = "Touchez pour démarrer";
 "Mirror" = "Recopier";
-"Open Screen Mirroring." = "Ouvrir la recopie de l’écran.";
+"Open TV Casting." = "Ouvrir la recopie de l’écran.";
 "Stops what is playing on the TV." = "Arrête ce qui est lu sur la TV.";
 "Starting…" = "Démarrage…";
 "Opening…" = "Ouverture…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Annuler";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Collez l'adresse d'un morceau (MP3, M4A) ou d'un flux de radio Internet.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Autorisez l'accès à « Médias et Apple Music » dans Réglages de l'iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Autorisez l'accès à « Médias et Apple Music » dans Réglages de l'iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld morceaux sont protégés par Apple Music et ne peuvent pas être envoyés à la TV.";
 "This doesn’t look like a link." = "Ceci ne ressemble pas à un lien.";
 "Opening %@ on the TV…" = "Ouverture de %@ sur la TV…";

@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Телевизор не ответил вовремя.";
 "The TV could not open the player (%@)." = "Телевизор не смог открыть плеер (%@).";
 "The TV could not play this (%@)." = "Телевизор не смог воспроизвести это (%@).";
-"Start Screen Mirroring" = "Начать повтор экрана";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Открывает повтор экрана, чтобы показать экран на телевизоре.";
+"Start TV Casting" = "Начать повтор экрана";
+"Opens TV Casting so you can show your screen on the TV." = "Открывает повтор экрана, чтобы показать экран на телевизоре.";
 "Show Photos on TV" = "Показать фото на ТВ";
 "Start Photo Frame" = "Запустить фоторамку";
 "Mirror Screen" = "Повтор экрана";
@@ -19,7 +19,7 @@
 "Dark" = "Тёмная";
 "Your iPhone is not connected to Wi-Fi." = "iPhone не подключён к Wi-Fi.";
 "The TV could not open the stream." = "Телевизор не смог открыть поток.";
-"Screen Mirroring" = "Повтор экрана";
+"TV Casting" = "Повтор экрана";
 "Connect to a TV first." = "Сначала подключитесь к телевизору.";
 "Video" = "Видео";
 "iPhone Screen" = "Экран iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Микрофон";
 "Show tips" = "Показывать подсказки";
 "Allow Local Network access" = "Разрешите доступ к локальной сети";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Он нужен Screen Mirror, чтобы находить телевизоры. Откройте Настройки и включите «Локальная сеть».";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "Он нужен TV Cast, чтобы находить телевизоры. Откройте Настройки и включите «Локальная сеть».";
 "Open Settings" = "Открыть Настройки";
 "Looking for TVs on your Wi-Fi…" = "Ищем телевизоры в вашей сети Wi-Fi…";
 "TVs nearby" = "Телевизоры рядом";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Зелёная галочка означает, что вы подключены. В следующий раз приложение подключится само.";
 "Connect to a TV" = "Подключиться к телевизору";
 "Choose your TV first." = "Сначала выберите телевизор.";
-"Open Screen Mirroring" = "Откройте повтор экрана";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Нажмите большую карточку «Повтор экрана», затем «Начать повтор».";
+"Open TV Casting" = "Откройте повтор экрана";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Нажмите большую карточку «Повтор экрана», затем «Начать повтор».";
 "Start Broadcast" = "Начать трансляцию";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS откроет окно. Убедитесь, что выбран Screen Mirror, и нажмите «Начать трансляцию».";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS откроет окно. Убедитесь, что выбран TV Cast, и нажмите «Начать трансляцию».";
 "Use any app" = "Используйте любое приложение";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Через несколько секунд телевизор покажет ваш экран. Откройте любое приложение — оно повторяется со звуком.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Нажмите красный индикатор вверху экрана или «Остановить повтор» в приложении.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Пауза, перемотка на 10 секунд назад или перетащите ползунок в любое место.";
 "Volume" = "Громкость";
 "Use the volume slider in the app to change the TV volume." = "Меняйте громкость телевизора ползунком в приложении.";
-"How to use Screen Mirror" = "Как пользоваться Screen Mirror";
+"How to use TV Cast" = "Как пользоваться TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Короткие простые шаги. Меньше чем через минуту вы будете смотреть на большом экране.";
 "Same Wi-Fi" = "Одна сеть Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Проверьте, что iPhone и телевизор в одной сети Wi-Fi. Гостевые сети и некоторые роутеры не дают устройствам видеть друг друга.";
 "Allow Local Network" = "Разрешите локальную сеть";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Откройте Настройки iPhone → Screen Mirror и включите «Локальная сеть».";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Откройте Настройки iPhone → TV Cast и включите «Локальная сеть».";
 "Restart the TV" = "Перезапустите телевизор";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Выключите и снова включите телевизор. Ещё лучше — отключить его от розетки на 10 секунд.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Почему телевизор отстаёт на несколько секунд?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Повтор экрана по Wi-Fi — это прямой видеопоток. Задержка 2–4 секунды нормальна и не мешает фото, видео и презентациям.";
 "There is no sound on the TV" = "На телевизоре нет звука";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Включите «Звук из приложений» в повторе экрана. Некоторые приложения (например, стриминговые сервисы) запрещают запись экрана, поэтому показывают чёрный экран или играют без звука.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Включите «Звук из приложений» в повторе экрана. Некоторые приложения (например, стриминговые сервисы) запрещают запись экрана, поэтому показывают чёрный экран или играют без звука.";
 "Will people see my notifications?" = "Увидят ли люди мои уведомления?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS показывает уведомления в повторяемой картинке. Включите «Не беспокоить» или фокусирование перед повтором, чтобы скрыть их.";
 "Does it use mobile data?" = "Тратит ли приложение мобильный интернет?";
@@ -156,7 +156,7 @@
 "Remote" = "Пульт";
 "For Android TV and Google TV" = "Для Android TV и Google TV";
 "Clock and weather on TV" = "Часы и погода на ТВ";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Подключено";
 "Connecting to %@…" = "Подключение к %@…";
 "Connection failed" = "Не удалось подключиться";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Что-то пошло не так";
 "TV: %@" = "ТВ: %@";
 "Choose a TV to begin" = "Выберите телевизор, чтобы начать";
-"Pick Screen Mirror in the list and start." = "Выберите Screen Mirror в списке и начните.";
+"Pick TV Cast in the list and start." = "Выберите TV Cast в списке и начните.";
 "The TV will show your screen in a few seconds." = "Через несколько секунд телевизор покажет ваш экран.";
 "Open any app. Everything on your screen is shown on the TV." = "Откройте любое приложение. Всё на экране показывается на телевизоре.";
 "Off" = "Выкл.";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Начните повтор или транслируйте фото и видео одним нажатием.";
 "Tap to start" = "Нажмите, чтобы начать";
 "Mirror" = "Повтор";
-"Open Screen Mirroring." = "Открыть повтор экрана.";
+"Open TV Casting." = "Открыть повтор экрана.";
 "Stops what is playing on the TV." = "Останавливает то, что играет на телевизоре.";
 "Starting…" = "Запуск…";
 "Opening…" = "Открытие…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Отменить";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Вставьте адрес песни (MP3, M4A) или потока интернет-радио.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Разрешите доступ к «Медиа и Apple Music» в Настройки iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Разрешите доступ к «Медиа и Apple Music» в Настройки iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Песен, защищённых Apple Music: %lld. Их нельзя отправить на телевизор.";
 "This doesn’t look like a link." = "Это не похоже на ссылку.";
 "Opening %@ on the TV…" = "Открываем %@ на телевизоре…";

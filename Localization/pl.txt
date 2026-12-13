@@ -48,7 +48,7 @@ Filmy na tej stronie
 Mikrofon
 Pokaż wskazówki
 Zezwól na dostęp do sieci lokalnej
-Screen Mirror potrzebuje go do znajdowania telewizorów. Otwórz Ustawienia i włącz Sieć lokalną.
+TV Cast potrzebuje go do znajdowania telewizorów. Otwórz Ustawienia i włącz Sieć lokalną.
 Otwórz Ustawienia
 Szukanie telewizorów w Twojej sieci Wi-Fi…
 Telewizory w pobliżu
@@ -97,7 +97,7 @@ Najpierw wybierz telewizor.
 Otwórz Dublowanie ekranu
 Stuknij dużą kartę Dublowanie ekranu, a potem „Rozpocznij dublowanie”.
 Rozpocznij transmisję
-iOS otworzy okno. Upewnij się, że wybrano Screen Mirror, i stuknij „Rozpocznij transmisję”.
+iOS otworzy okno. Upewnij się, że wybrano TV Cast, i stuknij „Rozpocznij transmisję”.
 Używaj dowolnej aplikacji
 Po kilku sekundach telewizor pokaże Twój ekran. Otwórz dowolną aplikację: jest dublowana z dźwiękiem.
 Stuknij czerwony wskaźnik u góry ekranu lub „Zatrzymaj dublowanie” w aplikacji.
@@ -113,12 +113,12 @@ Steruj nim
 Wstrzymaj, cofnij o 10 sekund lub przeciągnij suwak, aby przeskoczyć w dowolne miejsce.
 Głośność
 Użyj suwaka głośności w aplikacji, aby zmienić głośność telewizora.
-Jak używać Screen Mirror
+Jak używać TV Cast
 Krótkie, proste kroki. W mniej niż minutę będziesz oglądać na dużym ekranie.
 To samo Wi-Fi
 Sprawdź, czy iPhone i telewizor są w tej samej sieci Wi-Fi. Sieci dla gości i niektóre routery blokują widoczność urządzeń.
 Zezwól na sieć lokalną
-Otwórz Ustawienia iPhone’a → Screen Mirror i włącz Sieć lokalną.
+Otwórz Ustawienia iPhone’a → TV Cast i włącz Sieć lokalną.
 Uruchom ponownie TV
 Wyłącz i włącz telewizor. Odłączenie go od zasilania na 10 sekund pomaga jeszcze bardziej.
 Wbudowany Chromecast
@@ -156,7 +156,7 @@ Goście wysyłają zdjęcia przez kod QR
 Pilot
 Do Android TV i Google TV
 Zegar i pogoda na TV
-Screen Mirror
+TV Cast
 Połączono
 Łączenie z %@…
 Nie udało się połączyć
@@ -190,7 +190,7 @@ Dublowanie włączone
 Coś poszło nie tak
 TV: %@
 Wybierz telewizor, aby zacząć
-Wybierz Screen Mirror z listy i rozpocznij.
+Wybierz TV Cast z listy i rozpocznij.
 Telewizor pokaże Twój ekran za kilka sekund.
 Otwórz dowolną aplikację. Wszystko na ekranie jest pokazywane na TV.
 Wył.
@@ -332,7 +332,7 @@ Odtwórz link
 https://…
 Anuluj
 Wklej adres utworu (MP3, M4A) lub strumienia radia internetowego.
-Zezwól na dostęp do „Multimedia i Apple Music” w Ustawieniach iPhone'a → Screen Mirror.
+Zezwól na dostęp do „Multimedia i Apple Music” w Ustawieniach iPhone'a → TV Cast.
 Utwory chronione przez Apple Music, których nie można wysłać na telewizor: %lld.
 To nie wygląda na link.
 Otwieranie %@ na telewizorze…

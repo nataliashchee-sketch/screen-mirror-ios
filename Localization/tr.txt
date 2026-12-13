@@ -48,7 +48,7 @@ Bu sayfadaki videolar
 Mikrofon
 İpuçlarını göster
 Yerel Ağ erişimine izin ver
-Screen Mirror TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.
+TV Cast TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.
 Ayarlar’ı Aç
 Wi-Fi’nde TV aranıyor…
 Yakındaki TV’ler
@@ -97,7 +97,7 @@ Bir TV’ye bağlan
 Ekran Yansıtma’yı aç
 Büyük Ekran Yansıtma kartına, ardından “Yansıtmayı Başlat”a dokun.
 Yayını Başlat
-iOS bir pencere açar. Screen Mirror’ın seçili olduğundan emin ol ve “Yayını Başlat”a dokun.
+iOS bir pencere açar. TV Cast’ın seçili olduğundan emin ol ve “Yayını Başlat”a dokun.
 Herhangi bir uygulamayı kullan
 Birkaç saniye içinde TV ekranını gösterir. Herhangi bir uygulamayı aç, sesiyle birlikte yansıtılır.
 Ekranın üstündeki kırmızı göstergeye veya uygulamadaki “Yansıtmayı Durdur”a dokun.
@@ -113,12 +113,12 @@ Kontrol et
 Duraklat, 10 saniye geri sar veya kaydırıcıyı sürükleyerek istediğin yere atla.
 Ses
 TV’nin sesini değiştirmek için uygulamadaki ses kaydırıcısını kullan.
-Screen Mirror nasıl kullanılır
+TV Cast nasıl kullanılır
 Kısa ve basit adımlar. Bir dakikadan kısa sürede büyük ekranda izleyeceksin.
 Aynı Wi-Fi
 iPhone ve TV’nin aynı Wi-Fi ağını kullandığını kontrol et. Misafir ağları ve bazı modemler cihazların birbirini görmesini engeller.
 Yerel Ağ’a izin ver
-iPhone Ayarlar → Screen Mirror’ı aç ve Yerel Ağ’ı aç.
+iPhone Ayarlar → TV Cast’ı aç ve Yerel Ağ’ı aç.
 TV’yi yeniden başlat
 TV’yi kapatıp aç. 10 saniye fişten çekmek daha da çok yardımcı olur.
 Dahili Chromecast
@@ -156,7 +156,7 @@ Misafirler QR ile fotoğraf gönderir
 Kumanda
 Android TV ve Google TV için
 TV’de saat ve hava durumu
-Screen Mirror
+TV Cast
 Bağlandı
 %@ cihazına bağlanılıyor…
 Bağlantı başarısız
@@ -190,7 +190,7 @@ Yansıtma açık
 Bir şeyler ters gitti
 TV: %@
 Başlamak için bir TV seç
-Listeden Screen Mirror’ı seç ve başlat.
+Listeden TV Cast’ı seç ve başlat.
 TV birkaç saniye içinde ekranını gösterecek.
 Herhangi bir uygulamayı aç. Ekranındaki her şey TV’de gösterilir.
 Kapalı
@@ -332,7 +332,7 @@ Bağlantıyı çal
 https://…
 Vazgeç
 Bir şarkının (MP3, M4A) veya internet radyosu yayınının adresini yapıştırın.
-iPhone Ayarlar → Screen Mirror'da "Medya ve Apple Music" erişimine izin verin.
+iPhone Ayarlar → TV Cast'da "Medya ve Apple Music" erişimine izin verin.
 %lld şarkı Apple Music tarafından korunuyor ve TV'ye gönderilemez.
 Bu bir bağlantıya benzemiyor.
 %@ TV'de açılıyor…

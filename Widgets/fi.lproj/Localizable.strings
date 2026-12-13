@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Televisio ei vastannut ajoissa.";
 "The TV could not open the player (%@)." = "Televisio ei voinut avata soitinta (%@).";
 "The TV could not play this (%@)." = "Televisio ei voinut toistaa tätä (%@).";
-"Start Screen Mirroring" = "Aloita näytön peilaus";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Avaa näytön peilauksen, jotta voit näyttää näytön televisiossa.";
+"Start TV Casting" = "Aloita näytön peilaus";
+"Opens TV Casting so you can show your screen on the TV." = "Avaa näytön peilauksen, jotta voit näyttää näytön televisiossa.";
 "Show Photos on TV" = "Näytä kuvat televisiossa";
 "Start Photo Frame" = "Käynnistä valokuvakehys";
 "Mirror Screen" = "Peilaa näyttö";
@@ -19,7 +19,7 @@
 "Dark" = "Tumma";
 "Your iPhone is not connected to Wi-Fi." = "iPhone ei ole yhteydessä Wi-Fiin.";
 "The TV could not open the stream." = "Televisio ei voinut avata striimiä.";
-"Screen Mirroring" = "Näytön peilaus";
+"TV Casting" = "Näytön peilaus";
 "Connect to a TV first." = "Yhdistä ensin televisioon.";
 "Video" = "Video";
 "iPhone Screen" = "iPhonen näyttö";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofoni";
 "Show tips" = "Näytä vinkit";
 "Allow Local Network access" = "Salli lähiverkon käyttö";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror tarvitsee sitä löytääkseen televisiot. Avaa Asetukset ja laita Lähiverkko päälle.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast tarvitsee sitä löytääkseen televisiot. Avaa Asetukset ja laita Lähiverkko päälle.";
 "Open Settings" = "Avaa Asetukset";
 "Looking for TVs on your Wi-Fi…" = "Etsitään televisioita Wi-Fi-verkostasi…";
 "TVs nearby" = "Lähellä olevat televisiot";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Vihreä valintamerkki tarkoittaa, että olet yhteydessä. Ensi kerralla appi yhdistää itse.";
 "Connect to a TV" = "Yhdistä televisioon";
 "Choose your TV first." = "Valitse ensin televisio.";
-"Open Screen Mirroring" = "Avaa Näytön peilaus";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Napauta isoa Näytön peilaus -korttia ja sitten ”Aloita peilaus”.";
+"Open TV Casting" = "Avaa Näytön peilaus";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Napauta isoa Näytön peilaus -korttia ja sitten ”Aloita peilaus”.";
 "Start Broadcast" = "Aloita lähetys";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS avaa ikkunan. Varmista, että Screen Mirror on valittuna, ja napauta ”Aloita lähetys”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS avaa ikkunan. Varmista, että TV Cast on valittuna, ja napauta ”Aloita lähetys”.";
 "Use any app" = "Käytä mitä tahansa appia";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Muutamassa sekunnissa televisio näyttää näyttösi. Avaa mikä tahansa appi, se peilataan äänen kanssa.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Napauta näytön yläreunan punaista ilmaisinta tai apin ”Lopeta peilaus”.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pysäytä, kelaa 10 sekuntia taaksepäin tai vedä liukusäädin mihin tahansa.";
 "Volume" = "Äänenvoimakkuus";
 "Use the volume slider in the app to change the TV volume." = "Muuta television äänenvoimakkuutta apin liukusäätimellä.";
-"How to use Screen Mirror" = "Screen Mirrorin käyttö";
+"How to use TV Cast" = "TV Castin käyttö";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Lyhyet, yksinkertaiset vaiheet. Katsot isolta ruudulta alle minuutissa.";
 "Same Wi-Fi" = "Sama Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Tarkista, että iPhone ja televisio käyttävät samaa Wi-Fi-verkkoa. Vierasverkot ja jotkin reitittimet estävät laitteita näkemästä toisiaan.";
 "Allow Local Network" = "Salli lähiverkko";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Avaa iPhonen Asetukset → Screen Mirror ja laita Lähiverkko päälle.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Avaa iPhonen Asetukset → TV Cast ja laita Lähiverkko päälle.";
 "Restart the TV" = "Käynnistä televisio uudelleen";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Sammuta televisio ja käynnistä se uudelleen. Pistokkeen irrottaminen 10 sekunniksi auttaa vielä enemmän.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Miksi televisio on muutaman sekunnin jäljessä?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Peilaus Wi-Fin kautta käyttää suoraa videostriimiä. 2–4 sekunnin viive on normaali eikä haittaa kuvia, videoita ja esityksiä.";
 "There is no sound on the TV" = "Televisiosta ei kuulu ääntä";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Laita ”Ääni apeista” päälle Näytön peilauksessa. Jotkin apit (esimerkiksi suoratoistopalvelut) estävät näytön tallennuksen, joten ne näyttävät mustaa tai toistavat ilman ääntä.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Laita ”Ääni apeista” päälle Näytön peilauksessa. Jotkin apit (esimerkiksi suoratoistopalvelut) estävät näytön tallennuksen, joten ne näyttävät mustaa tai toistavat ilman ääntä.";
 "Will people see my notifications?" = "Näkevätkö muut ilmoitukseni?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS näyttää ilmoitukset peilatussa kuvassa. Laita Älä häiritse tai keskittyminen päälle ennen peilausta piilottaaksesi ne.";
 "Does it use mobile data?" = "Käyttääkö se mobiilidataa?";
@@ -156,7 +156,7 @@
 "Remote" = "Kaukosäädin";
 "For Android TV and Google TV" = "Android TV:lle ja Google TV:lle";
 "Clock and weather on TV" = "Kello ja sää televisiossa";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Yhdistetty";
 "Connecting to %@…" = "Yhdistetään: %@…";
 "Connection failed" = "Yhteys epäonnistui";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Jokin meni pieleen";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Valitse televisio aloittaaksesi";
-"Pick Screen Mirror in the list and start." = "Valitse luettelosta Screen Mirror ja aloita.";
+"Pick TV Cast in the list and start." = "Valitse luettelosta TV Cast ja aloita.";
 "The TV will show your screen in a few seconds." = "Televisio näyttää näyttösi muutamassa sekunnissa.";
 "Open any app. Everything on your screen is shown on the TV." = "Avaa mikä tahansa appi. Kaikki näytölläsi näkyy televisiossa.";
 "Off" = "Pois";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Aloita peilaus tai suoratoista kuvia ja videoita yhdellä napautuksella.";
 "Tap to start" = "Aloita napauttamalla";
 "Mirror" = "Peilaa";
-"Open Screen Mirroring." = "Avaa Näytön peilaus.";
+"Open TV Casting." = "Avaa Näytön peilaus.";
 "Stops what is playing on the TV." = "Pysäyttää televisiossa toistettavan.";
 "Starting…" = "Käynnistetään…";
 "Opening…" = "Avataan…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Kumoa";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Liitä kappaleen (MP3, M4A) tai nettiradiostriimin osoite.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Salli Media ja Apple Music -käyttö kohdassa iPhonen Asetukset → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Salli Media ja Apple Music -käyttö kohdassa iPhonen Asetukset → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Apple Musicin suojaamia kappaleita: %lld. Niitä ei voi lähettää televisioon.";
 "This doesn’t look like a link." = "Tämä ei näytä linkiltä.";
 "Opening %@ on the TV…" = "Avataan %@ televisiossa…";

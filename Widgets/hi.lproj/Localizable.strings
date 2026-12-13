@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV ने समय पर जवाब नहीं दिया।";
 "The TV could not open the player (%@)." = "TV प्लेयर नहीं खोल सका (%@)।";
 "The TV could not play this (%@)." = "TV इसे चला नहीं सका (%@)।";
-"Start Screen Mirroring" = "स्क्रीन मिररिंग शुरू करें";
-"Opens Screen Mirroring so you can show your screen on the TV." = "स्क्रीन मिररिंग खोलता है ताकि आप अपनी स्क्रीन TV पर दिखा सकें।";
+"Start TV Casting" = "स्क्रीन मिररिंग शुरू करें";
+"Opens TV Casting so you can show your screen on the TV." = "स्क्रीन मिररिंग खोलता है ताकि आप अपनी स्क्रीन TV पर दिखा सकें।";
 "Show Photos on TV" = "TV पर फ़ोटो दिखाएँ";
 "Start Photo Frame" = "फ़ोटो फ़्रेम शुरू करें";
 "Mirror Screen" = "स्क्रीन मिरर करें";
@@ -19,7 +19,7 @@
 "Dark" = "डार्क";
 "Your iPhone is not connected to Wi-Fi." = "आपका iPhone Wi-Fi से कनेक्ट नहीं है।";
 "The TV could not open the stream." = "TV स्ट्रीम नहीं खोल सका।";
-"Screen Mirroring" = "स्क्रीन मिररिंग";
+"TV Casting" = "स्क्रीन मिररिंग";
 "Connect to a TV first." = "पहले किसी TV से कनेक्ट करें।";
 "Video" = "वीडियो";
 "iPhone Screen" = "iPhone स्क्रीन";
@@ -48,7 +48,7 @@
 "Microphone" = "माइक्रोफ़ोन";
 "Show tips" = "सुझाव दिखाएँ";
 "Allow Local Network access" = "लोकल नेटवर्क की अनुमति दें";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "TV ढूँढने के लिए Screen Mirror को इसकी ज़रूरत है। सेटिंग्स खोलें और लोकल नेटवर्क चालू करें।";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV ढूँढने के लिए TV Cast को इसकी ज़रूरत है। सेटिंग्स खोलें और लोकल नेटवर्क चालू करें।";
 "Open Settings" = "सेटिंग्स खोलें";
 "Looking for TVs on your Wi-Fi…" = "आपके Wi-Fi पर TV ढूँढ रहे हैं…";
 "TVs nearby" = "आस-पास के TV";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "हरा निशान मतलब आप कनेक्ट हैं। अगली बार ऐप खुद कनेक्ट हो जाएगा।";
 "Connect to a TV" = "TV से कनेक्ट करें";
 "Choose your TV first." = "पहले अपना TV चुनें।";
-"Open Screen Mirroring" = "स्क्रीन मिररिंग खोलें";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "बड़े स्क्रीन मिररिंग कार्ड पर टैप करें, फिर “मिररिंग शुरू करें”।";
+"Open TV Casting" = "स्क्रीन मिररिंग खोलें";
+"Tap the big TV Casting card, then “Start Mirroring”." = "बड़े स्क्रीन मिररिंग कार्ड पर टैप करें, फिर “मिररिंग शुरू करें”।";
 "Start Broadcast" = "ब्रॉडकास्ट शुरू करें";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS एक विंडो खोलता है। पक्का करें कि Screen Mirror चुना है और “ब्रॉडकास्ट शुरू करें” पर टैप करें।";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS एक विंडो खोलता है। पक्का करें कि TV Cast चुना है और “ब्रॉडकास्ट शुरू करें” पर टैप करें।";
 "Use any app" = "कोई भी ऐप इस्तेमाल करें";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "कुछ सेकंड में TV आपकी स्क्रीन दिखाने लगेगा। कोई भी ऐप खोलें, वह आवाज़ के साथ मिरर होगा।";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "स्क्रीन के ऊपर लाल इंडिकेटर पर टैप करें, या ऐप में “मिररिंग रोकें”।";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "पॉज़ करें, 10 सेकंड पीछे जाएँ या स्लाइडर खींचकर कहीं भी जाएँ।";
 "Volume" = "वॉल्यूम";
 "Use the volume slider in the app to change the TV volume." = "TV की आवाज़ बदलने के लिए ऐप में वॉल्यूम स्लाइडर इस्तेमाल करें।";
-"How to use Screen Mirror" = "Screen Mirror कैसे इस्तेमाल करें";
+"How to use TV Cast" = "TV Cast कैसे इस्तेमाल करें";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "छोटे, आसान कदम। एक मिनट से कम में आप बड़ी स्क्रीन पर देख रहे होंगे।";
 "Same Wi-Fi" = "एक ही Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "जाँचें कि iPhone और TV एक ही Wi-Fi नेटवर्क पर हैं। गेस्ट नेटवर्क और कुछ राउटर डिवाइसों को एक-दूसरे को देखने नहीं देते।";
 "Allow Local Network" = "लोकल नेटवर्क की अनुमति दें";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "iPhone सेटिंग्स → Screen Mirror खोलें और लोकल नेटवर्क चालू करें।";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "iPhone सेटिंग्स → TV Cast खोलें और लोकल नेटवर्क चालू करें।";
 "Restart the TV" = "TV रीस्टार्ट करें";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "TV बंद करके फिर चालू करें। 10 सेकंड के लिए प्लग निकालना और भी मदद करता है।";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "TV कुछ सेकंड पीछे क्यों है?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Wi-Fi पर मिररिंग लाइव वीडियो स्ट्रीम इस्तेमाल करती है। 2–4 सेकंड की देरी सामान्य है और फ़ोटो, वीडियो और प्रेज़ेंटेशन के लिए कोई फ़र्क नहीं पड़ता।";
 "There is no sound on the TV" = "TV पर आवाज़ नहीं आ रही";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "स्क्रीन मिररिंग में “ऐप्स की आवाज़” चालू करें। कुछ ऐप्स (जैसे स्ट्रीमिंग सेवाएँ) स्क्रीन रिकॉर्डिंग रोकते हैं, इसलिए वे काली स्क्रीन दिखाते हैं या बिना आवाज़ के चलते हैं।";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "स्क्रीन मिररिंग में “ऐप्स की आवाज़” चालू करें। कुछ ऐप्स (जैसे स्ट्रीमिंग सेवाएँ) स्क्रीन रिकॉर्डिंग रोकते हैं, इसलिए वे काली स्क्रीन दिखाते हैं या बिना आवाज़ के चलते हैं।";
 "Will people see my notifications?" = "क्या लोग मेरी सूचनाएँ देखेंगे?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS मिरर की गई तस्वीर में सूचनाएँ दिखाता है। उन्हें छिपाने के लिए मिररिंग से पहले 'परेशान न करें' या फ़ोकस चालू करें।";
 "Does it use mobile data?" = "क्या यह मोबाइल डेटा इस्तेमाल करता है?";
@@ -156,7 +156,7 @@
 "Remote" = "रिमोट";
 "For Android TV and Google TV" = "Android TV और Google TV के लिए";
 "Clock and weather on TV" = "TV पर घड़ी और मौसम";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "कनेक्टेड";
 "Connecting to %@…" = "%@ से कनेक्ट हो रहा है…";
 "Connection failed" = "कनेक्शन नहीं हो सका";
@@ -190,7 +190,7 @@
 "Something went wrong" = "कुछ गड़बड़ हो गई";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "शुरू करने के लिए TV चुनें";
-"Pick Screen Mirror in the list and start." = "सूची में Screen Mirror चुनें और शुरू करें।";
+"Pick TV Cast in the list and start." = "सूची में TV Cast चुनें और शुरू करें।";
 "The TV will show your screen in a few seconds." = "कुछ सेकंड में TV आपकी स्क्रीन दिखाएगा।";
 "Open any app. Everything on your screen is shown on the TV." = "कोई भी ऐप खोलें। आपकी स्क्रीन पर जो भी है, TV पर दिखेगा।";
 "Off" = "बंद";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "एक टैप में मिररिंग शुरू करें या फ़ोटो और वीडियो कास्ट करें।";
 "Tap to start" = "शुरू करने के लिए टैप करें";
 "Mirror" = "मिरर";
-"Open Screen Mirroring." = "स्क्रीन मिररिंग खोलें।";
+"Open TV Casting." = "स्क्रीन मिररिंग खोलें।";
 "Stops what is playing on the TV." = "TV पर जो चल रहा है उसे रोकता है।";
 "Starting…" = "शुरू हो रहा है…";
 "Opening…" = "खुल रहा है…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "रद्द करें";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "किसी गाने (MP3, M4A) या इंटरनेट रेडियो स्ट्रीम का पता पेस्ट करें।";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "iPhone सेटिंग्स → Screen Mirror में मीडिया और Apple Music की अनुमति दें।";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "iPhone सेटिंग्स → TV Cast में मीडिया और Apple Music की अनुमति दें।";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Apple Music से सुरक्षित गाने: %lld। इन्हें TV पर नहीं भेजा जा सकता।";
 "This doesn’t look like a link." = "यह लिंक जैसा नहीं लगता।";
 "Opening %@ on the TV…" = "TV पर %@ खोल रहे हैं…";

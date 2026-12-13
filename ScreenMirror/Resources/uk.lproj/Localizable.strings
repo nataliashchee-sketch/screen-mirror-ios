@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Телевізор не відповів вчасно.";
 "The TV could not open the player (%@)." = "Телевізор не зміг відкрити програвач (%@).";
 "The TV could not play this (%@)." = "Телевізор не зміг це відтворити (%@).";
-"Start Screen Mirroring" = "Почати дзеркалення екрана";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Відкриває дзеркалення екрана, щоб показати екран на телевізорі.";
+"Start TV Casting" = "Почати дзеркалення екрана";
+"Opens TV Casting so you can show your screen on the TV." = "Відкриває дзеркалення екрана, щоб показати екран на телевізорі.";
 "Show Photos on TV" = "Показати фото на телевізорі";
 "Start Photo Frame" = "Увімкнути фоторамку";
 "Mirror Screen" = "Дзеркалення";
@@ -19,7 +19,7 @@
 "Dark" = "Темна";
 "Your iPhone is not connected to Wi-Fi." = "Ваш iPhone не підключений до Wi-Fi.";
 "The TV could not open the stream." = "Телевізор не зміг відкрити трансляцію.";
-"Screen Mirroring" = "Дзеркалення екрана";
+"TV Casting" = "Дзеркалення екрана";
 "Connect to a TV first." = "Спершу підключіться до телевізора.";
 "Video" = "Відео";
 "iPhone Screen" = "Екран iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Мікрофон";
 "Show tips" = "Показувати підказки";
 "Allow Local Network access" = "Дозвольте доступ до локальної мережі";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Це потрібно, щоб знайти телевізори. Відкрийте Параметри й увімкніть «Локальна мережа».";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "Це потрібно, щоб знайти телевізори. Відкрийте Параметри й увімкніть «Локальна мережа».";
 "Open Settings" = "Відкрити Параметри";
 "Looking for TVs on your Wi-Fi…" = "Шукаємо телевізори у вашій мережі Wi-Fi…";
 "TVs nearby" = "Телевізори поруч";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Зелена галочка означає, що все підключено. Наступного разу застосунок підключиться сам.";
 "Connect to a TV" = "Підключити телевізор";
 "Choose your TV first." = "Спершу виберіть телевізор.";
-"Open Screen Mirroring" = "Відкрийте «Дзеркалення екрана»";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Натисніть велику картку «Дзеркалення екрана», а потім «Почати дзеркалення».";
+"Open TV Casting" = "Відкрийте «Дзеркалення екрана»";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Натисніть велику картку «Дзеркалення екрана», а потім «Почати дзеркалення».";
 "Start Broadcast" = "Почати трансляцію";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS відкриє вікно. Переконайтеся, що вибрано Screen Mirror, і натисніть «Почати трансляцію».";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS відкриє вікно. Переконайтеся, що вибрано TV Cast, і натисніть «Почати трансляцію».";
 "Use any app" = "Користуйтеся будь-яким застосунком";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "За кілька секунд телевізор покаже ваш екран. Відкрийте будь-який застосунок — він з'явиться на ТВ зі звуком.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Натисніть червоний індикатор угорі екрана або «Зупинити дзеркалення» в застосунку.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Ставте на паузу, перемотуйте на 10 секунд або перетягуйте повзунок у будь-яке місце.";
 "Volume" = "Гучність";
 "Use the volume slider in the app to change the TV volume." = "Змінюйте гучність телевізора повзунком у застосунку.";
-"How to use Screen Mirror" = "Як користуватися Screen Mirror";
+"How to use TV Cast" = "Як користуватися TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Короткі й прості кроки. Менш ніж за хвилину ви дивитиметеся на великому екрані.";
 "Same Wi-Fi" = "Одна мережа Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Перевірте, що iPhone і телевізор в одній мережі Wi-Fi. Гостьові мережі й деякі роутери не дають пристроям бачити один одного.";
 "Allow Local Network" = "Дозвольте локальну мережу";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Відкрийте Параметри iPhone → Screen Mirror і увімкніть «Локальна мережа».";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Відкрийте Параметри iPhone → TV Cast і увімкніть «Локальна мережа».";
 "Restart the TV" = "Перезапустіть телевізор";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Вимкніть і знову увімкніть телевізор. Ще краще — витягніть вилку з розетки на 10 секунд.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Чому телевізор відстає на кілька секунд?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Дзеркалення через Wi-Fi передає живий відеопотік. Затримка 2–4 секунди — це нормально, і для фото, відео та презентацій вона не заважає.";
 "There is no sound on the TV" = "На телевізорі немає звуку";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Увімкніть «Звук із застосунків» у розділі «Дзеркалення екрана». Деякі застосунки (наприклад, стрімінгові сервіси) блокують запис екрана, тому показують чорний екран або грають без звуку.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Увімкніть «Звук із застосунків» у розділі «Дзеркалення екрана». Деякі застосунки (наприклад, стрімінгові сервіси) блокують запис екрана, тому показують чорний екран або грають без звуку.";
 "Will people see my notifications?" = "Чи побачать інші мої сповіщення?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS показує сповіщення на дзеркальному зображенні. Щоб їх приховати, перед дзеркаленням увімкніть «Не турбувати» або інший режим фокусування.";
 "Does it use mobile data?" = "Чи витрачається мобільний інтернет?";
@@ -156,7 +156,7 @@
 "Remote" = "Пульт";
 "For Android TV and Google TV" = "Для Android TV і Google TV";
 "Clock and weather on TV" = "Годинник і погода на ТВ";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Підключено";
 "Connecting to %@…" = "Підключення до %@…";
 "Connection failed" = "Не вдалося підключитися";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Щось пішло не так";
 "TV: %@" = "Телевізор: %@";
 "Choose a TV to begin" = "Виберіть телевізор, щоб почати";
-"Pick Screen Mirror in the list and start." = "Виберіть Screen Mirror у списку й почніть.";
+"Pick TV Cast in the list and start." = "Виберіть TV Cast у списку й почніть.";
 "The TV will show your screen in a few seconds." = "За кілька секунд телевізор покаже ваш екран.";
 "Open any app. Everything on your screen is shown on the TV." = "Відкрийте будь-який застосунок. Усе, що на екрані, видно на телевізорі.";
 "Off" = "Вимк.";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Дзеркалення, фото і відео на телевізорі одним дотиком.";
 "Tap to start" = "Торкніться, щоб почати";
 "Mirror" = "Екран";
-"Open Screen Mirroring." = "Відкрити дзеркалення екрана.";
+"Open TV Casting." = "Відкрити дзеркалення екрана.";
 "Stops what is playing on the TV." = "Зупиняє те, що грає на телевізорі.";
 "Starting…" = "Запуск…";
 "Opening…" = "Відкриваємо…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Скасувати";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Вставте адресу пісні (MP3, M4A) або трансляції інтернет-радіо.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Дозвольте доступ до «Медіа й Apple Music» у Параметрах iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Дозвольте доступ до «Медіа й Apple Music» у Параметрах iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Пісень, захищених Apple Music, які не можна передати на телевізор: %lld.";
 "This doesn’t look like a link." = "Це не схоже на посилання.";
 "Opening %@ on the TV…" = "Відкриваю %@ на телевізорі…";

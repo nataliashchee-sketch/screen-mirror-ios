@@ -59,7 +59,7 @@ targets:
     info:
       path: ScreenMirror/Info.plist
       properties:
-        CFBundleDisplayName: Screen Mirror
+        CFBundleDisplayName: TV Cast
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         CFBundleLocalizations: [en, uk, de, fr, es, it, pt-BR, pl, tr, ja, ko, zh-Hans, ru, nl, sv, da, cs, ro, hu, vi, id, th, ar, he, zh-Hant, el, fi, nb, sk, hr, ca, hi, ms, pt-PT]
@@ -74,7 +74,7 @@ targets:
           UIImageRespectsSafeAreaInsets: true
         ITSAppUsesNonExemptEncryption: false
         LSApplicationCategoryType: public.app-category.utilities
-        NSLocalNetworkUsageDescription: "Screen Mirror looks for TVs on your Wi-Fi network so it can show your photos, videos and music on them and work as a remote."
+        NSLocalNetworkUsageDescription: "TV Cast looks for TVs on your Wi-Fi network so it can show your photos, videos and music on them and work as a remote."
         NSPhotoLibraryUsageDescription: "Choose photos and videos to show on your TV."
         NSAppleMusicUsageDescription: "Choose songs from your iPhone music library to play on the TV."
         NSLocationWhenInUseUsageDescription: "Show the local weather on the TV photo frame. Your location is used once and never stored."
@@ -111,7 +111,7 @@ targets:
     info:
       path: Widgets/Info.plist
       properties:
-        CFBundleDisplayName: Screen Mirror
+        CFBundleDisplayName: TV Cast
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         NSExtension:

@@ -228,7 +228,7 @@ final class AndroidTVRemote {
         clientComponents = try ClientCertificate.publicKeyComponents()
         link.send(AndroidTVRemote.outer { $0.message(10) { request in
             request.string(1, "atvremote")
-            request.string(2, "Screen Mirror")
+            request.string(2, "TV Cast")
         } })
     }
 

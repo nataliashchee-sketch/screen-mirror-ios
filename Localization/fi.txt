@@ -48,7 +48,7 @@ Videot tällä sivulla
 Mikrofoni
 Näytä vinkit
 Salli lähiverkon käyttö
-Screen Mirror tarvitsee sitä löytääkseen televisiot. Avaa Asetukset ja laita Lähiverkko päälle.
+TV Cast tarvitsee sitä löytääkseen televisiot. Avaa Asetukset ja laita Lähiverkko päälle.
 Avaa Asetukset
 Etsitään televisioita Wi-Fi-verkostasi…
 Lähellä olevat televisiot
@@ -97,7 +97,7 @@ Valitse ensin televisio.
 Avaa Näytön peilaus
 Napauta isoa Näytön peilaus -korttia ja sitten ”Aloita peilaus”.
 Aloita lähetys
-iOS avaa ikkunan. Varmista, että Screen Mirror on valittuna, ja napauta ”Aloita lähetys”.
+iOS avaa ikkunan. Varmista, että TV Cast on valittuna, ja napauta ”Aloita lähetys”.
 Käytä mitä tahansa appia
 Muutamassa sekunnissa televisio näyttää näyttösi. Avaa mikä tahansa appi, se peilataan äänen kanssa.
 Napauta näytön yläreunan punaista ilmaisinta tai apin ”Lopeta peilaus”.
@@ -113,12 +113,12 @@ Ohjaa sitä
 Pysäytä, kelaa 10 sekuntia taaksepäin tai vedä liukusäädin mihin tahansa.
 Äänenvoimakkuus
 Muuta television äänenvoimakkuutta apin liukusäätimellä.
-Screen Mirrorin käyttö
+TV Castin käyttö
 Lyhyet, yksinkertaiset vaiheet. Katsot isolta ruudulta alle minuutissa.
 Sama Wi-Fi
 Tarkista, että iPhone ja televisio käyttävät samaa Wi-Fi-verkkoa. Vierasverkot ja jotkin reitittimet estävät laitteita näkemästä toisiaan.
 Salli lähiverkko
-Avaa iPhonen Asetukset → Screen Mirror ja laita Lähiverkko päälle.
+Avaa iPhonen Asetukset → TV Cast ja laita Lähiverkko päälle.
 Käynnistä televisio uudelleen
 Sammuta televisio ja käynnistä se uudelleen. Pistokkeen irrottaminen 10 sekunniksi auttaa vielä enemmän.
 Chromecast built-in
@@ -156,7 +156,7 @@ Vieraat lähettävät kuvia QR-koodilla
 Kaukosäädin
 Android TV:lle ja Google TV:lle
 Kello ja sää televisiossa
-Screen Mirror
+TV Cast
 Yhdistetty
 Yhdistetään: %@…
 Yhteys epäonnistui
@@ -190,7 +190,7 @@ Peilaus on päällä
 Jokin meni pieleen
 TV: %@
 Valitse televisio aloittaaksesi
-Valitse luettelosta Screen Mirror ja aloita.
+Valitse luettelosta TV Cast ja aloita.
 Televisio näyttää näyttösi muutamassa sekunnissa.
 Avaa mikä tahansa appi. Kaikki näytölläsi näkyy televisiossa.
 Pois
@@ -332,7 +332,7 @@ Toista linkki
 https://…
 Kumoa
 Liitä kappaleen (MP3, M4A) tai nettiradiostriimin osoite.
-Salli Media ja Apple Music -käyttö kohdassa iPhonen Asetukset → Screen Mirror.
+Salli Media ja Apple Music -käyttö kohdassa iPhonen Asetukset → TV Cast.
 Apple Musicin suojaamia kappaleita: %lld. Niitä ei voi lähettää televisioon.
 Tämä ei näytä linkiltä.
 Avataan %@ televisiossa…

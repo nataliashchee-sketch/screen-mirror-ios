@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "De tv reageerde niet op tijd.";
 "The TV could not open the player (%@)." = "De tv kon de speler niet openen (%@).";
 "The TV could not play this (%@)." = "De tv kon dit niet afspelen (%@).";
-"Start Screen Mirroring" = "Schermdeling starten";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Opent schermdeling zodat je je scherm op de tv kunt tonen.";
+"Start TV Casting" = "Schermdeling starten";
+"Opens TV Casting so you can show your screen on the TV." = "Opent schermdeling zodat je je scherm op de tv kunt tonen.";
 "Show Photos on TV" = "Foto's tonen op tv";
 "Start Photo Frame" = "Fotolijst starten";
 "Mirror Screen" = "Scherm delen";
@@ -19,7 +19,7 @@
 "Dark" = "Donker";
 "Your iPhone is not connected to Wi-Fi." = "Je iPhone is niet verbonden met wifi.";
 "The TV could not open the stream." = "De tv kon de stream niet openen.";
-"Screen Mirroring" = "Schermdeling";
+"TV Casting" = "Schermdeling";
 "Connect to a TV first." = "Maak eerst verbinding met een tv.";
 "Video" = "Video";
 "iPhone Screen" = "iPhone-scherm";
@@ -48,7 +48,7 @@
 "Microphone" = "Microfoon";
 "Show tips" = "Tips tonen";
 "Allow Local Network access" = "Sta toegang tot lokaal netwerk toe";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror heeft dit nodig om tv's te vinden. Open Instellingen en zet Lokaal netwerk aan.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast heeft dit nodig om tv's te vinden. Open Instellingen en zet Lokaal netwerk aan.";
 "Open Settings" = "Open Instellingen";
 "Looking for TVs on your Wi-Fi…" = "Zoeken naar tv's op je wifi…";
 "TVs nearby" = "Tv's in de buurt";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Een groen vinkje betekent dat je verbonden bent. De volgende keer maakt de app zelf verbinding.";
 "Connect to a TV" = "Verbind met een tv";
 "Choose your TV first." = "Kies eerst je tv.";
-"Open Screen Mirroring" = "Open Schermdeling";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Tik op de grote kaart Schermdeling en dan op 'Delen starten'.";
+"Open TV Casting" = "Open Schermdeling";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Tik op de grote kaart Schermdeling en dan op 'Delen starten'.";
 "Start Broadcast" = "Uitzending starten";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS opent een venster. Zorg dat Screen Mirror is geselecteerd en tik op 'Start uitzending'.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS opent een venster. Zorg dat TV Cast is geselecteerd en tik op 'Start uitzending'.";
 "Use any app" = "Gebruik elke app";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Binnen een paar seconden toont de tv je scherm. Open een app, die wordt met geluid gedeeld.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Tik op de rode indicator boven in het scherm, of op 'Delen stoppen' in de app.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pauzeer, spoel 10 seconden terug of sleep de schuifbalk om ergens heen te springen.";
 "Volume" = "Volume";
 "Use the volume slider in the app to change the TV volume." = "Gebruik de volumeschuif in de app om het tv-volume te wijzigen.";
-"How to use Screen Mirror" = "Zo gebruik je Screen Mirror";
+"How to use TV Cast" = "Zo gebruik je TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Korte, simpele stappen. Binnen een minuut kijk je op het grote scherm.";
 "Same Wi-Fi" = "Dezelfde wifi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Controleer of iPhone en tv hetzelfde wifinetwerk gebruiken. Gastnetwerken en sommige routers laten apparaten elkaar niet zien.";
 "Allow Local Network" = "Lokaal netwerk toestaan";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Open iPhone-instellingen → Screen Mirror en zet Lokaal netwerk aan.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Open iPhone-instellingen → TV Cast en zet Lokaal netwerk aan.";
 "Restart the TV" = "Herstart de tv";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Zet de tv uit en weer aan. 10 seconden de stekker eruit helpt nog beter.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Waarom loopt de tv een paar seconden achter?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Scherm delen via wifi gebruikt een live videostream. 2–4 seconden vertraging is normaal en maakt niet uit voor foto's, video's en presentaties.";
 "There is no sound on the TV" = "Er is geen geluid op de tv";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Zet 'Geluid van apps' aan bij Schermdeling. Sommige apps (bijvoorbeeld streamingdiensten) blokkeren schermopname en tonen dus zwart of spelen zonder geluid.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Zet 'Geluid van apps' aan bij Schermdeling. Sommige apps (bijvoorbeeld streamingdiensten) blokkeren schermopname en tonen dus zwart of spelen zonder geluid.";
 "Will people see my notifications?" = "Zien mensen mijn meldingen?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS toont meldingen in het gedeelde beeld. Zet Niet storen of een focus aan vóór het delen om ze te verbergen.";
 "Does it use mobile data?" = "Gebruikt het mobiele data?";
@@ -156,7 +156,7 @@
 "Remote" = "Afstandsbediening";
 "For Android TV and Google TV" = "Voor Android TV en Google TV";
 "Clock and weather on TV" = "Klok en weer op tv";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Verbonden";
 "Connecting to %@…" = "Verbinden met %@…";
 "Connection failed" = "Verbinden mislukt";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Er ging iets mis";
 "TV: %@" = "Tv: %@";
 "Choose a TV to begin" = "Kies een tv om te beginnen";
-"Pick Screen Mirror in the list and start." = "Kies Screen Mirror in de lijst en start.";
+"Pick TV Cast in the list and start." = "Kies TV Cast in de lijst en start.";
 "The TV will show your screen in a few seconds." = "De tv toont je scherm binnen een paar seconden.";
 "Open any app. Everything on your screen is shown on the TV." = "Open een app. Alles op je scherm wordt op de tv getoond.";
 "Off" = "Uit";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Start het delen of cast foto's en video's met één tik.";
 "Tap to start" = "Tik om te starten";
 "Mirror" = "Delen";
-"Open Screen Mirroring." = "Open Schermdeling.";
+"Open TV Casting." = "Open Schermdeling.";
 "Stops what is playing on the TV." = "Stopt wat er op de tv speelt.";
 "Starting…" = "Starten…";
 "Opening…" = "Openen…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Annuleer";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Plak het adres van een nummer (MP3, M4A) of een internetradiostream.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Sta toegang tot Media en Apple Music toe in iPhone-instellingen → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Sta toegang tot Media en Apple Music toe in iPhone-instellingen → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld nummers zijn beschermd door Apple Music en kunnen niet naar de tv worden gestuurd.";
 "This doesn’t look like a link." = "Dit lijkt geen link.";
 "Opening %@ on the TV…" = "%@ openen op de tv…";

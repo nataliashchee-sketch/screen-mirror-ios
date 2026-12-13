@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV không trả lời kịp.";
 "The TV could not open the player (%@)." = "TV không mở được trình phát (%@).";
 "The TV could not play this (%@)." = "TV không phát được nội dung này (%@).";
-"Start Screen Mirroring" = "Bắt đầu phản chiếu màn hình";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Mở phản chiếu màn hình để hiển thị màn hình lên TV.";
+"Start TV Casting" = "Bắt đầu phản chiếu màn hình";
+"Opens TV Casting so you can show your screen on the TV." = "Mở phản chiếu màn hình để hiển thị màn hình lên TV.";
 "Show Photos on TV" = "Chiếu ảnh lên TV";
 "Start Photo Frame" = "Bắt đầu khung ảnh";
 "Mirror Screen" = "Phản chiếu màn hình";
@@ -19,7 +19,7 @@
 "Dark" = "Tối";
 "Your iPhone is not connected to Wi-Fi." = "iPhone chưa kết nối Wi-Fi.";
 "The TV could not open the stream." = "TV không mở được luồng phát.";
-"Screen Mirroring" = "Phản chiếu màn hình";
+"TV Casting" = "Phản chiếu màn hình";
 "Connect to a TV first." = "Hãy kết nối với TV trước.";
 "Video" = "Video";
 "iPhone Screen" = "Màn hình iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Micrô";
 "Show tips" = "Hiện mẹo";
 "Allow Local Network access" = "Cho phép truy cập mạng cục bộ";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror cần quyền này để tìm TV. Mở Cài đặt và bật Mạng cục bộ.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast cần quyền này để tìm TV. Mở Cài đặt và bật Mạng cục bộ.";
 "Open Settings" = "Mở Cài đặt";
 "Looking for TVs on your Wi-Fi…" = "Đang tìm TV trong mạng Wi-Fi…";
 "TVs nearby" = "TV ở gần";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Dấu tích xanh nghĩa là đã kết nối. Lần sau ứng dụng tự kết nối.";
 "Connect to a TV" = "Kết nối với TV";
 "Choose your TV first." = "Hãy chọn TV trước.";
-"Open Screen Mirroring" = "Mở Phản chiếu màn hình";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Chạm thẻ lớn Phản chiếu màn hình, rồi “Bắt đầu phản chiếu”.";
+"Open TV Casting" = "Mở Phản chiếu màn hình";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Chạm thẻ lớn Phản chiếu màn hình, rồi “Bắt đầu phản chiếu”.";
 "Start Broadcast" = "Bắt đầu phát sóng";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS mở một cửa sổ. Đảm bảo Screen Mirror được chọn và chạm “Bắt đầu phát sóng”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS mở một cửa sổ. Đảm bảo TV Cast được chọn và chạm “Bắt đầu phát sóng”.";
 "Use any app" = "Dùng ứng dụng bất kỳ";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Vài giây sau TV hiện màn hình của bạn. Mở ứng dụng bất kỳ, nó được phản chiếu kèm âm thanh.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Chạm chỉ báo màu đỏ ở đầu màn hình hoặc “Dừng phản chiếu” trong ứng dụng.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Tạm dừng, tua lại 10 giây hoặc kéo thanh trượt đến bất kỳ đâu.";
 "Volume" = "Âm lượng";
 "Use the volume slider in the app to change the TV volume." = "Dùng thanh âm lượng trong ứng dụng để đổi âm lượng TV.";
-"How to use Screen Mirror" = "Cách dùng Screen Mirror";
+"How to use TV Cast" = "Cách dùng TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Các bước ngắn, đơn giản. Chưa đến một phút bạn đã xem trên màn hình lớn.";
 "Same Wi-Fi" = "Cùng Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Kiểm tra iPhone và TV dùng cùng một mạng Wi-Fi. Mạng khách và một số router chặn các thiết bị nhìn thấy nhau.";
 "Allow Local Network" = "Cho phép mạng cục bộ";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Mở Cài đặt iPhone → Screen Mirror và bật Mạng cục bộ.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Mở Cài đặt iPhone → TV Cast và bật Mạng cục bộ.";
 "Restart the TV" = "Khởi động lại TV";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Tắt TV rồi bật lại. Rút điện 10 giây còn hiệu quả hơn.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Tại sao TV chậm vài giây?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Phản chiếu qua Wi-Fi dùng luồng video trực tiếp. Trễ 2–4 giây là bình thường và không ảnh hưởng đến ảnh, video và bài thuyết trình.";
 "There is no sound on the TV" = "TV không có tiếng";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Bật “Âm thanh từ ứng dụng” trong Phản chiếu màn hình. Một số ứng dụng (ví dụ dịch vụ xem phim) chặn ghi màn hình nên hiện màn hình đen hoặc phát không có tiếng.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Bật “Âm thanh từ ứng dụng” trong Phản chiếu màn hình. Một số ứng dụng (ví dụ dịch vụ xem phim) chặn ghi màn hình nên hiện màn hình đen hoặc phát không có tiếng.";
 "Will people see my notifications?" = "Người khác có thấy thông báo của tôi?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS hiện thông báo trong hình phản chiếu. Bật Không làm phiền hoặc Tập trung trước khi phản chiếu để ẩn chúng.";
 "Does it use mobile data?" = "Có dùng dữ liệu di động không?";
@@ -156,7 +156,7 @@
 "Remote" = "Điều khiển";
 "For Android TV and Google TV" = "Cho Android TV và Google TV";
 "Clock and weather on TV" = "Đồng hồ và thời tiết trên TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Đã kết nối";
 "Connecting to %@…" = "Đang kết nối với %@…";
 "Connection failed" = "Kết nối thất bại";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Đã xảy ra lỗi";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Chọn TV để bắt đầu";
-"Pick Screen Mirror in the list and start." = "Chọn Screen Mirror trong danh sách và bắt đầu.";
+"Pick TV Cast in the list and start." = "Chọn TV Cast trong danh sách và bắt đầu.";
 "The TV will show your screen in a few seconds." = "Vài giây nữa TV sẽ hiện màn hình của bạn.";
 "Open any app. Everything on your screen is shown on the TV." = "Mở ứng dụng bất kỳ. Mọi thứ trên màn hình đều hiện trên TV.";
 "Off" = "Tắt";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Bắt đầu phản chiếu hoặc truyền ảnh và video chỉ với một chạm.";
 "Tap to start" = "Chạm để bắt đầu";
 "Mirror" = "Phản chiếu";
-"Open Screen Mirroring." = "Mở Phản chiếu màn hình.";
+"Open TV Casting." = "Mở Phản chiếu màn hình.";
 "Stops what is playing on the TV." = "Dừng nội dung đang phát trên TV.";
 "Starting…" = "Đang khởi động…";
 "Opening…" = "Đang mở…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Hủy";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Dán địa chỉ bài hát (MP3, M4A) hoặc luồng radio Internet.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Cho phép truy cập Phương tiện & Apple Music trong Cài đặt iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Cho phép truy cập Phương tiện & Apple Music trong Cài đặt iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Bài hát được Apple Music bảo vệ: %lld. Không thể gửi lên TV.";
 "This doesn’t look like a link." = "Đây có vẻ không phải là liên kết.";
 "Opening %@ on the TV…" = "Đang mở %@ trên TV…";

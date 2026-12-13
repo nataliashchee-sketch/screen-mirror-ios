@@ -1,4 +1,4 @@
-Screen Mirror cerca televisors a la teva xarxa Wi-Fi per mostrar-hi fotos, vídeos i música i funcionar com a comandament.
+TV Cast cerca televisors a la teva xarxa Wi-Fi per mostrar-hi fotos, vídeos i música i funcionar com a comandament.
 Tria fotos i vídeos per mostrar-los al televisor.
 Mostra el temps local al marc de fotos del televisor. La teva ubicació es fa servir un cop i mai no es desa.
 Tria cançons de la biblioteca musical de l'iPhone per reproduir-les al televisor.

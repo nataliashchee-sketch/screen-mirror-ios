@@ -1,5 +1,5 @@
-"CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Το Screen Mirror αναζητά τηλεοράσεις στο δίκτυο Wi-Fi για να δείχνει σε αυτές φωτογραφίες, βίντεο και μουσική και να λειτουργεί ως τηλεχειριστήριο.";
+"CFBundleDisplayName" = "TV Cast";
+"NSLocalNetworkUsageDescription" = "Το TV Cast αναζητά τηλεοράσεις στο δίκτυο Wi-Fi για να δείχνει σε αυτές φωτογραφίες, βίντεο και μουσική και να λειτουργεί ως τηλεχειριστήριο.";
 "NSPhotoLibraryUsageDescription" = "Επιλέξτε φωτογραφίες και βίντεο για να τα δείξετε στην τηλεόραση.";
 "NSLocationWhenInUseUsageDescription" = "Εμφάνιση του τοπικού καιρού στην κορνίζα της τηλεόρασης. Η τοποθεσία σας χρησιμοποιείται μία φορά και δεν αποθηκεύεται ποτέ.";
 "NSAppleMusicUsageDescription" = "Επιλέξτε τραγούδια από τη μουσική βιβλιοθήκη του iPhone για αναπαραγωγή στην τηλεόραση.";

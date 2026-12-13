@@ -1,5 +1,5 @@
-"CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Screen Mirror traži televizore na vašoj Wi-Fi mreži kako bi na njima prikazivao fotografije, videozapise i glazbu te radio kao daljinski upravljač.";
+"CFBundleDisplayName" = "TV Cast";
+"NSLocalNetworkUsageDescription" = "TV Cast traži televizore na vašoj Wi-Fi mreži kako bi na njima prikazivao fotografije, videozapise i glazbu te radio kao daljinski upravljač.";
 "NSPhotoLibraryUsageDescription" = "Odaberite fotografije i videozapise za prikaz na televizoru.";
 "NSLocationWhenInUseUsageDescription" = "Prikaz lokalne vremenske prognoze na okviru za fotografije na televizoru. Lokacija se koristi jednom i nikada se ne sprema.";
 "NSAppleMusicUsageDescription" = "Odaberite pjesme iz glazbene medijateke iPhonea za reprodukciju na televizoru.";

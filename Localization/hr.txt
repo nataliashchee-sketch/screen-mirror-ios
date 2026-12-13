@@ -48,7 +48,7 @@ Videozapisi na ovoj stranici
 Mikrofon
 Prikaži savjete
 Dopustite pristup lokalnoj mreži
-Screen Mirror ga treba za pronalaženje televizora. Otvorite Postavke i uključite Lokalnu mrežu.
+TV Cast ga treba za pronalaženje televizora. Otvorite Postavke i uključite Lokalnu mrežu.
 Otvori Postavke
 Tražimo televizore na vašem Wi-Fi-ju…
 Televizori u blizini
@@ -97,7 +97,7 @@ Najprije odaberite televizor.
 Otvorite Zrcaljenje zaslona
 Dodirnite veliku karticu Zrcaljenje zaslona, a zatim „Pokreni zrcaljenje”.
 Pokreni emitiranje
-iOS otvara prozor. Provjerite je li odabran Screen Mirror i dodirnite „Pokreni emitiranje”.
+iOS otvara prozor. Provjerite je li odabran TV Cast i dodirnite „Pokreni emitiranje”.
 Koristite bilo koju aplikaciju
 Za nekoliko sekundi televizor prikazuje vaš zaslon. Otvorite bilo koju aplikaciju, zrcali se sa zvukom.
 Dodirnite crveni indikator na vrhu zaslona ili „Zaustavi zrcaljenje” u aplikaciji.
@@ -113,12 +113,12 @@ Upravljajte njime
 Pauzirajte, premotajte 10 sekundi unatrag ili povucite klizač bilo kamo.
 Glasnoća
 Klizačem glasnoće u aplikaciji mijenjajte glasnoću televizora.
-Kako koristiti Screen Mirror
+Kako koristiti TV Cast
 Kratki, jednostavni koraci. Za manje od minute gledat ćete na velikom zaslonu.
 Isti Wi-Fi
 Provjerite koriste li iPhone i televizor istu Wi-Fi mrežu. Mreže za goste i neki usmjerivači sprječavaju uređaje da se međusobno vide.
 Dopustite lokalnu mrežu
-Otvorite Postavke iPhonea → Screen Mirror i uključite Lokalnu mrežu.
+Otvorite Postavke iPhonea → TV Cast i uključite Lokalnu mrežu.
 Ponovno pokrenite televizor
 Isključite i ponovno uključite televizor. Isključivanje iz struje na 10 sekundi pomaže još više.
 Chromecast built-in
@@ -156,7 +156,7 @@ Gosti šalju fotografije putem QR-a
 Daljinski
 Za Android TV i Google TV
 Sat i vrijeme na TV-u
-Screen Mirror
+TV Cast
 Povezano
 Povezivanje s %@…
 Povezivanje nije uspjelo
@@ -190,7 +190,7 @@ Zrcaljenje je uključeno
 Nešto nije u redu
 TV: %@
 Odaberite televizor za početak
-Odaberite Screen Mirror na popisu i pokrenite.
+Odaberite TV Cast na popisu i pokrenite.
 Televizor će prikazati vaš zaslon za nekoliko sekundi.
 Otvorite bilo koju aplikaciju. Sve na zaslonu prikazuje se na televizoru.
 Isključeno
@@ -332,7 +332,7 @@ Reproduciraj poveznicu
 https://…
 Odustani
 Zalijepite adresu pjesme (MP3, M4A) ili streama internetskog radija.
-Dopustite pristup Medijima i Apple Musicu u Postavke iPhonea → Screen Mirror.
+Dopustite pristup Medijima i Apple Musicu u Postavke iPhonea → TV Cast.
 Pjesme zaštićene Apple Musicom: %lld. Ne mogu se poslati na televizor.
 Ovo ne izgleda kao poveznica.
 Otvaranje %@ na televizoru…

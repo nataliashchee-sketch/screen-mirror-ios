@@ -48,7 +48,7 @@ Vidéos de cette page
 Micro
 Afficher les astuces
 Autoriser l’accès au réseau local
-Screen Mirror en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».
+TV Cast en a besoin pour trouver les téléviseurs. Ouvrez Réglages et activez « Réseau local ».
 Ouvrir Réglages
 Recherche de téléviseurs sur votre Wi-Fi…
 Téléviseurs à proximité
@@ -97,7 +97,7 @@ Choisissez d’abord votre téléviseur.
 Ouvrez la recopie de l’écran
 Touchez la grande carte Recopie de l’écran, puis « Lancer la recopie ».
 Commencer la diffusion
-iOS ouvre une fenêtre. Vérifiez que Screen Mirror est sélectionné et touchez « Commencer la diffusion ».
+iOS ouvre une fenêtre. Vérifiez que TV Cast est sélectionné et touchez « Commencer la diffusion ».
 Utilisez n’importe quelle app
 En quelques secondes, la TV affiche votre écran. Ouvrez n’importe quelle app, elle est recopiée avec le son.
 Touchez l’indicateur rouge en haut de l’écran ou « Arrêter la recopie » dans l’app.
@@ -113,12 +113,12 @@ Contrôlez-la
 Mettez en pause, reculez de 10 secondes ou faites glisser le curseur n’importe où.
 Volume
 Utilisez le curseur de volume de l’app pour régler le son de la TV.
-Comment utiliser Screen Mirror
+Comment utiliser TV Cast
 Des étapes courtes et simples. Vous regarderez sur grand écran en moins d’une minute.
 Même réseau Wi-Fi
 Vérifiez que l’iPhone et la TV utilisent le même Wi-Fi. Les réseaux invités et certains routeurs empêchent les appareils de se voir.
 Autorisez le réseau local
-Ouvrez Réglages de l’iPhone → Screen Mirror et activez « Réseau local ».
+Ouvrez Réglages de l’iPhone → TV Cast et activez « Réseau local ».
 Redémarrez le téléviseur
 Éteignez puis rallumez la TV. La débrancher 10 secondes aide encore plus.
 Chromecast intégré
@@ -156,7 +156,7 @@ Les invités envoient par QR
 Télécommande
 Pour Android TV et Google TV
 Horloge et météo sur la TV
-Screen Mirror
+TV Cast
 Connecté
 Connexion à %@…
 Échec de la connexion
@@ -190,7 +190,7 @@ La recopie est activée
 Une erreur s’est produite
 TV : %@
 Choisissez un téléviseur pour commencer
-Choisissez Screen Mirror dans la liste et lancez.
+Choisissez TV Cast dans la liste et lancez.
 La TV affichera votre écran dans quelques secondes.
 Ouvrez n’importe quelle app. Tout votre écran s’affiche sur la TV.
 Désactivée
@@ -332,7 +332,7 @@ Lire un lien
 https://…
 Annuler
 Collez l'adresse d'un morceau (MP3, M4A) ou d'un flux de radio Internet.
-Autorisez l'accès à « Médias et Apple Music » dans Réglages de l'iPhone → Screen Mirror.
+Autorisez l'accès à « Médias et Apple Music » dans Réglages de l'iPhone → TV Cast.
 %lld morceaux sont protégés par Apple Music et ne peuvent pas être envoyés à la TV.
 Ceci ne ressemble pas à un lien.
 Ouverture de %@ sur la TV…

@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Televizorul nu a răspuns la timp.";
 "The TV could not open the player (%@)." = "Televizorul nu a putut deschide playerul (%@).";
 "The TV could not play this (%@)." = "Televizorul nu a putut reda acest conținut (%@).";
-"Start Screen Mirroring" = "Pornește oglindirea ecranului";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Deschide oglindirea ca să poți arăta ecranul pe televizor.";
+"Start TV Casting" = "Pornește oglindirea ecranului";
+"Opens TV Casting so you can show your screen on the TV." = "Deschide oglindirea ca să poți arăta ecranul pe televizor.";
 "Show Photos on TV" = "Arată poze pe TV";
 "Start Photo Frame" = "Pornește rama foto";
 "Mirror Screen" = "Oglindește ecranul";
@@ -19,7 +19,7 @@
 "Dark" = "Întunecat";
 "Your iPhone is not connected to Wi-Fi." = "iPhone-ul nu este conectat la Wi-Fi.";
 "The TV could not open the stream." = "Televizorul nu a putut deschide fluxul.";
-"Screen Mirroring" = "Oglindirea ecranului";
+"TV Casting" = "Oglindirea ecranului";
 "Connect to a TV first." = "Conectează-te mai întâi la un televizor.";
 "Video" = "Video";
 "iPhone Screen" = "Ecranul iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Microfon";
 "Show tips" = "Arată sfaturi";
 "Allow Local Network access" = "Permite accesul la rețeaua locală";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror are nevoie de el ca să găsească televizoare. Deschide Setări și activează Rețea locală.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast are nevoie de el ca să găsească televizoare. Deschide Setări și activează Rețea locală.";
 "Open Settings" = "Deschide Setări";
 "Looking for TVs on your Wi-Fi…" = "Căutăm televizoare în rețeaua ta Wi-Fi…";
 "TVs nearby" = "Televizoare din apropiere";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "O bifă verde înseamnă că ești conectat. Data viitoare aplicația se conectează singură.";
 "Connect to a TV" = "Conectează-te la un televizor";
 "Choose your TV first." = "Alege mai întâi televizorul.";
-"Open Screen Mirroring" = "Deschide Oglindirea ecranului";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Atinge cardul mare Oglindirea ecranului, apoi „Pornește oglindirea”.";
+"Open TV Casting" = "Deschide Oglindirea ecranului";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Atinge cardul mare Oglindirea ecranului, apoi „Pornește oglindirea”.";
 "Start Broadcast" = "Pornește difuzarea";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS deschide o fereastră. Asigură-te că Screen Mirror este selectat și atinge „Pornește difuzarea”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS deschide o fereastră. Asigură-te că TV Cast este selectat și atinge „Pornește difuzarea”.";
 "Use any app" = "Folosește orice aplicație";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "În câteva secunde televizorul arată ecranul tău. Deschide orice aplicație, este oglindită cu sunet.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Atinge indicatorul roșu din partea de sus a ecranului sau „Oprește oglindirea” în aplicație.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pune pauză, derulează înapoi 10 secunde sau trage cursorul oriunde.";
 "Volume" = "Volum";
 "Use the volume slider in the app to change the TV volume." = "Folosește cursorul de volum din aplicație ca să schimbi volumul televizorului.";
-"How to use Screen Mirror" = "Cum folosești Screen Mirror";
+"How to use TV Cast" = "Cum folosești TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Pași scurți și simpli. În mai puțin de un minut te uiți pe ecranul mare.";
 "Same Wi-Fi" = "Același Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Verifică dacă iPhone-ul și televizorul folosesc aceeași rețea Wi-Fi. Rețelele pentru invitați și unele routere împiedică dispozitivele să se vadă între ele.";
 "Allow Local Network" = "Permite rețeaua locală";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Deschide Setările iPhone → Screen Mirror și activează Rețea locală.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Deschide Setările iPhone → TV Cast și activează Rețea locală.";
 "Restart the TV" = "Repornește televizorul";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Oprește televizorul și pornește-l din nou. Scos din priză 10 secunde ajută și mai mult.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "De ce televizorul e cu câteva secunde în urmă?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Oglindirea prin Wi-Fi folosește un flux video live. O întârziere de 2–4 secunde e normală și nu contează pentru poze, videoclipuri și prezentări.";
 "There is no sound on the TV" = "Nu se aude sunet la televizor";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Activează „Sunet din aplicații” în Oglindirea ecranului. Unele aplicații (de exemplu serviciile de streaming) blochează înregistrarea ecranului, așa că arată negru sau redau fără sunet.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Activează „Sunet din aplicații” în Oglindirea ecranului. Unele aplicații (de exemplu serviciile de streaming) blochează înregistrarea ecranului, așa că arată negru sau redau fără sunet.";
 "Will people see my notifications?" = "Vor vedea alții notificările mele?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS arată notificările în imaginea oglindită. Activează Nu deranja sau un mod Concentrare înainte de oglindire ca să le ascunzi.";
 "Does it use mobile data?" = "Folosește date mobile?";
@@ -156,7 +156,7 @@
 "Remote" = "Telecomandă";
 "For Android TV and Google TV" = "Pentru Android TV și Google TV";
 "Clock and weather on TV" = "Ceas și vreme pe TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Conectat";
 "Connecting to %@…" = "Se conectează la %@…";
 "Connection failed" = "Conectarea a eșuat";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Ceva n-a mers bine";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Alege un televizor ca să începi";
-"Pick Screen Mirror in the list and start." = "Alege Screen Mirror din listă și pornește.";
+"Pick TV Cast in the list and start." = "Alege TV Cast din listă și pornește.";
 "The TV will show your screen in a few seconds." = "Televizorul îți va arăta ecranul în câteva secunde.";
 "Open any app. Everything on your screen is shown on the TV." = "Deschide orice aplicație. Tot ce e pe ecran apare pe televizor.";
 "Off" = "Dezactivat";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Pornește oglindirea sau transmite poze și videoclipuri dintr-o atingere.";
 "Tap to start" = "Atinge pentru a porni";
 "Mirror" = "Oglindește";
-"Open Screen Mirroring." = "Deschide Oglindirea ecranului.";
+"Open TV Casting." = "Deschide Oglindirea ecranului.";
 "Stops what is playing on the TV." = "Oprește ce se redă pe televizor.";
 "Starting…" = "Se pornește…";
 "Opening…" = "Se deschide…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Anulează";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Lipește adresa unei melodii (MP3, M4A) sau a unui flux de radio pe internet.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Permite accesul la Media și Apple Music în Setările iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Permite accesul la Media și Apple Music în Setările iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Melodii protejate de Apple Music: %lld. Nu pot fi trimise pe televizor.";
 "This doesn’t look like a link." = "Nu pare a fi un link.";
 "Opening %@ on the TV…" = "Se deschide %@ pe televizor…";

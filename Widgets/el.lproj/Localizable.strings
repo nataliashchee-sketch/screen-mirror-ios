@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Η τηλεόραση δεν απάντησε εγκαίρως.";
 "The TV could not open the player (%@)." = "Η τηλεόραση δεν μπόρεσε να ανοίξει το πρόγραμμα αναπαραγωγής (%@).";
 "The TV could not play this (%@)." = "Η τηλεόραση δεν μπόρεσε να το αναπαραγάγει (%@).";
-"Start Screen Mirroring" = "Έναρξη κατοπτρισμού οθόνης";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Ανοίγει τον κατοπτρισμό οθόνης για να δείξετε την οθόνη στην τηλεόραση.";
+"Start TV Casting" = "Έναρξη κατοπτρισμού οθόνης";
+"Opens TV Casting so you can show your screen on the TV." = "Ανοίγει τον κατοπτρισμό οθόνης για να δείξετε την οθόνη στην τηλεόραση.";
 "Show Photos on TV" = "Φωτογραφίες στην TV";
 "Start Photo Frame" = "Έναρξη κορνίζας";
 "Mirror Screen" = "Κατοπτρισμός οθόνης";
@@ -19,7 +19,7 @@
 "Dark" = "Σκούρο";
 "Your iPhone is not connected to Wi-Fi." = "Το iPhone δεν είναι συνδεδεμένο σε Wi-Fi.";
 "The TV could not open the stream." = "Η τηλεόραση δεν μπόρεσε να ανοίξει τη ροή.";
-"Screen Mirroring" = "Κατοπτρισμός οθόνης";
+"TV Casting" = "Κατοπτρισμός οθόνης";
 "Connect to a TV first." = "Συνδεθείτε πρώτα σε μια τηλεόραση.";
 "Video" = "Βίντεο";
 "iPhone Screen" = "Οθόνη iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Μικρόφωνο";
 "Show tips" = "Εμφάνιση συμβουλών";
 "Allow Local Network access" = "Επιτρέψτε την πρόσβαση στο τοπικό δίκτυο";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Το Screen Mirror το χρειάζεται για να βρίσκει τηλεοράσεις. Ανοίξτε τις Ρυθμίσεις και ενεργοποιήστε το Τοπικό δίκτυο.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "Το TV Cast το χρειάζεται για να βρίσκει τηλεοράσεις. Ανοίξτε τις Ρυθμίσεις και ενεργοποιήστε το Τοπικό δίκτυο.";
 "Open Settings" = "Άνοιγμα Ρυθμίσεων";
 "Looking for TVs on your Wi-Fi…" = "Αναζήτηση τηλεοράσεων στο Wi-Fi σας…";
 "TVs nearby" = "Κοντινές τηλεοράσεις";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Το πράσινο τικ σημαίνει ότι είστε συνδεδεμένοι. Την επόμενη φορά η εφαρμογή συνδέεται μόνη της.";
 "Connect to a TV" = "Σύνδεση σε τηλεόραση";
 "Choose your TV first." = "Επιλέξτε πρώτα την τηλεόραση.";
-"Open Screen Mirroring" = "Ανοίξτε τον Κατοπτρισμό οθόνης";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Πατήστε τη μεγάλη κάρτα Κατοπτρισμός οθόνης και μετά «Έναρξη κατοπτρισμού».";
+"Open TV Casting" = "Ανοίξτε τον Κατοπτρισμό οθόνης";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Πατήστε τη μεγάλη κάρτα Κατοπτρισμός οθόνης και μετά «Έναρξη κατοπτρισμού».";
 "Start Broadcast" = "Έναρξη μετάδοσης";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "Το iOS ανοίγει ένα παράθυρο. Βεβαιωθείτε ότι έχει επιλεγεί το Screen Mirror και πατήστε «Έναρξη μετάδοσης».";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "Το iOS ανοίγει ένα παράθυρο. Βεβαιωθείτε ότι έχει επιλεγεί το TV Cast και πατήστε «Έναρξη μετάδοσης».";
 "Use any app" = "Χρησιμοποιήστε οποιαδήποτε εφαρμογή";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Σε λίγα δευτερόλεπτα η τηλεόραση δείχνει την οθόνη σας. Ανοίξτε οποιαδήποτε εφαρμογή, κατοπτρίζεται με ήχο.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Πατήστε την κόκκινη ένδειξη στο πάνω μέρος της οθόνης ή «Διακοπή κατοπτρισμού» στην εφαρμογή.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Παύση, επιστροφή 10 δευτερολέπτων ή σύρετε το ρυθμιστικό όπου θέλετε.";
 "Volume" = "Ένταση";
 "Use the volume slider in the app to change the TV volume." = "Χρησιμοποιήστε το ρυθμιστικό έντασης στην εφαρμογή για να αλλάξετε την ένταση της τηλεόρασης.";
-"How to use Screen Mirror" = "Πώς να χρησιμοποιήσετε το Screen Mirror";
+"How to use TV Cast" = "Πώς να χρησιμοποιήσετε το TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Σύντομα, απλά βήματα. Σε λιγότερο από ένα λεπτό θα βλέπετε στη μεγάλη οθόνη.";
 "Same Wi-Fi" = "Ίδιο Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Ελέγξτε ότι iPhone και τηλεόραση χρησιμοποιούν το ίδιο δίκτυο Wi-Fi. Τα δίκτυα επισκεπτών και ορισμένοι δρομολογητές εμποδίζουν τις συσκευές να βλέπουν η μία την άλλη.";
 "Allow Local Network" = "Επιτρέψτε το τοπικό δίκτυο";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Ανοίξτε Ρυθμίσεις iPhone → Screen Mirror και ενεργοποιήστε το Τοπικό δίκτυο.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Ανοίξτε Ρυθμίσεις iPhone → TV Cast και ενεργοποιήστε το Τοπικό δίκτυο.";
 "Restart the TV" = "Επανεκκινήστε την τηλεόραση";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Κλείστε και ανοίξτε ξανά την τηλεόραση. Αν την βγάλετε από την πρίζα για 10 δευτερόλεπτα βοηθά ακόμα περισσότερο.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Γιατί η τηλεόραση καθυστερεί λίγα δευτερόλεπτα;";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Ο κατοπτρισμός μέσω Wi-Fi χρησιμοποιεί ζωντανή ροή βίντεο. Καθυστέρηση 2–4 δευτερολέπτων είναι φυσιολογική και δεν πειράζει για φωτογραφίες, βίντεο και παρουσιάσεις.";
 "There is no sound on the TV" = "Δεν ακούγεται ήχος στην τηλεόραση";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ενεργοποιήστε «Ήχος από εφαρμογές» στον Κατοπτρισμό οθόνης. Ορισμένες εφαρμογές (π.χ. υπηρεσίες streaming) μπλοκάρουν την εγγραφή οθόνης, οπότε δείχνουν μαύρο ή παίζουν χωρίς ήχο.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ενεργοποιήστε «Ήχος από εφαρμογές» στον Κατοπτρισμό οθόνης. Ορισμένες εφαρμογές (π.χ. υπηρεσίες streaming) μπλοκάρουν την εγγραφή οθόνης, οπότε δείχνουν μαύρο ή παίζουν χωρίς ήχο.";
 "Will people see my notifications?" = "Θα βλέπουν οι άλλοι τις ειδοποιήσεις μου;";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "Το iOS δείχνει τις ειδοποιήσεις στην κατοπτρισμένη εικόνα. Ενεργοποιήστε το Μην ενοχλείτε ή μια Εστίαση πριν τον κατοπτρισμό για να τις κρύψετε.";
 "Does it use mobile data?" = "Χρησιμοποιεί δεδομένα κινητής;";
@@ -156,7 +156,7 @@
 "Remote" = "Τηλεχειριστήριο";
 "For Android TV and Google TV" = "Για Android TV και Google TV";
 "Clock and weather on TV" = "Ρολόι και καιρός στην TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Συνδέθηκε";
 "Connecting to %@…" = "Σύνδεση με %@…";
 "Connection failed" = "Η σύνδεση απέτυχε";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Κάτι πήγε στραβά";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Επιλέξτε τηλεόραση για να ξεκινήσετε";
-"Pick Screen Mirror in the list and start." = "Επιλέξτε το Screen Mirror στη λίστα και ξεκινήστε.";
+"Pick TV Cast in the list and start." = "Επιλέξτε το TV Cast στη λίστα και ξεκινήστε.";
 "The TV will show your screen in a few seconds." = "Η τηλεόραση θα δείξει την οθόνη σας σε λίγα δευτερόλεπτα.";
 "Open any app. Everything on your screen is shown on the TV." = "Ανοίξτε οποιαδήποτε εφαρμογή. Ό,τι είναι στην οθόνη εμφανίζεται στην τηλεόραση.";
 "Off" = "Ανενεργό";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Ξεκινήστε κατοπτρισμό ή μεταδώστε φωτογραφίες και βίντεο με ένα άγγιγμα.";
 "Tap to start" = "Πατήστε για έναρξη";
 "Mirror" = "Κατοπτρισμός";
-"Open Screen Mirroring." = "Άνοιγμα Κατοπτρισμού οθόνης.";
+"Open TV Casting." = "Άνοιγμα Κατοπτρισμού οθόνης.";
 "Stops what is playing on the TV." = "Σταματά ό,τι παίζει στην τηλεόραση.";
 "Starting…" = "Έναρξη…";
 "Opening…" = "Άνοιγμα…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Ακύρωση";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Επικολλήστε τη διεύθυνση ενός τραγουδιού (MP3, M4A) ή μιας ροής διαδικτυακού ραδιοφώνου.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Επιτρέψτε πρόσβαση σε Πολυμέσα και Apple Music στις Ρυθμίσεις iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Επιτρέψτε πρόσβαση σε Πολυμέσα και Apple Music στις Ρυθμίσεις iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Τραγούδια προστατευμένα από το Apple Music: %lld. Δεν μπορούν να σταλούν στην τηλεόραση.";
 "This doesn’t look like a link." = "Αυτό δεν μοιάζει με σύνδεσμο.";
 "Opening %@ on the TV…" = "Άνοιγμα %@ στην τηλεόραση…";

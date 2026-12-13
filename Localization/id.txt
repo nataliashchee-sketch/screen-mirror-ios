@@ -48,7 +48,7 @@ Video di halaman ini
 Mikrofon
 Tampilkan tips
 Izinkan akses Jaringan Lokal
-Screen Mirror membutuhkannya untuk menemukan TV. Buka Pengaturan dan aktifkan Jaringan Lokal.
+TV Cast membutuhkannya untuk menemukan TV. Buka Pengaturan dan aktifkan Jaringan Lokal.
 Buka Pengaturan
 Mencari TV di Wi-Fi Anda…
 TV di sekitar
@@ -97,7 +97,7 @@ Pilih TV Anda terlebih dahulu.
 Buka Pencerminan Layar
 Ketuk kartu besar Pencerminan Layar, lalu “Mulai Mencerminkan”.
 Mulai Siaran
-iOS membuka jendela. Pastikan Screen Mirror dipilih lalu ketuk “Mulai Siaran”.
+iOS membuka jendela. Pastikan TV Cast dipilih lalu ketuk “Mulai Siaran”.
 Gunakan aplikasi apa saja
 Dalam beberapa detik TV menampilkan layar Anda. Buka aplikasi apa saja, akan dicerminkan dengan suara.
 Ketuk indikator merah di bagian atas layar, atau “Hentikan Pencerminan” di aplikasi.
@@ -113,12 +113,12 @@ Kendalikan
 Jeda, putar mundur 10 detik, atau seret penggeser untuk melompat ke mana saja.
 Volume
 Gunakan penggeser volume di aplikasi untuk mengubah volume TV.
-Cara menggunakan Screen Mirror
+Cara menggunakan TV Cast
 Langkah singkat dan mudah. Dalam kurang dari semenit Anda sudah menonton di layar besar.
 Wi-Fi yang sama
 Pastikan iPhone dan TV menggunakan jaringan Wi-Fi yang sama. Jaringan tamu dan beberapa router menghalangi perangkat saling melihat.
 Izinkan Jaringan Lokal
-Buka Pengaturan iPhone → Screen Mirror lalu aktifkan Jaringan Lokal.
+Buka Pengaturan iPhone → TV Cast lalu aktifkan Jaringan Lokal.
 Mulai ulang TV
 Matikan TV lalu nyalakan lagi. Mencabut steker selama 10 detik lebih membantu.
 Chromecast built-in
@@ -156,7 +156,7 @@ Tamu mengirim foto lewat QR
 Remote
 Untuk Android TV dan Google TV
 Jam dan cuaca di TV
-Screen Mirror
+TV Cast
 Terhubung
 Menghubungkan ke %@…
 Koneksi gagal
@@ -190,7 +190,7 @@ Pencerminan aktif
 Terjadi kesalahan
 TV: %@
 Pilih TV untuk memulai
-Pilih Screen Mirror di daftar lalu mulai.
+Pilih TV Cast di daftar lalu mulai.
 TV akan menampilkan layar Anda dalam beberapa detik.
 Buka aplikasi apa saja. Semua di layar Anda tampil di TV.
 Mati
@@ -332,7 +332,7 @@ Putar tautan
 https://…
 Batal
 Tempel alamat lagu (MP3, M4A) atau stream radio internet.
-Izinkan akses ke Media & Apple Music di Pengaturan iPhone → Screen Mirror.
+Izinkan akses ke Media & Apple Music di Pengaturan iPhone → TV Cast.
 Lagu dilindungi Apple Music: %lld. Tidak dapat dikirim ke TV.
 Ini sepertinya bukan tautan.
 Membuka %@ di TV…

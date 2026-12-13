@@ -124,7 +124,7 @@ struct GuideHeader: View {
                 .font(.system(size: 40))
                 .foregroundStyle(.tint)
                 .symbolRenderingMode(.hierarchical)
-            Text("How to use Screen Mirror")
+            Text("How to use TV Cast")
                 .font(.title2.bold())
             Text("Short, simple steps. You’ll be watching on the big screen in under a minute.")
                 .font(.subheadline)
@@ -193,7 +193,7 @@ struct TroubleshootView: View {
 
     private let fixes: [(String, LocalizedStringKey, LocalizedStringKey)] = [
         ("wifi", "Same Wi-Fi", "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other."),
-        ("lock.shield", "Allow Local Network", "Open iPhone Settings → Screen Mirror and turn on Local Network."),
+        ("lock.shield", "Allow Local Network", "Open iPhone Settings → TV Cast and turn on Local Network."),
         ("power", "Restart the TV", "Turn the TV off and on again. Unplugging it for 10 seconds helps even more."),
         ("tv", "Chromecast built-in", "Android TV, Google TV, Xiaomi, Sony, Philips, TCL and Chromecast work right away. On some TVs open the Chromecast built-in app once."),
         ("tv.inset.filled", "Samsung and LG", "Turn on the TV’s media sharing (DLNA / “Share content” / “Device connection manager”) in the TV settings."),

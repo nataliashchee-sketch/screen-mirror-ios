@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "A TV não respondeu a tempo.";
 "The TV could not open the player (%@)." = "A TV não conseguiu abrir o player (%@).";
 "The TV could not play this (%@)." = "A TV não conseguiu reproduzir isto (%@).";
-"Start Screen Mirroring" = "Iniciar espelhamento de ecrã";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Abre o espelhamento para mostrar o ecrã na TV.";
+"Start TV Casting" = "Iniciar espelhamento de ecrã";
+"Opens TV Casting so you can show your screen on the TV." = "Abre o espelhamento para mostrar o ecrã na TV.";
 "Show Photos on TV" = "Mostrar fotos na TV";
 "Start Photo Frame" = "Iniciar porta-retratos";
 "Mirror Screen" = "Espelhar ecrã";
@@ -19,7 +19,7 @@
 "Dark" = "Escuro";
 "Your iPhone is not connected to Wi-Fi." = "O seu iPhone não está ligado ao Wi-Fi.";
 "The TV could not open the stream." = "A TV não conseguiu abrir a transmissão.";
-"Screen Mirroring" = "Espelhamento de ecrã";
+"TV Casting" = "Espelhamento de ecrã";
 "Connect to a TV first." = "Ligue-se a uma TV primeiro.";
 "Video" = "Vídeo";
 "iPhone Screen" = "Ecrã do iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Microfone";
 "Show tips" = "Mostrar dicas";
 "Allow Local Network access" = "Permitir acesso à rede local";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "O Screen Mirror precisa disso para encontrar TVs. Abra Definições e ative Rede Local.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "O TV Cast precisa disso para encontrar TVs. Abra Definições e ative Rede Local.";
 "Open Settings" = "Abrir Definições";
 "Looking for TVs on your Wi-Fi…" = "A procurar TVs no seu Wi-Fi…";
 "TVs nearby" = "TVs por perto";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "O sinal verde indica que está ligado. Na próxima vez o app liga sozinho.";
 "Connect to a TV" = "Ligar a uma TV";
 "Choose your TV first." = "Escolha a sua TV primeiro.";
-"Open Screen Mirroring" = "Abra o Espelhamento de ecrã";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Toque no cartão grande Espelhamento de ecrã e depois em “Iniciar espelhamento”.";
+"Open TV Casting" = "Abra o Espelhamento de ecrã";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Toque no cartão grande Espelhamento de ecrã e depois em “Iniciar espelhamento”.";
 "Start Broadcast" = "Iniciar transmissão";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "O iOS abre uma janela. Verifique se o Screen Mirror está selecionado e toque em “Iniciar transmissão”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "O iOS abre uma janela. Verifique se o TV Cast está selecionado e toque em “Iniciar transmissão”.";
 "Use any app" = "Use qualquer app";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Em poucos segundos a TV mostra o seu ecrã. Abra qualquer app: ele é espelhado com som.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Toque no indicador vermelho no topo do ecrã ou em “Parar espelhamento” no app.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pause, volte 10 segundos ou arraste o controlo deslizante para saltar para qualquer ponto.";
 "Volume" = "Volume";
 "Use the volume slider in the app to change the TV volume." = "Use o controlo de volume no app para mudar o volume da TV.";
-"How to use Screen Mirror" = "Como usar o Screen Mirror";
+"How to use TV Cast" = "Como usar o TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Passos curtos e simples. Em menos de um minuto estará a ver no ecrã grande.";
 "Same Wi-Fi" = "Mesmo Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Verifique se o iPhone e a TV usam a mesma rede Wi-Fi. Redes de convidados e alguns roteadores impedem que os aparelhos se vejam.";
 "Allow Local Network" = "Permita a rede local";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Abra Definições do iPhone → Screen Mirror e ative Rede Local.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Abra Definições do iPhone → TV Cast e ative Rede Local.";
 "Restart the TV" = "Reinicie a TV";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Desligue e ligue a TV. Tirá-la da tomada por 10 segundos ajuda ainda mais.";
 "Chromecast built-in" = "Chromecast integrado";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Por que a TV fica alguns segundos atrasada?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "O espelhamento por Wi-Fi usa um vídeo ao vivo. Um atraso de 2–4 segundos é normal e não importa para fotos, vídeos e apresentações.";
 "There is no sound on the TV" = "Não sai som na TV";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ative “Som dos apps” em Espelhamento de ecrã. Alguns apps (por exemplo, serviços de streaming) bloqueiam a gravação de ecrã e mostram ecrã preto ou ficam sem som.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ative “Som dos apps” em Espelhamento de ecrã. Alguns apps (por exemplo, serviços de streaming) bloqueiam a gravação de ecrã e mostram ecrã preto ou ficam sem som.";
 "Will people see my notifications?" = "As pessoas vão ver minhas notificações?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "O iOS mostra as notificações na imagem espelhada. Ative Não incomodar ou um Foco antes de espelhar para escondê-las.";
 "Does it use mobile data?" = "Usa dados móveis?";
@@ -156,7 +156,7 @@
 "Remote" = "Controle";
 "For Android TV and Google TV" = "Para Android TV e Google TV";
 "Clock and weather on TV" = "Relógio e clima na TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Ligado";
 "Connecting to %@…" = "A ligar a %@…";
 "Connection failed" = "Falha na ligação";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Algo deu errado";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Escolha uma TV para começar";
-"Pick Screen Mirror in the list and start." = "Escolha Screen Mirror na lista e inicie.";
+"Pick TV Cast in the list and start." = "Escolha TV Cast na lista e inicie.";
 "The TV will show your screen in a few seconds." = "A TV vai mostrar o seu ecrã em alguns segundos.";
 "Open any app. Everything on your screen is shown on the TV." = "Abra qualquer app. Tudo no seu ecrã aparece na TV.";
 "Off" = "Desligado";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Inicie o espelhamento ou transmita fotos e vídeos com um toque.";
 "Tap to start" = "Toque para começar";
 "Mirror" = "Espelhar";
-"Open Screen Mirroring." = "Abrir Espelhamento de ecrã.";
+"Open TV Casting." = "Abrir Espelhamento de ecrã.";
 "Stops what is playing on the TV." = "Para o que está a reproduzir na TV.";
 "Starting…" = "A iniciar…";
 "Opening…" = "A abrir…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Cancelar";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Cole o endereço de uma música (MP3, M4A) ou de uma rádio online.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Permita o acesso a \"Multimédia e Apple Music\" em Definições do iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Permita o acesso a \"Multimédia e Apple Music\" em Definições do iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld músicas são protegidas pelo Apple Music e não podem ser enviadas à TV.";
 "This doesn’t look like a link." = "Isso não parece um link.";
 "Opening %@ on the TV…" = "A abrir %@ na TV…";

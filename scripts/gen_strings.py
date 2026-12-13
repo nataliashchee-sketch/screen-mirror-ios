@@ -48,7 +48,7 @@ def main():
         if os.path.exists(info_path):
             info = open(info_path, encoding="utf-8").read().rstrip("\n").split("\n")
             write(os.path.join(ROOT, "ScreenMirror/Resources", f"{lang}.lproj", "InfoPlist.strings"),
-                  [("CFBundleDisplayName", "Screen Mirror")] + list(zip(INFO_KEYS, info[:4])))
+                  [("CFBundleDisplayName", "TV Cast")] + list(zip(INFO_KEYS, info[:4])))
     print("languages:", ", ".join(languages))
     sys.exit(0 if ok else 1)
 

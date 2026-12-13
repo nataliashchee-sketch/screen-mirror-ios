@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Televize neodpověděla včas.";
 "The TV could not open the player (%@)." = "Televize nemohla otevřít přehrávač (%@).";
 "The TV could not play this (%@)." = "Televize to nemohla přehrát (%@).";
-"Start Screen Mirroring" = "Spustit zrcadlení obrazovky";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Otevře zrcadlení, abyste mohli ukázat obrazovku na televizi.";
+"Start TV Casting" = "Spustit zrcadlení obrazovky";
+"Opens TV Casting so you can show your screen on the TV." = "Otevře zrcadlení, abyste mohli ukázat obrazovku na televizi.";
 "Show Photos on TV" = "Zobrazit fotky na TV";
 "Start Photo Frame" = "Spustit fotorámeček";
 "Mirror Screen" = "Zrcadlit obrazovku";
@@ -19,7 +19,7 @@
 "Dark" = "Tmavý";
 "Your iPhone is not connected to Wi-Fi." = "iPhone není připojený k Wi-Fi.";
 "The TV could not open the stream." = "Televize nemohla otevřít stream.";
-"Screen Mirroring" = "Zrcadlení obrazovky";
+"TV Casting" = "Zrcadlení obrazovky";
 "Connect to a TV first." = "Nejdřív se připojte k televizi.";
 "Video" = "Video";
 "iPhone Screen" = "Obrazovka iPhonu";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "Zobrazovat tipy";
 "Allow Local Network access" = "Povolte přístup k místní síti";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror ho potřebuje k hledání televizí. Otevřete Nastavení a zapněte Místní síť.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast ho potřebuje k hledání televizí. Otevřete Nastavení a zapněte Místní síť.";
 "Open Settings" = "Otevřít Nastavení";
 "Looking for TVs on your Wi-Fi…" = "Hledáme televize ve vaší Wi-Fi…";
 "TVs nearby" = "Televize poblíž";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Zelená fajfka znamená, že jste připojeni. Příště se aplikace připojí sama.";
 "Connect to a TV" = "Připojit k televizi";
 "Choose your TV first." = "Nejdřív vyberte televizi.";
-"Open Screen Mirroring" = "Otevřete Zrcadlení obrazovky";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Klepněte na velkou kartu Zrcadlení obrazovky a pak na „Spustit zrcadlení“.";
+"Open TV Casting" = "Otevřete Zrcadlení obrazovky";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Klepněte na velkou kartu Zrcadlení obrazovky a pak na „Spustit zrcadlení“.";
 "Start Broadcast" = "Zahájit vysílání";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS otevře okno. Ujistěte se, že je vybraný Screen Mirror, a klepněte na „Zahájit vysílání“.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS otevře okno. Ujistěte se, že je vybraný TV Cast, a klepněte na „Zahájit vysílání“.";
 "Use any app" = "Použijte libovolnou aplikaci";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Za pár sekund televize ukáže vaši obrazovku. Otevřete libovolnou aplikaci, zrcadlí se i se zvukem.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Klepněte na červený indikátor nahoře na obrazovce nebo na „Zastavit zrcadlení“ v aplikaci.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pozastavte, přetočte o 10 sekund zpět nebo přetáhněte posuvník kamkoli.";
 "Volume" = "Hlasitost";
 "Use the volume slider in the app to change the TV volume." = "Hlasitost televize měňte posuvníkem v aplikaci.";
-"How to use Screen Mirror" = "Jak používat Screen Mirror";
+"How to use TV Cast" = "Jak používat TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Krátké jednoduché kroky. Za necelou minutu budete sledovat na velké obrazovce.";
 "Same Wi-Fi" = "Stejná Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Zkontrolujte, že iPhone a televize používají stejnou síť Wi-Fi. Sítě pro hosty a některé routery brání zařízením, aby se navzájem viděla.";
 "Allow Local Network" = "Povolte místní síť";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Otevřete Nastavení iPhonu → Screen Mirror a zapněte Místní síť.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Otevřete Nastavení iPhonu → TV Cast a zapněte Místní síť.";
 "Restart the TV" = "Restartujte televizi";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Vypněte televizi a znovu ji zapněte. Ještě víc pomůže odpojit ji na 10 sekund ze zásuvky.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Proč je televize o pár sekund pozadu?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Zrcadlení přes Wi-Fi používá živý videostream. Zpoždění 2–4 sekundy je normální a u fotek, videí a prezentací nevadí.";
 "There is no sound on the TV" = "Televize nehraje zvuk";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "V Zrcadlení obrazovky zapněte „Zvuk z aplikací“. Některé aplikace (například streamovací služby) blokují záznam obrazovky, takže ukazují černou nebo hrají bez zvuku.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "V Zrcadlení obrazovky zapněte „Zvuk z aplikací“. Některé aplikace (například streamovací služby) blokují záznam obrazovky, takže ukazují černou nebo hrají bez zvuku.";
 "Will people see my notifications?" = "Uvidí lidé moje oznámení?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS zobrazuje oznámení i ve zrcadleném obrazu. Před zrcadlením zapněte Nerušit nebo režim soustředění.";
 "Does it use mobile data?" = "Spotřebovává mobilní data?";
@@ -156,7 +156,7 @@
 "Remote" = "Ovladač";
 "For Android TV and Google TV" = "Pro Android TV a Google TV";
 "Clock and weather on TV" = "Hodiny a počasí na TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Připojeno";
 "Connecting to %@…" = "Připojování k %@…";
 "Connection failed" = "Připojení se nezdařilo";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Něco se pokazilo";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Vyberte televizi a začněte";
-"Pick Screen Mirror in the list and start." = "Vyberte v seznamu Screen Mirror a spusťte.";
+"Pick TV Cast in the list and start." = "Vyberte v seznamu TV Cast a spusťte.";
 "The TV will show your screen in a few seconds." = "Televize za pár sekund ukáže vaši obrazovku.";
 "Open any app. Everything on your screen is shown on the TV." = "Otevřete libovolnou aplikaci. Vše na obrazovce se ukáže na televizi.";
 "Off" = "Vyp.";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Spusťte zrcadlení nebo přeneste fotky a videa jedním klepnutím.";
 "Tap to start" = "Klepnutím spustíte";
 "Mirror" = "Zrcadlit";
-"Open Screen Mirroring." = "Otevřít Zrcadlení obrazovky.";
+"Open TV Casting." = "Otevřít Zrcadlení obrazovky.";
 "Stops what is playing on the TV." = "Zastaví, co hraje na televizi.";
 "Starting…" = "Spouštění…";
 "Opening…" = "Otevírání…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Zrušit";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Vložte adresu skladby (MP3, M4A) nebo streamu internetového rádia.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Povolte přístup k Médiím a Apple Music v Nastavení iPhonu → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Povolte přístup k Médiím a Apple Music v Nastavení iPhonu → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Skladby chráněné Apple Music: %lld. Nelze je poslat na televizi.";
 "This doesn’t look like a link." = "Tohle nevypadá jako odkaz.";
 "Opening %@ on the TV…" = "Otevírání %@ na televizi…";

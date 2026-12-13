@@ -156,7 +156,7 @@ final class FeatureLogicTests: XCTestCase {
     func testDiagnosticsReportHasHeader() {
         DiagnosticsLog.shared.add("test line")
         let report = DiagnosticsLog.shared.report()
-        XCTAssertTrue(report.hasPrefix("Screen Mirror"))
+        XCTAssertTrue(report.hasPrefix("TV Cast"))
         XCTAssertTrue(report.contains("test line"))
     }
 

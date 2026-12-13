@@ -1,4 +1,4 @@
-Screen Mirror busca televisores en tu red Wi-Fi para mostrar fotos, vídeos y música en ellos y funcionar como mando.
+TV Cast busca televisores en tu red Wi-Fi para mostrar fotos, vídeos y música en ellos y funcionar como mando.
 Elige fotos y vídeos para mostrarlos en tu tele.
 Muestra el tiempo local en el marco de fotos. Tu ubicación se usa una vez y nunca se guarda.
 Elige canciones de la biblioteca musical del iPhone para reproducirlas en el televisor.

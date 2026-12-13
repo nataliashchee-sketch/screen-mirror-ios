@@ -48,7 +48,7 @@ Vídeos en esta página
 Micrófono
 Mostrar consejos
 Permitir acceso a la red local
-Screen Mirror lo necesita para encontrar televisores. Abre Ajustes y activa «Red local».
+TV Cast lo necesita para encontrar televisores. Abre Ajustes y activa «Red local».
 Abrir Ajustes
 Buscando televisores en tu Wi-Fi…
 Televisores cercanos
@@ -97,7 +97,7 @@ Elige primero tu televisor.
 Abre Duplicado de pantalla
 Toca la tarjeta grande de Duplicado de pantalla y luego «Empezar a duplicar».
 Iniciar transmisión
-iOS abre una ventana. Asegúrate de que Screen Mirror está seleccionado y toca «Iniciar transmisión».
+iOS abre una ventana. Asegúrate de que TV Cast está seleccionado y toca «Iniciar transmisión».
 Usa cualquier app
 En pocos segundos la tele muestra tu pantalla. Abre cualquier app y se duplicará con sonido.
 Toca el indicador rojo de la parte superior o «Dejar de duplicar» en la app.
@@ -113,12 +113,12 @@ Contrólalo
 Pausa, retrocede 10 segundos o arrastra la barra a cualquier punto.
 Volumen
 Usa el control de volumen de la app para cambiar el volumen de la tele.
-Cómo usar Screen Mirror
+Cómo usar TV Cast
 Pasos cortos y sencillos. En menos de un minuto estarás viendo en pantalla grande.
 La misma Wi-Fi
 Comprueba que el iPhone y la tele usan la misma Wi-Fi. Las redes de invitados y algunos routers impiden que los dispositivos se vean.
 Permite la red local
-Abre Ajustes del iPhone → Screen Mirror y activa «Red local».
+Abre Ajustes del iPhone → TV Cast y activa «Red local».
 Reinicia el televisor
 Apaga y enciende la tele. Desenchufarla 10 segundos ayuda aún más.
 Chromecast integrado
@@ -156,7 +156,7 @@ Los invitados envían por QR
 Mando
 Para Android TV y Google TV
 Reloj y tiempo en la tele
-Screen Mirror
+TV Cast
 Conectado
 Conectando con %@…
 Error de conexión
@@ -190,7 +190,7 @@ Duplicado activado
 Algo salió mal
 Tele: %@
 Elige un televisor para empezar
-Elige Screen Mirror en la lista e inicia.
+Elige TV Cast en la lista e inicia.
 La tele mostrará tu pantalla en unos segundos.
 Abre cualquier app. Todo lo que hay en tu pantalla se ve en la tele.
 No
@@ -332,7 +332,7 @@ Reproducir un enlace
 https://…
 Cancelar
 Pega la dirección de una canción (MP3, M4A) o de una emisora por internet.
-Permite el acceso a «Contenido y Apple Music» en Ajustes del iPhone → Screen Mirror.
+Permite el acceso a «Contenido y Apple Music» en Ajustes del iPhone → TV Cast.
 %lld canciones están protegidas por Apple Music y no se pueden enviar a la TV.
 Esto no parece un enlace.
 Abriendo %@ en la TV…

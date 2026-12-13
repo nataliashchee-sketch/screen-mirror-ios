@@ -48,7 +48,7 @@ Video's op deze pagina
 Microfoon
 Tips tonen
 Sta toegang tot lokaal netwerk toe
-Screen Mirror heeft dit nodig om tv's te vinden. Open Instellingen en zet Lokaal netwerk aan.
+TV Cast heeft dit nodig om tv's te vinden. Open Instellingen en zet Lokaal netwerk aan.
 Open Instellingen
 Zoeken naar tv's op je wifi…
 Tv's in de buurt
@@ -97,7 +97,7 @@ Kies eerst je tv.
 Open Schermdeling
 Tik op de grote kaart Schermdeling en dan op 'Delen starten'.
 Uitzending starten
-iOS opent een venster. Zorg dat Screen Mirror is geselecteerd en tik op 'Start uitzending'.
+iOS opent een venster. Zorg dat TV Cast is geselecteerd en tik op 'Start uitzending'.
 Gebruik elke app
 Binnen een paar seconden toont de tv je scherm. Open een app, die wordt met geluid gedeeld.
 Tik op de rode indicator boven in het scherm, of op 'Delen stoppen' in de app.
@@ -113,12 +113,12 @@ Bedien hem
 Pauzeer, spoel 10 seconden terug of sleep de schuifbalk om ergens heen te springen.
 Volume
 Gebruik de volumeschuif in de app om het tv-volume te wijzigen.
-Zo gebruik je Screen Mirror
+Zo gebruik je TV Cast
 Korte, simpele stappen. Binnen een minuut kijk je op het grote scherm.
 Dezelfde wifi
 Controleer of iPhone en tv hetzelfde wifinetwerk gebruiken. Gastnetwerken en sommige routers laten apparaten elkaar niet zien.
 Lokaal netwerk toestaan
-Open iPhone-instellingen → Screen Mirror en zet Lokaal netwerk aan.
+Open iPhone-instellingen → TV Cast en zet Lokaal netwerk aan.
 Herstart de tv
 Zet de tv uit en weer aan. 10 seconden de stekker eruit helpt nog beter.
 Chromecast built-in
@@ -156,7 +156,7 @@ Gasten sturen foto's via QR
 Afstandsbediening
 Voor Android TV en Google TV
 Klok en weer op tv
-Screen Mirror
+TV Cast
 Verbonden
 Verbinden met %@…
 Verbinden mislukt
@@ -190,7 +190,7 @@ Delen staat aan
 Er ging iets mis
 Tv: %@
 Kies een tv om te beginnen
-Kies Screen Mirror in de lijst en start.
+Kies TV Cast in de lijst en start.
 De tv toont je scherm binnen een paar seconden.
 Open een app. Alles op je scherm wordt op de tv getoond.
 Uit
@@ -332,7 +332,7 @@ Speel een link af
 https://…
 Annuleer
 Plak het adres van een nummer (MP3, M4A) of een internetradiostream.
-Sta toegang tot Media en Apple Music toe in iPhone-instellingen → Screen Mirror.
+Sta toegang tot Media en Apple Music toe in iPhone-instellingen → TV Cast.
 %lld nummers zijn beschermd door Apple Music en kunnen niet naar de tv worden gestuurd.
 Dit lijkt geen link.
 %@ openen op de tv…

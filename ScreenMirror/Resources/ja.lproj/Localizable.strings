@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "テレビが時間内に応答しませんでした。";
 "The TV could not open the player (%@)." = "テレビでプレーヤーを開けませんでした（%@）。";
 "The TV could not play this (%@)." = "テレビでこれを再生できませんでした（%@）。";
-"Start Screen Mirroring" = "画面ミラーリングを開始";
-"Opens Screen Mirroring so you can show your screen on the TV." = "画面ミラーリングを開いてテレビに画面を表示します。";
+"Start TV Casting" = "画面ミラーリングを開始";
+"Opens TV Casting so you can show your screen on the TV." = "画面ミラーリングを開いてテレビに画面を表示します。";
 "Show Photos on TV" = "写真をテレビに表示";
 "Start Photo Frame" = "フォトフレームを開始";
 "Mirror Screen" = "画面をミラーリング";
@@ -19,7 +19,7 @@
 "Dark" = "ダーク";
 "Your iPhone is not connected to Wi-Fi." = "iPhoneがWi-Fiに接続されていません。";
 "The TV could not open the stream." = "テレビでストリームを開けませんでした。";
-"Screen Mirroring" = "画面ミラーリング";
+"TV Casting" = "画面ミラーリング";
 "Connect to a TV first." = "先にテレビに接続してください。";
 "Video" = "ビデオ";
 "iPhone Screen" = "iPhoneの画面";
@@ -48,7 +48,7 @@
 "Microphone" = "マイク";
 "Show tips" = "ヒントを表示";
 "Allow Local Network access" = "ローカルネットワークへのアクセスを許可";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "テレビを見つけるために必要です。設定を開いてローカルネットワークをオンにしてください。";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "テレビを見つけるために必要です。設定を開いてローカルネットワークをオンにしてください。";
 "Open Settings" = "設定を開く";
 "Looking for TVs on your Wi-Fi…" = "Wi-Fi上のテレビを検索中…";
 "TVs nearby" = "近くのテレビ";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "緑のチェックは接続中を意味します。次回からアプリが自動で接続します。";
 "Connect to a TV" = "テレビに接続";
 "Choose your TV first." = "先にテレビを選んでください。";
-"Open Screen Mirroring" = "画面ミラーリングを開く";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "大きな画面ミラーリングのカードをタップし、「ミラーリングを開始」をタップします。";
+"Open TV Casting" = "画面ミラーリングを開く";
+"Tap the big TV Casting card, then “Start Mirroring”." = "大きな画面ミラーリングのカードをタップし、「ミラーリングを開始」をタップします。";
 "Start Broadcast" = "ブロードキャストを開始";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOSのウインドウが開きます。Screen Mirrorが選択されていることを確認し、「ブロードキャストを開始」をタップします。";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOSのウインドウが開きます。TV Castが選択されていることを確認し、「ブロードキャストを開始」をタップします。";
 "Use any app" = "好きなアプリを使う";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "数秒でテレビに画面が表示されます。どのアプリを開いても音声付きでミラーリングされます。";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "画面上部の赤いインジケータか、アプリの「ミラーリングを停止」をタップします。";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "一時停止、10秒戻し、スライダーをドラッグして好きな位置へ移動できます。";
 "Volume" = "音量";
 "Use the volume slider in the app to change the TV volume." = "アプリの音量スライダーでテレビの音量を変更します。";
-"How to use Screen Mirror" = "Screen Mirrorの使い方";
+"How to use TV Cast" = "TV Castの使い方";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "短くてシンプルな手順。1分以内に大画面で楽しめます。";
 "Same Wi-Fi" = "同じWi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "iPhoneとテレビが同じWi-Fiネットワークを使っているか確認してください。ゲストネットワークや一部のルーターは機器同士が見えないようにしています。";
 "Allow Local Network" = "ローカルネットワークを許可";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "iPhoneの設定 → Screen Mirrorを開き、ローカルネットワークをオンにします。";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "iPhoneの設定 → TV Castを開き、ローカルネットワークをオンにします。";
 "Restart the TV" = "テレビを再起動";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "テレビの電源を切って入れ直します。電源プラグを10秒抜くとさらに効果的です。";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "テレビが数秒遅れるのはなぜ？";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Wi-Fiでのミラーリングはライブ映像ストリームを使います。2〜4秒の遅延は正常で、写真、ビデオ、プレゼンテーションには影響しません。";
 "There is no sound on the TV" = "テレビから音が出ない";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "画面ミラーリングで「アプリの音声」をオンにしてください。一部のアプリ（動画配信サービスなど）は画面収録をブロックするため、黒い画面や無音になります。";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "画面ミラーリングで「アプリの音声」をオンにしてください。一部のアプリ（動画配信サービスなど）は画面収録をブロックするため、黒い画面や無音になります。";
 "Will people see my notifications?" = "通知を見られてしまう？";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOSはミラーリング映像に通知を表示します。隠すにはミラーリング前におやすみモードか集中モードをオンにしてください。";
 "Does it use mobile data?" = "モバイルデータを使いますか？";
@@ -156,7 +156,7 @@
 "Remote" = "リモコン";
 "For Android TV and Google TV" = "Android TVとGoogle TV用";
 "Clock and weather on TV" = "テレビに時計と天気";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "接続済み";
 "Connecting to %@…" = "%@ に接続中…";
 "Connection failed" = "接続できませんでした";
@@ -190,7 +190,7 @@
 "Something went wrong" = "問題が発生しました";
 "TV: %@" = "テレビ：%@";
 "Choose a TV to begin" = "テレビを選んで開始";
-"Pick Screen Mirror in the list and start." = "リストでScreen Mirrorを選んで開始します。";
+"Pick TV Cast in the list and start." = "リストでTV Castを選んで開始します。";
 "The TV will show your screen in a few seconds." = "数秒でテレビに画面が表示されます。";
 "Open any app. Everything on your screen is shown on the TV." = "好きなアプリを開いてください。画面のすべてがテレビに表示されます。";
 "Off" = "オフ";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "ワンタップでミラーリングを開始、または写真やビデオをキャスト。";
 "Tap to start" = "タップして開始";
 "Mirror" = "ミラーリング";
-"Open Screen Mirroring." = "画面ミラーリングを開きます。";
+"Open TV Casting." = "画面ミラーリングを開きます。";
 "Stops what is playing on the TV." = "テレビで再生中のものを停止します。";
 "Starting…" = "開始中…";
 "Opening…" = "開いています…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "キャンセル";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "曲（MP3、M4A）またはインターネットラジオのアドレスを貼り付けます。";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "iPhone の設定 → Screen Mirror で「メディアと Apple Music」へのアクセスを許可してください。";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "iPhone の設定 → TV Cast で「メディアと Apple Music」へのアクセスを許可してください。";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld 曲は Apple Music で保護されているため、テレビに送れません。";
 "This doesn’t look like a link." = "リンクではないようです。";
 "Opening %@ on the TV…" = "テレビで %@ を開いています…";

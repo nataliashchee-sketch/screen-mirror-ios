@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "A tévé nem válaszolt időben.";
 "The TV could not open the player (%@)." = "A tévé nem tudta megnyitni a lejátszót (%@).";
 "The TV could not play this (%@)." = "A tévé nem tudta lejátszani ezt (%@).";
-"Start Screen Mirroring" = "Képernyőtükrözés indítása";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Megnyitja a képernyőtükrözést, hogy a képernyőt a tévén mutasd.";
+"Start TV Casting" = "Képernyőtükrözés indítása";
+"Opens TV Casting so you can show your screen on the TV." = "Megnyitja a képernyőtükrözést, hogy a képernyőt a tévén mutasd.";
 "Show Photos on TV" = "Fotók a tévén";
 "Start Photo Frame" = "Fotókeret indítása";
 "Mirror Screen" = "Képernyő tükrözése";
@@ -19,7 +19,7 @@
 "Dark" = "Sötét";
 "Your iPhone is not connected to Wi-Fi." = "Az iPhone nem csatlakozik Wi-Fi-hez.";
 "The TV could not open the stream." = "A tévé nem tudta megnyitni a streamet.";
-"Screen Mirroring" = "Képernyőtükrözés";
+"TV Casting" = "Képernyőtükrözés";
 "Connect to a TV first." = "Előbb csatlakozz egy tévéhez.";
 "Video" = "Videó";
 "iPhone Screen" = "iPhone képernyője";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "Tippek megjelenítése";
 "Allow Local Network access" = "Engedélyezd a helyi hálózatot";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "A Screen Mirrornak erre van szüksége a tévék kereséséhez. Nyisd meg a Beállításokat, és kapcsold be a Helyi hálózatot.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "A TV Castnak erre van szüksége a tévék kereséséhez. Nyisd meg a Beállításokat, és kapcsold be a Helyi hálózatot.";
 "Open Settings" = "Beállítások megnyitása";
 "Looking for TVs on your Wi-Fi…" = "Tévék keresése a Wi-Fi-hálózaton…";
 "TVs nearby" = "Közeli tévék";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "A zöld pipa azt jelenti, hogy csatlakozva vagy. Legközelebb az app magától csatlakozik.";
 "Connect to a TV" = "Csatlakozás tévéhez";
 "Choose your TV first." = "Előbb válaszd ki a tévét.";
-"Open Screen Mirroring" = "Nyisd meg a Képernyőtükrözést";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Koppints a nagy Képernyőtükrözés kártyára, majd a „Tükrözés indítása” gombra.";
+"Open TV Casting" = "Nyisd meg a Képernyőtükrözést";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Koppints a nagy Képernyőtükrözés kártyára, majd a „Tükrözés indítása” gombra.";
 "Start Broadcast" = "Közvetítés indítása";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "Az iOS megnyit egy ablakot. Ellenőrizd, hogy a Screen Mirror van kiválasztva, és koppints a „Közvetítés indítása” gombra.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "Az iOS megnyit egy ablakot. Ellenőrizd, hogy a TV Cast van kiválasztva, és koppints a „Közvetítés indítása” gombra.";
 "Use any app" = "Használj bármilyen appot";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Pár másodperc múlva a tévé mutatja a képernyődet. Nyiss meg bármilyen appot, hanggal együtt tükröződik.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Koppints a képernyő tetején lévő piros jelzőre, vagy a „Tükrözés leállítása” gombra az appban.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Szüneteltesd, tekerj vissza 10 másodpercet, vagy húzd a csúszkát bárhová.";
 "Volume" = "Hangerő";
 "Use the volume slider in the app to change the TV volume." = "Az appban lévő csúszkával állíthatod a tévé hangerejét.";
-"How to use Screen Mirror" = "A Screen Mirror használata";
+"How to use TV Cast" = "A TV Cast használata";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Rövid, egyszerű lépések. Egy percen belül a nagy képernyőn nézed.";
 "Same Wi-Fi" = "Ugyanaz a Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Ellenőrizd, hogy az iPhone és a tévé ugyanazt a Wi-Fi-hálózatot használja. A vendéghálózatok és néhány router nem engedi, hogy az eszközök lássák egymást.";
 "Allow Local Network" = "Engedélyezd a helyi hálózatot";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Nyisd meg az iPhone Beállítások → Screen Mirror menüt, és kapcsold be a Helyi hálózatot.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Nyisd meg az iPhone Beállítások → TV Cast menüt, és kapcsold be a Helyi hálózatot.";
 "Restart the TV" = "Indítsd újra a tévét";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Kapcsold ki, majd be a tévét. Ha 10 másodpercre kihúzod a konnektorból, az még jobban segít.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Miért késik a tévé néhány másodpercet?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "A Wi-Fi-s tükrözés élő videostreamet használ. A 2–4 másodperces késés normális, és fotóknál, videóknál, bemutatóknál nem számít.";
 "There is no sound on the TV" = "Nincs hang a tévén";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Kapcsold be az „Appok hangja” opciót a Képernyőtükrözésben. Egyes appok (például streamingszolgáltatások) tiltják a képernyőfelvételt, ezért feketét mutatnak vagy hang nélkül játszanak.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Kapcsold be az „Appok hangja” opciót a Képernyőtükrözésben. Egyes appok (például streamingszolgáltatások) tiltják a képernyőfelvételt, ezért feketét mutatnak vagy hang nélkül játszanak.";
 "Will people see my notifications?" = "Látják mások az értesítéseimet?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "Az iOS a tükrözött képen is mutatja az értesítéseket. Tükrözés előtt kapcsold be a Ne zavarjanak vagy egy Fókusz módot, hogy elrejtsd őket.";
 "Does it use mobile data?" = "Használ mobiladatot?";
@@ -156,7 +156,7 @@
 "Remote" = "Távirányító";
 "For Android TV and Google TV" = "Android TV-hez és Google TV-hez";
 "Clock and weather on TV" = "Óra és időjárás a tévén";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Csatlakozva";
 "Connecting to %@…" = "Csatlakozás: %@…";
 "Connection failed" = "A csatlakozás sikertelen";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Valami hiba történt";
 "TV: %@" = "Tévé: %@";
 "Choose a TV to begin" = "Válassz tévét a kezdéshez";
-"Pick Screen Mirror in the list and start." = "Válaszd a Screen Mirrort a listában, és indítsd el.";
+"Pick TV Cast in the list and start." = "Válaszd a TV Castt a listában, és indítsd el.";
 "The TV will show your screen in a few seconds." = "A tévé néhány másodpercen belül mutatja a képernyődet.";
 "Open any app. Everything on your screen is shown on the TV." = "Nyiss meg bármilyen appot. Minden, ami a képernyőn van, megjelenik a tévén.";
 "Off" = "Ki";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Indítsd a tükrözést, vagy küldj fotókat és videókat egy koppintással.";
 "Tap to start" = "Koppints az indításhoz";
 "Mirror" = "Tükrözés";
-"Open Screen Mirroring." = "Képernyőtükrözés megnyitása.";
+"Open TV Casting." = "Képernyőtükrözés megnyitása.";
 "Stops what is playing on the TV." = "Leállítja, ami a tévén szól.";
 "Starting…" = "Indítás…";
 "Opening…" = "Megnyitás…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Mégsem";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Illeszd be egy dal (MP3, M4A) vagy internetes rádióstream címét.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Engedélyezd a Média és Apple Music elérését az iPhone Beállítások → Screen Mirror menüben.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Engedélyezd a Média és Apple Music elérését az iPhone Beállítások → TV Cast menüben.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Apple Music által védett dalok: %lld. Ezek nem küldhetők a tévére.";
 "This doesn’t look like a link." = "Ez nem tűnik linknek.";
 "Opening %@ on the TV…" = "%@ megnyitása a tévén…";

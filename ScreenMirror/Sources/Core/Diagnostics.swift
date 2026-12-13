@@ -34,7 +34,7 @@ final class DiagnosticsLog {
         let info = Bundle.main.infoDictionary
         let version = "\(info?["CFBundleShortVersionString"] as? String ?? "?") (\(info?["CFBundleVersion"] as? String ?? "?"))"
         var header = [
-            "Screen Mirror \(version)",
+            "TV Cast \(version)",
             "iOS \(UIDevice.current.systemVersion), \(Self.modelIdentifier())",
             "Language: \(Locale.preferredLanguages.first ?? "?")"
         ]

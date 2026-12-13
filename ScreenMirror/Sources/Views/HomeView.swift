@@ -85,7 +85,7 @@ struct HomeView: View {
                 .animation(.snappy, value: cast.activity)
             }
             .background(Color(.systemGroupedBackground))
-            .navigationTitle("Screen Mirror")
+            .navigationTitle("TV Cast")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
                     Button {

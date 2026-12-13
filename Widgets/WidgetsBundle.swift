@@ -40,7 +40,7 @@ struct QuickActionsWidget: Widget {
                     LinearGradient(colors: [.blue, .indigo], startPoint: .topLeading, endPoint: .bottomTrailing)
                 }
         }
-        .configurationDisplayName("Screen Mirror")
+        .configurationDisplayName("TV Cast")
         .description("Open the TV remote or cast photos and videos in one tap.")
         .supportedFamilies([.systemSmall, .systemMedium])
     }
@@ -64,7 +64,7 @@ struct QuickActionsView: View {
             }
         } else {
             VStack(alignment: .leading, spacing: 10) {
-                Text("Screen Mirror").font(.headline).foregroundStyle(.white)
+                Text("TV Cast").font(.headline).foregroundStyle(.white)
                 HStack(spacing: 10) {
                     action(.music, "music.note", "Music")
                     action(.photos, "photo.fill", "Photos")

@@ -1,5 +1,5 @@
-"CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Screen Mirror hledá televize ve vaší síti Wi-Fi, aby na nich mohl ukazovat fotky, videa a hudbu a fungovat jako ovladač.";
+"CFBundleDisplayName" = "TV Cast";
+"NSLocalNetworkUsageDescription" = "TV Cast hledá televize ve vaší síti Wi-Fi, aby na nich mohl ukazovat fotky, videa a hudbu a fungovat jako ovladač.";
 "NSPhotoLibraryUsageDescription" = "Vyberte fotky a videa, které chcete ukázat na televizi.";
 "NSLocationWhenInUseUsageDescription" = "Zobrazit místní počasí na fotorámečku televize. Poloha se použije jednou a nikdy se neukládá.";
 "NSAppleMusicUsageDescription" = "Vybírejte skladby z hudební knihovny iPhonu a přehrávejte je na televizi.";

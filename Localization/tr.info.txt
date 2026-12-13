@@ -1,4 +1,4 @@
-Screen Mirror, fotoğraf, video ve müzik göstermek ve kumanda olarak çalışmak için Wi-Fi ağınızdaki TV'leri arar.
+TV Cast, fotoğraf, video ve müzik göstermek ve kumanda olarak çalışmak için Wi-Fi ağınızdaki TV'leri arar.
 TV’de gösterilecek fotoğraf ve videoları seç.
 Fotoğraf çerçevesinde yerel hava durumunu gösterir. Konumun bir kez kullanılır ve asla kaydedilmez.
 TV'de çalmak için iPhone müzik arşivinizden şarkı seçin.

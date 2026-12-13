@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV tidak menjawab tepat pada masanya.";
 "The TV could not open the player (%@)." = "TV tidak dapat membuka pemain (%@).";
 "The TV could not play this (%@)." = "TV tidak dapat memainkan ini (%@).";
-"Start Screen Mirroring" = "Mulakan Pencerminan Skrin";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Membuka Pencerminan Skrin supaya anda boleh menunjukkan skrin pada TV.";
+"Start TV Casting" = "Mulakan Pencerminan Skrin";
+"Opens TV Casting so you can show your screen on the TV." = "Membuka Pencerminan Skrin supaya anda boleh menunjukkan skrin pada TV.";
 "Show Photos on TV" = "Tunjukkan Foto pada TV";
 "Start Photo Frame" = "Mulakan Bingkai Foto";
 "Mirror Screen" = "Cermin Skrin";
@@ -19,7 +19,7 @@
 "Dark" = "Gelap";
 "Your iPhone is not connected to Wi-Fi." = "iPhone anda tidak disambungkan ke Wi-Fi.";
 "The TV could not open the stream." = "TV tidak dapat membuka strim.";
-"Screen Mirroring" = "Pencerminan Skrin";
+"TV Casting" = "Pencerminan Skrin";
 "Connect to a TV first." = "Sambung ke TV dahulu.";
 "Video" = "Video";
 "iPhone Screen" = "Skrin iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "Tunjukkan petua";
 "Allow Local Network access" = "Benarkan akses Rangkaian Setempat";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror memerlukannya untuk mencari TV. Buka Tetapan dan hidupkan Rangkaian Setempat.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast memerlukannya untuk mencari TV. Buka Tetapan dan hidupkan Rangkaian Setempat.";
 "Open Settings" = "Buka Tetapan";
 "Looking for TVs on your Wi-Fi…" = "Mencari TV pada Wi-Fi anda…";
 "TVs nearby" = "TV berdekatan";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Tanda semak hijau bermaksud anda telah disambungkan. Lain kali aplikasi menyambung sendiri.";
 "Connect to a TV" = "Sambung ke TV";
 "Choose your TV first." = "Pilih TV anda dahulu.";
-"Open Screen Mirroring" = "Buka Pencerminan Skrin";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Ketik kad besar Pencerminan Skrin, kemudian “Mulakan Pencerminan”.";
+"Open TV Casting" = "Buka Pencerminan Skrin";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Ketik kad besar Pencerminan Skrin, kemudian “Mulakan Pencerminan”.";
 "Start Broadcast" = "Mulakan Siaran";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS membuka tetingkap. Pastikan Screen Mirror dipilih dan ketik “Mulakan Siaran”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS membuka tetingkap. Pastikan TV Cast dipilih dan ketik “Mulakan Siaran”.";
 "Use any app" = "Gunakan mana-mana aplikasi";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Dalam beberapa saat TV menunjukkan skrin anda. Buka mana-mana aplikasi, ia dicerminkan dengan bunyi.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Ketik penunjuk merah di bahagian atas skrin, atau “Henti Pencerminan” dalam aplikasi.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Jeda, undur 10 saat atau seret peluncur ke mana-mana sahaja.";
 "Volume" = "Kelantangan";
 "Use the volume slider in the app to change the TV volume." = "Gunakan peluncur kelantangan dalam aplikasi untuk menukar kelantangan TV.";
-"How to use Screen Mirror" = "Cara menggunakan Screen Mirror";
+"How to use TV Cast" = "Cara menggunakan TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Langkah pendek dan mudah. Anda akan menonton pada skrin besar dalam masa kurang seminit.";
 "Same Wi-Fi" = "Wi-Fi yang sama";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Semak bahawa iPhone dan TV menggunakan rangkaian Wi-Fi yang sama. Rangkaian tetamu dan sesetengah penghala menghalang peranti daripada melihat satu sama lain.";
 "Allow Local Network" = "Benarkan Rangkaian Setempat";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Buka Tetapan iPhone → Screen Mirror dan hidupkan Rangkaian Setempat.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Buka Tetapan iPhone → TV Cast dan hidupkan Rangkaian Setempat.";
 "Restart the TV" = "Mulakan semula TV";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Matikan TV dan hidupkan semula. Mencabut palam selama 10 saat lebih membantu.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Mengapa TV ketinggalan beberapa saat?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Pencerminan melalui Wi-Fi menggunakan strim video langsung. Kelewatan 2–4 saat adalah biasa dan tidak penting untuk foto, video dan pembentangan.";
 "There is no sound on the TV" = "Tiada bunyi pada TV";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Hidupkan “Bunyi daripada aplikasi” dalam Pencerminan Skrin. Sesetengah aplikasi (contohnya perkhidmatan penstriman) menyekat rakaman skrin, jadi ia menunjukkan skrin hitam atau main tanpa bunyi.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Hidupkan “Bunyi daripada aplikasi” dalam Pencerminan Skrin. Sesetengah aplikasi (contohnya perkhidmatan penstriman) menyekat rakaman skrin, jadi ia menunjukkan skrin hitam atau main tanpa bunyi.";
 "Will people see my notifications?" = "Adakah orang lain akan nampak pemberitahuan saya?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS menunjukkan pemberitahuan dalam gambar yang dicerminkan. Hidupkan Jangan Ganggu atau Fokus sebelum mencermin untuk menyembunyikannya.";
 "Does it use mobile data?" = "Adakah ia menggunakan data mudah alih?";
@@ -156,7 +156,7 @@
 "Remote" = "Alat Kawalan Jauh";
 "For Android TV and Google TV" = "Untuk Android TV dan Google TV";
 "Clock and weather on TV" = "Jam dan cuaca pada TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Disambungkan";
 "Connecting to %@…" = "Menyambung ke %@…";
 "Connection failed" = "Sambungan gagal";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Sesuatu tidak kena";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Pilih TV untuk bermula";
-"Pick Screen Mirror in the list and start." = "Pilih Screen Mirror dalam senarai dan mulakan.";
+"Pick TV Cast in the list and start." = "Pilih TV Cast dalam senarai dan mulakan.";
 "The TV will show your screen in a few seconds." = "TV akan menunjukkan skrin anda dalam beberapa saat.";
 "Open any app. Everything on your screen is shown on the TV." = "Buka mana-mana aplikasi. Semua pada skrin anda ditunjukkan pada TV.";
 "Off" = "Mati";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Mulakan pencerminan atau hantar foto dan video dengan satu ketikan.";
 "Tap to start" = "Ketik untuk mula";
 "Mirror" = "Cermin";
-"Open Screen Mirroring." = "Buka Pencerminan Skrin.";
+"Open TV Casting." = "Buka Pencerminan Skrin.";
 "Stops what is playing on the TV." = "Menghentikan apa yang dimainkan pada TV.";
 "Starting…" = "Memulakan…";
 "Opening…" = "Membuka…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Batal";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Tampal alamat lagu (MP3, M4A) atau strim radio internet.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Benarkan akses kepada Media & Apple Music dalam Tetapan iPhone → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Benarkan akses kepada Media & Apple Music dalam Tetapan iPhone → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Lagu yang dilindungi Apple Music: %lld. Tidak boleh dihantar ke TV.";
 "This doesn’t look like a link." = "Ini tidak kelihatan seperti pautan.";
 "Opening %@ on the TV…" = "Membuka %@ pada TV…";

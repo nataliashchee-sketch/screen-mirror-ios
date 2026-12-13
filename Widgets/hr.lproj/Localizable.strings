@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "Televizor nije odgovorio na vrijeme.";
 "The TV could not open the player (%@)." = "Televizor nije mogao otvoriti reproduktor (%@).";
 "The TV could not play this (%@)." = "Televizor ovo nije mogao reproducirati (%@).";
-"Start Screen Mirroring" = "Pokreni zrcaljenje zaslona";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Otvara zrcaljenje zaslona kako biste prikazali zaslon na televizoru.";
+"Start TV Casting" = "Pokreni zrcaljenje zaslona";
+"Opens TV Casting so you can show your screen on the TV." = "Otvara zrcaljenje zaslona kako biste prikazali zaslon na televizoru.";
 "Show Photos on TV" = "Prikaži fotografije na TV-u";
 "Start Photo Frame" = "Pokreni okvir za fotografije";
 "Mirror Screen" = "Zrcali zaslon";
@@ -19,7 +19,7 @@
 "Dark" = "Tamna";
 "Your iPhone is not connected to Wi-Fi." = "iPhone nije spojen na Wi-Fi.";
 "The TV could not open the stream." = "Televizor nije mogao otvoriti stream.";
-"Screen Mirroring" = "Zrcaljenje zaslona";
+"TV Casting" = "Zrcaljenje zaslona";
 "Connect to a TV first." = "Najprije se povežite s televizorom.";
 "Video" = "Video";
 "iPhone Screen" = "Zaslon iPhonea";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "Prikaži savjete";
 "Allow Local Network access" = "Dopustite pristup lokalnoj mreži";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror ga treba za pronalaženje televizora. Otvorite Postavke i uključite Lokalnu mrežu.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast ga treba za pronalaženje televizora. Otvorite Postavke i uključite Lokalnu mrežu.";
 "Open Settings" = "Otvori Postavke";
 "Looking for TVs on your Wi-Fi…" = "Tražimo televizore na vašem Wi-Fi-ju…";
 "TVs nearby" = "Televizori u blizini";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Zelena kvačica znači da ste povezani. Sljedeći put aplikacija se povezuje sama.";
 "Connect to a TV" = "Poveži se s televizorom";
 "Choose your TV first." = "Najprije odaberite televizor.";
-"Open Screen Mirroring" = "Otvorite Zrcaljenje zaslona";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Dodirnite veliku karticu Zrcaljenje zaslona, a zatim „Pokreni zrcaljenje”.";
+"Open TV Casting" = "Otvorite Zrcaljenje zaslona";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Dodirnite veliku karticu Zrcaljenje zaslona, a zatim „Pokreni zrcaljenje”.";
 "Start Broadcast" = "Pokreni emitiranje";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS otvara prozor. Provjerite je li odabran Screen Mirror i dodirnite „Pokreni emitiranje”.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS otvara prozor. Provjerite je li odabran TV Cast i dodirnite „Pokreni emitiranje”.";
 "Use any app" = "Koristite bilo koju aplikaciju";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Za nekoliko sekundi televizor prikazuje vaš zaslon. Otvorite bilo koju aplikaciju, zrcali se sa zvukom.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Dodirnite crveni indikator na vrhu zaslona ili „Zaustavi zrcaljenje” u aplikaciji.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Pauzirajte, premotajte 10 sekundi unatrag ili povucite klizač bilo kamo.";
 "Volume" = "Glasnoća";
 "Use the volume slider in the app to change the TV volume." = "Klizačem glasnoće u aplikaciji mijenjajte glasnoću televizora.";
-"How to use Screen Mirror" = "Kako koristiti Screen Mirror";
+"How to use TV Cast" = "Kako koristiti TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Kratki, jednostavni koraci. Za manje od minute gledat ćete na velikom zaslonu.";
 "Same Wi-Fi" = "Isti Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Provjerite koriste li iPhone i televizor istu Wi-Fi mrežu. Mreže za goste i neki usmjerivači sprječavaju uređaje da se međusobno vide.";
 "Allow Local Network" = "Dopustite lokalnu mrežu";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Otvorite Postavke iPhonea → Screen Mirror i uključite Lokalnu mrežu.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Otvorite Postavke iPhonea → TV Cast i uključite Lokalnu mrežu.";
 "Restart the TV" = "Ponovno pokrenite televizor";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Isključite i ponovno uključite televizor. Isključivanje iz struje na 10 sekundi pomaže još više.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Zašto televizor kasni nekoliko sekundi?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Zrcaljenje preko Wi-Fi-ja koristi videostream uživo. Kašnjenje od 2–4 sekunde je normalno i ne smeta za fotografije, videozapise i prezentacije.";
 "There is no sound on the TV" = "Na televizoru nema zvuka";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Uključite „Zvuk iz aplikacija” u Zrcaljenju zaslona. Neke aplikacije (na primjer usluge streaminga) blokiraju snimanje zaslona pa prikazuju crno ili reproduciraju bez zvuka.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Uključite „Zvuk iz aplikacija” u Zrcaljenju zaslona. Neke aplikacije (na primjer usluge streaminga) blokiraju snimanje zaslona pa prikazuju crno ili reproduciraju bez zvuka.";
 "Will people see my notifications?" = "Hoće li drugi vidjeti moje obavijesti?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS prikazuje obavijesti u zrcaljenoj slici. Uključite Ne uznemiravaj ili Fokus prije zrcaljenja kako biste ih sakrili.";
 "Does it use mobile data?" = "Troši li mobilne podatke?";
@@ -156,7 +156,7 @@
 "Remote" = "Daljinski";
 "For Android TV and Google TV" = "Za Android TV i Google TV";
 "Clock and weather on TV" = "Sat i vrijeme na TV-u";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Povezano";
 "Connecting to %@…" = "Povezivanje s %@…";
 "Connection failed" = "Povezivanje nije uspjelo";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Nešto nije u redu";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Odaberite televizor za početak";
-"Pick Screen Mirror in the list and start." = "Odaberite Screen Mirror na popisu i pokrenite.";
+"Pick TV Cast in the list and start." = "Odaberite TV Cast na popisu i pokrenite.";
 "The TV will show your screen in a few seconds." = "Televizor će prikazati vaš zaslon za nekoliko sekundi.";
 "Open any app. Everything on your screen is shown on the TV." = "Otvorite bilo koju aplikaciju. Sve na zaslonu prikazuje se na televizoru.";
 "Off" = "Isključeno";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Pokrenite zrcaljenje ili prenesite fotografije i videozapise jednim dodirom.";
 "Tap to start" = "Dodirnite za pokretanje";
 "Mirror" = "Zrcali";
-"Open Screen Mirroring." = "Otvori Zrcaljenje zaslona.";
+"Open TV Casting." = "Otvori Zrcaljenje zaslona.";
 "Stops what is playing on the TV." = "Zaustavlja ono što se reproducira na televizoru.";
 "Starting…" = "Pokretanje…";
 "Opening…" = "Otvaranje…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Odustani";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Zalijepite adresu pjesme (MP3, M4A) ili streama internetskog radija.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Dopustite pristup Medijima i Apple Musicu u Postavke iPhonea → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Dopustite pristup Medijima i Apple Musicu u Postavke iPhonea → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "Pjesme zaštićene Apple Musicom: %lld. Ne mogu se poslati na televizor.";
 "This doesn’t look like a link." = "Ovo ne izgleda kao poveznica.";
 "Opening %@ on the TV…" = "Otvaranje %@ na televizoru…";

@@ -1,4 +1,4 @@
-A Screen Mirror tévéket keres a Wi-Fi-hálózaton, hogy fotókat, videókat és zenét mutasson rajtuk, és távirányítóként működjön.
+A TV Cast tévéket keres a Wi-Fi-hálózaton, hogy fotókat, videókat és zenét mutasson rajtuk, és távirányítóként működjön.
 Válassz fotókat és videókat, amelyeket a tévén mutatsz.
 A helyi időjárás megjelenítése a tévé fotókeretén. A helyzetedet egyszer használjuk, és soha nem mentjük.
 Válassz dalokat az iPhone zenekönyvtárából a tévén való lejátszáshoz.

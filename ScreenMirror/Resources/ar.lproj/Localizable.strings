@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "لم يستجب التلفزيون في الوقت المناسب.";
 "The TV could not open the player (%@)." = "تعذّر على التلفزيون فتح المشغّل (%@).";
 "The TV could not play this (%@)." = "تعذّر على التلفزيون تشغيل هذا (%@).";
-"Start Screen Mirroring" = "بدء انعكاس الشاشة";
-"Opens Screen Mirroring so you can show your screen on the TV." = "يفتح انعكاس الشاشة لتعرض شاشتك على التلفزيون.";
+"Start TV Casting" = "بدء انعكاس الشاشة";
+"Opens TV Casting so you can show your screen on the TV." = "يفتح انعكاس الشاشة لتعرض شاشتك على التلفزيون.";
 "Show Photos on TV" = "عرض الصور على التلفزيون";
 "Start Photo Frame" = "بدء إطار الصور";
 "Mirror Screen" = "عكس الشاشة";
@@ -19,7 +19,7 @@
 "Dark" = "داكن";
 "Your iPhone is not connected to Wi-Fi." = "iPhone غير متصل بشبكة Wi-Fi.";
 "The TV could not open the stream." = "تعذّر على التلفزيون فتح البث.";
-"Screen Mirroring" = "انعكاس الشاشة";
+"TV Casting" = "انعكاس الشاشة";
 "Connect to a TV first." = "اتصل بتلفزيون أولًا.";
 "Video" = "فيديو";
 "iPhone Screen" = "شاشة iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "الميكروفون";
 "Show tips" = "إظهار النصائح";
 "Allow Local Network access" = "اسمح بالوصول إلى الشبكة المحلية";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "يحتاجه Screen Mirror للعثور على أجهزة التلفزيون. افتح الإعدادات وفعّل الشبكة المحلية.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "يحتاجه TV Cast للعثور على أجهزة التلفزيون. افتح الإعدادات وفعّل الشبكة المحلية.";
 "Open Settings" = "فتح الإعدادات";
 "Looking for TVs on your Wi-Fi…" = "جارٍ البحث عن أجهزة التلفزيون على شبكة Wi-Fi…";
 "TVs nearby" = "أجهزة تلفزيون قريبة";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "العلامة الخضراء تعني أنك متصل. في المرة القادمة يتصل التطبيق تلقائيًا.";
 "Connect to a TV" = "الاتصال بتلفزيون";
 "Choose your TV first." = "اختر التلفزيون أولًا.";
-"Open Screen Mirroring" = "افتح انعكاس الشاشة";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "اضغط بطاقة انعكاس الشاشة الكبيرة، ثم \"بدء الانعكاس\".";
+"Open TV Casting" = "افتح انعكاس الشاشة";
+"Tap the big TV Casting card, then “Start Mirroring”." = "اضغط بطاقة انعكاس الشاشة الكبيرة، ثم \"بدء الانعكاس\".";
 "Start Broadcast" = "بدء البث";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "يفتح iOS نافذة. تأكد من تحديد Screen Mirror واضغط \"بدء البث\".";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "يفتح iOS نافذة. تأكد من تحديد TV Cast واضغط \"بدء البث\".";
 "Use any app" = "استخدم أي تطبيق";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "خلال ثوانٍ يعرض التلفزيون شاشتك. افتح أي تطبيق وسيُعكس مع الصوت.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "اضغط المؤشر الأحمر أعلى الشاشة، أو \"إيقاف الانعكاس\" في التطبيق.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "أوقفه مؤقتًا، أو ارجع 10 ثوانٍ، أو اسحب شريط التمرير إلى أي مكان.";
 "Volume" = "مستوى الصوت";
 "Use the volume slider in the app to change the TV volume." = "استخدم شريط الصوت في التطبيق لتغيير صوت التلفزيون.";
-"How to use Screen Mirror" = "طريقة استخدام Screen Mirror";
+"How to use TV Cast" = "طريقة استخدام TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "خطوات قصيرة وبسيطة. ستشاهد على الشاشة الكبيرة خلال أقل من دقيقة.";
 "Same Wi-Fi" = "شبكة Wi-Fi نفسها";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "تأكد أن iPhone والتلفزيون يستخدمان شبكة Wi-Fi نفسها. شبكات الضيوف وبعض أجهزة الراوتر تمنع الأجهزة من رؤية بعضها.";
 "Allow Local Network" = "اسمح بالشبكة المحلية";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "افتح إعدادات iPhone ← Screen Mirror وفعّل الشبكة المحلية.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "افتح إعدادات iPhone ← TV Cast وفعّل الشبكة المحلية.";
 "Restart the TV" = "أعد تشغيل التلفزيون";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "أطفئ التلفزيون ثم شغّله مجددًا. فصله عن الكهرباء 10 ثوانٍ يفيد أكثر.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "لماذا يتأخر التلفزيون بضع ثوانٍ؟";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "يستخدم الانعكاس عبر Wi-Fi بث فيديو مباشرًا. التأخير من 2 إلى 4 ثوانٍ طبيعي ولا يؤثر على الصور والفيديوهات والعروض التقديمية.";
 "There is no sound on the TV" = "لا يوجد صوت على التلفزيون";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "فعّل \"الصوت من التطبيقات\" في انعكاس الشاشة. بعض التطبيقات (مثل خدمات البث) تمنع تسجيل الشاشة، فتظهر سوداء أو تعمل بلا صوت.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "فعّل \"الصوت من التطبيقات\" في انعكاس الشاشة. بعض التطبيقات (مثل خدمات البث) تمنع تسجيل الشاشة، فتظهر سوداء أو تعمل بلا صوت.";
 "Will people see my notifications?" = "هل سيرى الآخرون إشعاراتي؟";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "يعرض iOS الإشعارات في الصورة المنعكسة. فعّل عدم الإزعاج أو التركيز قبل الانعكاس لإخفائها.";
 "Does it use mobile data?" = "هل يستهلك بيانات الجوال؟";
@@ -156,7 +156,7 @@
 "Remote" = "جهاز التحكم";
 "For Android TV and Google TV" = "لأجهزة Android TV وGoogle TV";
 "Clock and weather on TV" = "الساعة والطقس على التلفزيون";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "متصل";
 "Connecting to %@…" = "جارٍ الاتصال بـ %@…";
 "Connection failed" = "فشل الاتصال";
@@ -190,7 +190,7 @@
 "Something went wrong" = "حدث خطأ ما";
 "TV: %@" = "التلفزيون: %@";
 "Choose a TV to begin" = "اختر تلفزيونًا للبدء";
-"Pick Screen Mirror in the list and start." = "اختر Screen Mirror من القائمة وابدأ.";
+"Pick TV Cast in the list and start." = "اختر TV Cast من القائمة وابدأ.";
 "The TV will show your screen in a few seconds." = "سيعرض التلفزيون شاشتك خلال ثوانٍ.";
 "Open any app. Everything on your screen is shown on the TV." = "افتح أي تطبيق. كل ما على شاشتك يظهر على التلفزيون.";
 "Off" = "إيقاف";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "ابدأ الانعكاس أو بث الصور والفيديوهات بلمسة واحدة.";
 "Tap to start" = "اضغط للبدء";
 "Mirror" = "انعكاس";
-"Open Screen Mirroring." = "افتح انعكاس الشاشة.";
+"Open TV Casting." = "افتح انعكاس الشاشة.";
 "Stops what is playing on the TV." = "يوقف ما يُعرض على التلفزيون.";
 "Starting…" = "جارٍ البدء…";
 "Opening…" = "جارٍ الفتح…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "إلغاء";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "الصق عنوان أغنية (MP3 أو M4A) أو بث راديو إنترنت.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "اسمح بالوصول إلى الوسائط وApple Music في إعدادات iPhone ← Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "اسمح بالوصول إلى الوسائط وApple Music في إعدادات iPhone ← TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "أغانٍ محمية بـ Apple Music: %lld. لا يمكن إرسالها إلى التلفزيون.";
 "This doesn’t look like a link." = "لا يبدو هذا رابطًا.";
 "Opening %@ on the TV…" = "جارٍ فتح %@ على التلفزيون…";

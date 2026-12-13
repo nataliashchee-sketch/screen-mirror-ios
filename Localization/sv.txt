@@ -48,7 +48,7 @@ Videor på sidan
 Mikrofon
 Visa tips
 Tillåt åtkomst till lokalt nätverk
-Screen Mirror behöver det för att hitta tv-apparater. Öppna Inställningar och slå på Lokalt nätverk.
+TV Cast behöver det för att hitta tv-apparater. Öppna Inställningar och slå på Lokalt nätverk.
 Öppna Inställningar
 Letar efter tv-apparater på ditt wifi…
 Tv-apparater i närheten
@@ -97,7 +97,7 @@ Välj din tv först.
 Öppna Skärmdelning
 Tryck på det stora kortet Skärmdelning och sedan på ”Starta delning”.
 Starta sändning
-iOS öppnar ett fönster. Se till att Screen Mirror är valt och tryck på ”Starta sändning”.
+iOS öppnar ett fönster. Se till att TV Cast är valt och tryck på ”Starta sändning”.
 Använd valfri app
 Efter några sekunder visar tv:n din skärm. Öppna valfri app, den delas med ljud.
 Tryck på den röda indikatorn högst upp på skärmen, eller ”Sluta dela” i appen.
@@ -113,12 +113,12 @@ Styr den
 Pausa, spola tillbaka 10 sekunder eller dra reglaget för att hoppa var som helst.
 Volym
 Använd volymreglaget i appen för att ändra tv:ns volym.
-Så använder du Screen Mirror
+Så använder du TV Cast
 Korta, enkla steg. Du tittar på storbilden på under en minut.
 Samma wifi
 Kontrollera att iPhone och tv använder samma wifinätverk. Gästnätverk och vissa routrar hindrar enheter från att se varandra.
 Tillåt lokalt nätverk
-Öppna iPhone-inställningar → Screen Mirror och slå på Lokalt nätverk.
+Öppna iPhone-inställningar → TV Cast och slå på Lokalt nätverk.
 Starta om tv:n
 Stäng av tv:n och slå på den igen. Att dra ur kontakten i 10 sekunder hjälper ännu mer.
 Chromecast built-in
@@ -156,7 +156,7 @@ Gäster skickar bilder via QR
 Fjärrkontroll
 För Android TV och Google TV
 Klocka och väder på tv
-Screen Mirror
+TV Cast
 Ansluten
 Ansluter till %@…
 Anslutningen misslyckades
@@ -190,7 +190,7 @@ Delning är på
 Något gick fel
 Tv: %@
 Välj en tv för att börja
-Välj Screen Mirror i listan och starta.
+Välj TV Cast i listan och starta.
 Tv:n visar din skärm om några sekunder.
 Öppna valfri app. Allt på skärmen visas på tv:n.
 Av
@@ -332,7 +332,7 @@ Spela en länk
 https://…
 Avbryt
 Klistra in adressen till en låt (MP3, M4A) eller en internetradioström.
-Tillåt åtkomst till Media och Apple Music i iPhone-inställningar → Screen Mirror.
+Tillåt åtkomst till Media och Apple Music i iPhone-inställningar → TV Cast.
 %lld låtar skyddas av Apple Music och kan inte skickas till tv:n.
 Det här ser inte ut som en länk.
 Öppnar %@ på tv:n…

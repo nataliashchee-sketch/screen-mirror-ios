@@ -48,7 +48,7 @@ Vídeos nesta página
 Microfone
 Mostrar dicas
 Permitir acesso à rede local
-O Screen Mirror precisa disso para encontrar TVs. Abra Definições e ative Rede Local.
+O TV Cast precisa disso para encontrar TVs. Abra Definições e ative Rede Local.
 Abrir Definições
 A procurar TVs no seu Wi-Fi…
 TVs por perto
@@ -97,7 +97,7 @@ Escolha a sua TV primeiro.
 Abra o Espelhamento de ecrã
 Toque no cartão grande Espelhamento de ecrã e depois em “Iniciar espelhamento”.
 Iniciar transmissão
-O iOS abre uma janela. Verifique se o Screen Mirror está selecionado e toque em “Iniciar transmissão”.
+O iOS abre uma janela. Verifique se o TV Cast está selecionado e toque em “Iniciar transmissão”.
 Use qualquer app
 Em poucos segundos a TV mostra o seu ecrã. Abra qualquer app: ele é espelhado com som.
 Toque no indicador vermelho no topo do ecrã ou em “Parar espelhamento” no app.
@@ -113,12 +113,12 @@ Controle
 Pause, volte 10 segundos ou arraste o controlo deslizante para saltar para qualquer ponto.
 Volume
 Use o controlo de volume no app para mudar o volume da TV.
-Como usar o Screen Mirror
+Como usar o TV Cast
 Passos curtos e simples. Em menos de um minuto estará a ver no ecrã grande.
 Mesmo Wi-Fi
 Verifique se o iPhone e a TV usam a mesma rede Wi-Fi. Redes de convidados e alguns roteadores impedem que os aparelhos se vejam.
 Permita a rede local
-Abra Definições do iPhone → Screen Mirror e ative Rede Local.
+Abra Definições do iPhone → TV Cast e ative Rede Local.
 Reinicie a TV
 Desligue e ligue a TV. Tirá-la da tomada por 10 segundos ajuda ainda mais.
 Chromecast integrado
@@ -156,7 +156,7 @@ Convidados enviam fotos por QR
 Controle
 Para Android TV e Google TV
 Relógio e clima na TV
-Screen Mirror
+TV Cast
 Ligado
 A ligar a %@…
 Falha na ligação
@@ -190,7 +190,7 @@ Espelhamento ativo
 Algo deu errado
 TV: %@
 Escolha uma TV para começar
-Escolha Screen Mirror na lista e inicie.
+Escolha TV Cast na lista e inicie.
 A TV vai mostrar o seu ecrã em alguns segundos.
 Abra qualquer app. Tudo no seu ecrã aparece na TV.
 Desligado
@@ -332,7 +332,7 @@ Reproduzir um link
 https://…
 Cancelar
 Cole o endereço de uma música (MP3, M4A) ou de uma rádio online.
-Permita o acesso a "Multimédia e Apple Music" em Definições do iPhone → Screen Mirror.
+Permita o acesso a "Multimédia e Apple Music" em Definições do iPhone → TV Cast.
 %lld músicas são protegidas pelo Apple Music e não podem ser enviadas à TV.
 Isso não parece um link.
 A abrir %@ na TV…

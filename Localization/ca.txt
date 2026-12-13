@@ -48,7 +48,7 @@ Vídeos d'aquesta pàgina
 Micròfon
 Mostra consells
 Permet l'accés a la xarxa local
-Screen Mirror el necessita per trobar televisors. Obre Configuració i activa Xarxa local.
+TV Cast el necessita per trobar televisors. Obre Configuració i activa Xarxa local.
 Obre Configuració
 Cercant televisors a la teva Wi-Fi…
 Televisors propers
@@ -97,7 +97,7 @@ Primer tria el televisor.
 Obre Duplicació de pantalla
 Toca la targeta gran Duplicació de pantalla i després «Inicia la duplicació».
 Inicia l'emissió
-L'iOS obre una finestra. Assegura't que Screen Mirror està seleccionat i toca «Inicia l'emissió».
+L'iOS obre una finestra. Assegura't que TV Cast està seleccionat i toca «Inicia l'emissió».
 Fes servir qualsevol app
 En pocs segons el televisor mostra la teva pantalla. Obre qualsevol app, es duplica amb so.
 Toca l'indicador vermell de la part superior de la pantalla o «Atura la duplicació» a l'app.
@@ -113,12 +113,12 @@ Controla'l
 Posa en pausa, rebobina 10 segons o arrossega el control lliscant on vulguis.
 Volum
 Fes servir el control de volum de l'app per canviar el volum del televisor.
-Com fer servir Screen Mirror
+Com fer servir TV Cast
 Passos curts i senzills. En menys d'un minut estaràs mirant a la pantalla gran.
 La mateixa Wi-Fi
 Comprova que l'iPhone i el televisor fan servir la mateixa xarxa Wi-Fi. Les xarxes de convidats i alguns routers impedeixen que els dispositius es vegin.
 Permet la xarxa local
-Obre Configuració de l'iPhone → Screen Mirror i activa Xarxa local.
+Obre Configuració de l'iPhone → TV Cast i activa Xarxa local.
 Reinicia el televisor
 Apaga el televisor i torna'l a encendre. Desendollar-lo 10 segons ajuda encara més.
 Chromecast built-in
@@ -156,7 +156,7 @@ Els convidats envien fotos amb QR
 Comandament
 Per a Android TV i Google TV
 Rellotge i temps al televisor
-Screen Mirror
+TV Cast
 Connectat
 Connectant a %@…
 Error de connexió
@@ -190,7 +190,7 @@ La duplicació està activa
 Alguna cosa ha fallat
 TV: %@
 Tria un televisor per començar
-Tria Screen Mirror a la llista i comença.
+Tria TV Cast a la llista i comença.
 El televisor mostrarà la teva pantalla en pocs segons.
 Obre qualsevol app. Tot el que hi ha a la pantalla es mostra al televisor.
 Desactivat
@@ -332,7 +332,7 @@ Reprodueix un enllaç
 https://…
 Cancel·la
 Enganxa l'adreça d'una cançó (MP3, M4A) o d'un flux de ràdio per internet.
-Permet l'accés a Contingut i Apple Music a Configuració de l'iPhone → Screen Mirror.
+Permet l'accés a Contingut i Apple Music a Configuració de l'iPhone → TV Cast.
 Cançons protegides per Apple Music: %lld. No es poden enviar al televisor.
 Això no sembla un enllaç.
 Obrint %@ al televisor…

@@ -147,7 +147,7 @@ struct MusicCastView: View {
                 if status == .authorized {
                     showLibrary = true
                 } else {
-                    notice = String(localized: "Allow access to Media & Apple Music in iPhone Settings → Screen Mirror.")
+                    notice = String(localized: "Allow access to Media & Apple Music in iPhone Settings → TV Cast.")
                 }
             }
         }

@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV zamanında yanıt vermedi.";
 "The TV could not open the player (%@)." = "TV oynatıcıyı açamadı (%@).";
 "The TV could not play this (%@)." = "TV bunu oynatamadı (%@).";
-"Start Screen Mirroring" = "Ekran Yansıtmayı Başlat";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Ekranını TV’de göstermen için Ekran Yansıtma’yı açar.";
+"Start TV Casting" = "Ekran Yansıtmayı Başlat";
+"Opens TV Casting so you can show your screen on the TV." = "Ekranını TV’de göstermen için Ekran Yansıtma’yı açar.";
 "Show Photos on TV" = "Fotoğrafları TV’de Göster";
 "Start Photo Frame" = "Fotoğraf Çerçevesini Başlat";
 "Mirror Screen" = "Ekranı Yansıt";
@@ -19,7 +19,7 @@
 "Dark" = "Koyu";
 "Your iPhone is not connected to Wi-Fi." = "iPhone’un Wi-Fi’ye bağlı değil.";
 "The TV could not open the stream." = "TV yayını açamadı.";
-"Screen Mirroring" = "Ekran Yansıtma";
+"TV Casting" = "Ekran Yansıtma";
 "Connect to a TV first." = "Önce bir TV’ye bağlan.";
 "Video" = "Video";
 "iPhone Screen" = "iPhone Ekranı";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "İpuçlarını göster";
 "Allow Local Network access" = "Yerel Ağ erişimine izin ver";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast TV’leri bulmak için buna ihtiyaç duyar. Ayarlar’ı aç ve Yerel Ağ’ı aç.";
 "Open Settings" = "Ayarlar’ı Aç";
 "Looking for TVs on your Wi-Fi…" = "Wi-Fi’nde TV aranıyor…";
 "TVs nearby" = "Yakındaki TV’ler";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "Yeşil onay işareti bağlı olduğun anlamına gelir. Bir dahaki sefere uygulama kendiliğinden bağlanır.";
 "Connect to a TV" = "Bir TV’ye bağlan";
 "Choose your TV first." = "Önce TV’ni seç.";
-"Open Screen Mirroring" = "Ekran Yansıtma’yı aç";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Büyük Ekran Yansıtma kartına, ardından “Yansıtmayı Başlat”a dokun.";
+"Open TV Casting" = "Ekran Yansıtma’yı aç";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Büyük Ekran Yansıtma kartına, ardından “Yansıtmayı Başlat”a dokun.";
 "Start Broadcast" = "Yayını Başlat";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS bir pencere açar. Screen Mirror’ın seçili olduğundan emin ol ve “Yayını Başlat”a dokun.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS bir pencere açar. TV Cast’ın seçili olduğundan emin ol ve “Yayını Başlat”a dokun.";
 "Use any app" = "Herhangi bir uygulamayı kullan";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Birkaç saniye içinde TV ekranını gösterir. Herhangi bir uygulamayı aç, sesiyle birlikte yansıtılır.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Ekranın üstündeki kırmızı göstergeye veya uygulamadaki “Yansıtmayı Durdur”a dokun.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Duraklat, 10 saniye geri sar veya kaydırıcıyı sürükleyerek istediğin yere atla.";
 "Volume" = "Ses";
 "Use the volume slider in the app to change the TV volume." = "TV’nin sesini değiştirmek için uygulamadaki ses kaydırıcısını kullan.";
-"How to use Screen Mirror" = "Screen Mirror nasıl kullanılır";
+"How to use TV Cast" = "TV Cast nasıl kullanılır";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Kısa ve basit adımlar. Bir dakikadan kısa sürede büyük ekranda izleyeceksin.";
 "Same Wi-Fi" = "Aynı Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "iPhone ve TV’nin aynı Wi-Fi ağını kullandığını kontrol et. Misafir ağları ve bazı modemler cihazların birbirini görmesini engeller.";
 "Allow Local Network" = "Yerel Ağ’a izin ver";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "iPhone Ayarlar → Screen Mirror’ı aç ve Yerel Ağ’ı aç.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "iPhone Ayarlar → TV Cast’ı aç ve Yerel Ağ’ı aç.";
 "Restart the TV" = "TV’yi yeniden başlat";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "TV’yi kapatıp aç. 10 saniye fişten çekmek daha da çok yardımcı olur.";
 "Chromecast built-in" = "Dahili Chromecast";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "TV neden birkaç saniye geride?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Wi-Fi üzerinden yansıtma canlı video yayını kullanır. 2–4 saniyelik gecikme normaldir ve fotoğraf, video ve sunumlar için önemli değildir.";
 "There is no sound on the TV" = "TV’de ses yok";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ekran Yansıtma’da “Uygulama sesi”ni aç. Bazı uygulamalar (örneğin yayın servisleri) ekran kaydını engeller, bu yüzden siyah görünür veya ses gelmez.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Ekran Yansıtma’da “Uygulama sesi”ni aç. Bazı uygulamalar (örneğin yayın servisleri) ekran kaydını engeller, bu yüzden siyah görünür veya ses gelmez.";
 "Will people see my notifications?" = "İnsanlar bildirimlerimi görecek mi?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS bildirimleri yansıtılan görüntüde gösterir. Gizlemek için yansıtmadan önce Rahatsız Etme’yi veya bir Odak’ı aç.";
 "Does it use mobile data?" = "Mobil veri kullanır mı?";
@@ -156,7 +156,7 @@
 "Remote" = "Kumanda";
 "For Android TV and Google TV" = "Android TV ve Google TV için";
 "Clock and weather on TV" = "TV’de saat ve hava durumu";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Bağlandı";
 "Connecting to %@…" = "%@ cihazına bağlanılıyor…";
 "Connection failed" = "Bağlantı başarısız";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Bir şeyler ters gitti";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Başlamak için bir TV seç";
-"Pick Screen Mirror in the list and start." = "Listeden Screen Mirror’ı seç ve başlat.";
+"Pick TV Cast in the list and start." = "Listeden TV Cast’ı seç ve başlat.";
 "The TV will show your screen in a few seconds." = "TV birkaç saniye içinde ekranını gösterecek.";
 "Open any app. Everything on your screen is shown on the TV." = "Herhangi bir uygulamayı aç. Ekranındaki her şey TV’de gösterilir.";
 "Off" = "Kapalı";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Tek dokunuşla yansıtmayı başlat veya fotoğraf ve video yayınla.";
 "Tap to start" = "Başlamak için dokun";
 "Mirror" = "Yansıt";
-"Open Screen Mirroring." = "Ekran Yansıtma’yı aç.";
+"Open TV Casting." = "Ekran Yansıtma’yı aç.";
 "Stops what is playing on the TV." = "TV’de çalan şeyi durdurur.";
 "Starting…" = "Başlatılıyor…";
 "Opening…" = "Açılıyor…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Vazgeç";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Bir şarkının (MP3, M4A) veya internet radyosu yayınının adresini yapıştırın.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "iPhone Ayarlar → Screen Mirror'da \"Medya ve Apple Music\" erişimine izin verin.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "iPhone Ayarlar → TV Cast'da \"Medya ve Apple Music\" erişimine izin verin.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld şarkı Apple Music tarafından korunuyor ve TV'ye gönderilemez.";
 "This doesn’t look like a link." = "Bu bir bağlantıya benzemiyor.";
 "Opening %@ on the TV…" = "%@ TV'de açılıyor…";

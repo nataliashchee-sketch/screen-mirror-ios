@@ -1,4 +1,4 @@
-# Screen Mirror (iOS)
+# TV Cast (iOS)
 
 Free app to mirror your iPhone screen and cast photos and videos to TVs
 (Android TV / Google TV / Chromecast, and DLNA TVs like Samsung and LG).

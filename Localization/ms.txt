@@ -48,7 +48,7 @@ Video pada halaman ini
 Mikrofon
 Tunjukkan petua
 Benarkan akses Rangkaian Setempat
-Screen Mirror memerlukannya untuk mencari TV. Buka Tetapan dan hidupkan Rangkaian Setempat.
+TV Cast memerlukannya untuk mencari TV. Buka Tetapan dan hidupkan Rangkaian Setempat.
 Buka Tetapan
 Mencari TV pada Wi-Fi anda…
 TV berdekatan
@@ -97,7 +97,7 @@ Pilih TV anda dahulu.
 Buka Pencerminan Skrin
 Ketik kad besar Pencerminan Skrin, kemudian “Mulakan Pencerminan”.
 Mulakan Siaran
-iOS membuka tetingkap. Pastikan Screen Mirror dipilih dan ketik “Mulakan Siaran”.
+iOS membuka tetingkap. Pastikan TV Cast dipilih dan ketik “Mulakan Siaran”.
 Gunakan mana-mana aplikasi
 Dalam beberapa saat TV menunjukkan skrin anda. Buka mana-mana aplikasi, ia dicerminkan dengan bunyi.
 Ketik penunjuk merah di bahagian atas skrin, atau “Henti Pencerminan” dalam aplikasi.
@@ -113,12 +113,12 @@ Kawal
 Jeda, undur 10 saat atau seret peluncur ke mana-mana sahaja.
 Kelantangan
 Gunakan peluncur kelantangan dalam aplikasi untuk menukar kelantangan TV.
-Cara menggunakan Screen Mirror
+Cara menggunakan TV Cast
 Langkah pendek dan mudah. Anda akan menonton pada skrin besar dalam masa kurang seminit.
 Wi-Fi yang sama
 Semak bahawa iPhone dan TV menggunakan rangkaian Wi-Fi yang sama. Rangkaian tetamu dan sesetengah penghala menghalang peranti daripada melihat satu sama lain.
 Benarkan Rangkaian Setempat
-Buka Tetapan iPhone → Screen Mirror dan hidupkan Rangkaian Setempat.
+Buka Tetapan iPhone → TV Cast dan hidupkan Rangkaian Setempat.
 Mulakan semula TV
 Matikan TV dan hidupkan semula. Mencabut palam selama 10 saat lebih membantu.
 Chromecast built-in
@@ -156,7 +156,7 @@ Tetamu menghantar foto melalui QR
 Alat Kawalan Jauh
 Untuk Android TV dan Google TV
 Jam dan cuaca pada TV
-Screen Mirror
+TV Cast
 Disambungkan
 Menyambung ke %@…
 Sambungan gagal
@@ -190,7 +190,7 @@ Pencerminan dihidupkan
 Sesuatu tidak kena
 TV: %@
 Pilih TV untuk bermula
-Pilih Screen Mirror dalam senarai dan mulakan.
+Pilih TV Cast dalam senarai dan mulakan.
 TV akan menunjukkan skrin anda dalam beberapa saat.
 Buka mana-mana aplikasi. Semua pada skrin anda ditunjukkan pada TV.
 Mati
@@ -332,7 +332,7 @@ Main pautan
 https://…
 Batal
 Tampal alamat lagu (MP3, M4A) atau strim radio internet.
-Benarkan akses kepada Media & Apple Music dalam Tetapan iPhone → Screen Mirror.
+Benarkan akses kepada Media & Apple Music dalam Tetapan iPhone → TV Cast.
 Lagu yang dilindungi Apple Music: %lld. Tidak boleh dihantar ke TV.
 Ini tidak kelihatan seperti pautan.
 Membuka %@ pada TV…

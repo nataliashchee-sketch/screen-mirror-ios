@@ -1,4 +1,4 @@
-Screen Mirror leter etter TV-er på wifi-nettverket ditt for å vise bilder, videoer og musikk på dem og fungere som fjernkontroll.
+TV Cast leter etter TV-er på wifi-nettverket ditt for å vise bilder, videoer og musikk på dem og fungere som fjernkontroll.
 Velg bilder og videoer som skal vises på TV-en.
 Vis lokalt vær på TV-ens fotoramme. Posisjonen din brukes én gang og lagres aldri.
 Velg sanger fra iPhones musikkbibliotek som skal spilles av på TV-en.

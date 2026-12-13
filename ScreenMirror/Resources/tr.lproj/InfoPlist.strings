@@ -1,5 +1,5 @@
-"CFBundleDisplayName" = "Screen Mirror";
-"NSLocalNetworkUsageDescription" = "Screen Mirror, fotoğraf, video ve müzik göstermek ve kumanda olarak çalışmak için Wi-Fi ağınızdaki TV'leri arar.";
+"CFBundleDisplayName" = "TV Cast";
+"NSLocalNetworkUsageDescription" = "TV Cast, fotoğraf, video ve müzik göstermek ve kumanda olarak çalışmak için Wi-Fi ağınızdaki TV'leri arar.";
 "NSPhotoLibraryUsageDescription" = "TV’de gösterilecek fotoğraf ve videoları seç.";
 "NSLocationWhenInUseUsageDescription" = "Fotoğraf çerçevesinde yerel hava durumunu gösterir. Konumun bir kez kullanılır ve asla kaydedilmez.";
 "NSAppleMusicUsageDescription" = "TV'de çalmak için iPhone müzik arşivinizden şarkı seçin.";

@@ -13,7 +13,7 @@ struct DevicePickerView: View {
                             VStack(alignment: .leading, spacing: 6) {
                                 Text("Allow Local Network access")
                                     .font(.headline)
-                                Text("Screen Mirror needs it to find TVs. Open Settings and turn on Local Network.")
+                                Text("TV Cast needs it to find TVs. Open Settings and turn on Local Network.")
                                     .font(.subheadline)
                                     .foregroundStyle(.secondary)
                                 Button("Open Settings") {

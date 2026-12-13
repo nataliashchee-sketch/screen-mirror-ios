@@ -48,7 +48,7 @@ Videók ezen az oldalon
 Mikrofon
 Tippek megjelenítése
 Engedélyezd a helyi hálózatot
-A Screen Mirrornak erre van szüksége a tévék kereséséhez. Nyisd meg a Beállításokat, és kapcsold be a Helyi hálózatot.
+A TV Castnak erre van szüksége a tévék kereséséhez. Nyisd meg a Beállításokat, és kapcsold be a Helyi hálózatot.
 Beállítások megnyitása
 Tévék keresése a Wi-Fi-hálózaton…
 Közeli tévék
@@ -97,7 +97,7 @@ Előbb válaszd ki a tévét.
 Nyisd meg a Képernyőtükrözést
 Koppints a nagy Képernyőtükrözés kártyára, majd a „Tükrözés indítása” gombra.
 Közvetítés indítása
-Az iOS megnyit egy ablakot. Ellenőrizd, hogy a Screen Mirror van kiválasztva, és koppints a „Közvetítés indítása” gombra.
+Az iOS megnyit egy ablakot. Ellenőrizd, hogy a TV Cast van kiválasztva, és koppints a „Közvetítés indítása” gombra.
 Használj bármilyen appot
 Pár másodperc múlva a tévé mutatja a képernyődet. Nyiss meg bármilyen appot, hanggal együtt tükröződik.
 Koppints a képernyő tetején lévő piros jelzőre, vagy a „Tükrözés leállítása” gombra az appban.
@@ -113,12 +113,12 @@ Irányítsd
 Szüneteltesd, tekerj vissza 10 másodpercet, vagy húzd a csúszkát bárhová.
 Hangerő
 Az appban lévő csúszkával állíthatod a tévé hangerejét.
-A Screen Mirror használata
+A TV Cast használata
 Rövid, egyszerű lépések. Egy percen belül a nagy képernyőn nézed.
 Ugyanaz a Wi-Fi
 Ellenőrizd, hogy az iPhone és a tévé ugyanazt a Wi-Fi-hálózatot használja. A vendéghálózatok és néhány router nem engedi, hogy az eszközök lássák egymást.
 Engedélyezd a helyi hálózatot
-Nyisd meg az iPhone Beállítások → Screen Mirror menüt, és kapcsold be a Helyi hálózatot.
+Nyisd meg az iPhone Beállítások → TV Cast menüt, és kapcsold be a Helyi hálózatot.
 Indítsd újra a tévét
 Kapcsold ki, majd be a tévét. Ha 10 másodpercre kihúzod a konnektorból, az még jobban segít.
 Chromecast built-in
@@ -156,7 +156,7 @@ A vendégek QR-kóddal küldenek fotót
 Távirányító
 Android TV-hez és Google TV-hez
 Óra és időjárás a tévén
-Screen Mirror
+TV Cast
 Csatlakozva
 Csatlakozás: %@…
 A csatlakozás sikertelen
@@ -190,7 +190,7 @@ A tükrözés be van kapcsolva
 Valami hiba történt
 Tévé: %@
 Válassz tévét a kezdéshez
-Válaszd a Screen Mirrort a listában, és indítsd el.
+Válaszd a TV Castt a listában, és indítsd el.
 A tévé néhány másodpercen belül mutatja a képernyődet.
 Nyiss meg bármilyen appot. Minden, ami a képernyőn van, megjelenik a tévén.
 Ki
@@ -332,7 +332,7 @@ Link lejátszása
 https://…
 Mégsem
 Illeszd be egy dal (MP3, M4A) vagy internetes rádióstream címét.
-Engedélyezd a Média és Apple Music elérését az iPhone Beállítások → Screen Mirror menüben.
+Engedélyezd a Média és Apple Music elérését az iPhone Beállítások → TV Cast menüben.
 Apple Music által védett dalok: %lld. Ezek nem küldhetők a tévére.
 Ez nem tűnik linknek.
 %@ megnyitása a tévén…

@@ -48,7 +48,7 @@ Videá na tejto stránke
 Mikrofón
 Zobrazovať tipy
 Povoľte prístup k miestnej sieti
-Screen Mirror ho potrebuje na hľadanie televízorov. Otvorte Nastavenia a zapnite Miestnu sieť.
+TV Cast ho potrebuje na hľadanie televízorov. Otvorte Nastavenia a zapnite Miestnu sieť.
 Otvoriť Nastavenia
 Hľadáme televízory vo vašej Wi-Fi…
 Televízory nablízku
@@ -97,7 +97,7 @@ Najprv vyberte televízor.
 Otvorte Zrkadlenie obrazovky
 Ťuknite na veľkú kartu Zrkadlenie obrazovky a potom na „Spustiť zrkadlenie“.
 Spustiť vysielanie
-iOS otvorí okno. Uistite sa, že je vybraný Screen Mirror, a ťuknite na „Spustiť vysielanie“.
+iOS otvorí okno. Uistite sa, že je vybraný TV Cast, a ťuknite na „Spustiť vysielanie“.
 Použite ľubovoľnú aplikáciu
 O pár sekúnd televízor ukáže vašu obrazovku. Otvorte ľubovoľnú aplikáciu, zrkadlí sa aj so zvukom.
 Ťuknite na červený indikátor hore na obrazovke alebo na „Zastaviť zrkadlenie“ v aplikácii.
@@ -113,12 +113,12 @@ Ovládajte ho
 Pozastavte, pretočte 10 sekúnd späť alebo potiahnite posúvač kamkoľvek.
 Hlasitosť
 Hlasitosť televízora meňte posúvačom v aplikácii.
-Ako používať Screen Mirror
+Ako používať TV Cast
 Krátke jednoduché kroky. O necelú minútu budete pozerať na veľkej obrazovke.
 Rovnaká Wi-Fi
 Skontrolujte, či iPhone a televízor používajú rovnakú sieť Wi-Fi. Siete pre hostí a niektoré routery bránia zariadeniam, aby sa navzájom videli.
 Povoľte miestnu sieť
-Otvorte Nastavenia iPhonu → Screen Mirror a zapnite Miestnu sieť.
+Otvorte Nastavenia iPhonu → TV Cast a zapnite Miestnu sieť.
 Reštartujte televízor
 Vypnite televízor a znova ho zapnite. Ešte viac pomôže odpojiť ho na 10 sekúnd zo zásuvky.
 Chromecast built-in
@@ -156,7 +156,7 @@ Hostia posielajú fotky cez QR
 Ovládač
 Pre Android TV a Google TV
 Hodiny a počasie na TV
-Screen Mirror
+TV Cast
 Pripojené
 Pripája sa k %@…
 Pripojenie zlyhalo
@@ -190,7 +190,7 @@ Zrkadlenie je zapnuté
 Niečo sa pokazilo
 TV: %@
 Vyberte televízor a začnite
-Vyberte v zozname Screen Mirror a spustite.
+Vyberte v zozname TV Cast a spustite.
 Televízor o pár sekúnd ukáže vašu obrazovku.
 Otvorte ľubovoľnú aplikáciu. Všetko na obrazovke sa ukáže na televízore.
 Vyp.
@@ -332,7 +332,7 @@ Prehrať odkaz
 https://…
 Zrušiť
 Vložte adresu skladby (MP3, M4A) alebo streamu internetového rádia.
-Povoľte prístup k Médiám a Apple Music v Nastaveniach iPhonu → Screen Mirror.
+Povoľte prístup k Médiám a Apple Music v Nastaveniach iPhonu → TV Cast.
 Skladby chránené Apple Music: %lld. Nie je možné ich poslať na televízor.
 Toto nevyzerá ako odkaz.
 Otvára sa %@ na televízore…

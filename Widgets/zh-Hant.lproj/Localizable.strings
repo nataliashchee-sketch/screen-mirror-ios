@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "電視未及時響應。";
 "The TV could not open the player (%@)." = "電視無法開啟播放器（%@）。";
 "The TV could not play this (%@)." = "電視無法播放此內容（%@）。";
-"Start Screen Mirroring" = "開始螢幕映象";
-"Opens Screen Mirroring so you can show your screen on the TV." = "開啟螢幕映象，在電視上顯示你的螢幕。";
+"Start TV Casting" = "開始螢幕映象";
+"Opens TV Casting so you can show your screen on the TV." = "開啟螢幕映象，在電視上顯示你的螢幕。";
 "Show Photos on TV" = "在電視上顯示照片";
 "Start Photo Frame" = "開始電子相框";
 "Mirror Screen" = "映象螢幕";
@@ -19,7 +19,7 @@
 "Dark" = "深色";
 "Your iPhone is not connected to Wi-Fi." = "你的 iPhone 未連線 Wi-Fi。";
 "The TV could not open the stream." = "電視無法開啟影片流。";
-"Screen Mirroring" = "螢幕映象";
+"TV Casting" = "螢幕映象";
 "Connect to a TV first." = "請先連線電視。";
 "Video" = "影片";
 "iPhone Screen" = "iPhone 螢幕";
@@ -48,7 +48,7 @@
 "Microphone" = "麥克風";
 "Show tips" = "顯示提示";
 "Allow Local Network access" = "允許訪問本地網路";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror 需要此許可權來查詢電視。請開啟「設定」並開啟「本地網路」。";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast 需要此許可權來查詢電視。請開啟「設定」並開啟「本地網路」。";
 "Open Settings" = "開啟設定";
 "Looking for TVs on your Wi-Fi…" = "正在你的 Wi-Fi 中搜尋電視…";
 "TVs nearby" = "附近的電視";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "綠色對勾表示已連線。下次應用會自動連線。";
 "Connect to a TV" = "連線電視";
 "Choose your TV first." = "請先選擇電視。";
-"Open Screen Mirroring" = "開啟螢幕映象";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "輕點大的「螢幕映象」卡片，然後輕點「開始映象」。";
+"Open TV Casting" = "開啟螢幕映象";
+"Tap the big TV Casting card, then “Start Mirroring”." = "輕點大的「螢幕映象」卡片，然後輕點「開始映象」。";
 "Start Broadcast" = "開始直播";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS 會開啟一個視窗。確認已選中 Screen Mirror，然後輕點「開始直播」。";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS 會開啟一個視窗。確認已選中 TV Cast，然後輕點「開始直播」。";
 "Use any app" = "使用任意應用";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "幾秒鐘後電視就會顯示你的螢幕。開啟任意應用，都會帶聲音映象。";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "輕點螢幕頂部的紅色指示器，或應用中的「停止映象」。";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "暫停、快退 10 秒，或拖動滑塊跳到任意位置。";
 "Volume" = "音量";
 "Use the volume slider in the app to change the TV volume." = "使用應用中的音量滑塊調節電視音量。";
-"How to use Screen Mirror" = "如何使用 Screen Mirror";
+"How to use TV Cast" = "如何使用 TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "簡短、簡單的步驟。不到一分鐘就能在大螢幕上觀看。";
 "Same Wi-Fi" = "同一個 Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "檢查 iPhone 和電視是否使用同一個 Wi-Fi 網路。訪客網路和某些路由器會阻止裝置互相發現。";
 "Allow Local Network" = "允許本地網路";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "開啟 iPhone「設定」→ Screen Mirror，開啟「本地網路」。";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "開啟 iPhone「設定」→ TV Cast，開啟「本地網路」。";
 "Restart the TV" = "重啟電視";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "關閉電視後再開啟。拔掉電源 10 秒效果更好。";
 "Chromecast built-in" = "內建 Chromecast";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "為什麼電視畫面會慢幾秒？";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "透過 Wi-Fi 映象使用的是實時影片流。2–4 秒的延遲是正常的，對照片、影片和簡報沒有影響。";
 "There is no sound on the TV" = "電視沒有聲音";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "在「螢幕映象」中開啟「應用聲音」。某些應用（例如流媒體服務）會阻止螢幕錄製，因此會顯示黑屏或沒有聲音。";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "在「螢幕映象」中開啟「應用聲音」。某些應用（例如流媒體服務）會阻止螢幕錄製，因此會顯示黑屏或沒有聲音。";
 "Will people see my notifications?" = "別人會看到我的通知嗎？";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS 會在映象畫面中顯示通知。映象前開啟「勿擾模式」或專注模式即可隱藏通知。";
 "Does it use mobile data?" = "會使用移動資料嗎？";
@@ -156,7 +156,7 @@
 "Remote" = "遙控器";
 "For Android TV and Google TV" = "適用於 Android TV 和 Google TV";
 "Clock and weather on TV" = "電視上的時鐘和天氣";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "已連線";
 "Connecting to %@…" = "正在連線 %@…";
 "Connection failed" = "連線失敗";
@@ -190,7 +190,7 @@
 "Something went wrong" = "出了點問題";
 "TV: %@" = "電視：%@";
 "Choose a TV to begin" = "選擇一臺電視開始";
-"Pick Screen Mirror in the list and start." = "在列表中選擇 Screen Mirror 並開始。";
+"Pick TV Cast in the list and start." = "在列表中選擇 TV Cast 並開始。";
 "The TV will show your screen in a few seconds." = "幾秒鐘後電視將顯示你的螢幕。";
 "Open any app. Everything on your screen is shown on the TV." = "開啟任意應用。螢幕上的所有內容都會顯示在電視上。";
 "Off" = "關閉";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "一鍵開始映象，或投屏照片和影片。";
 "Tap to start" = "輕點開始";
 "Mirror" = "映象";
-"Open Screen Mirroring." = "開啟螢幕映象。";
+"Open TV Casting." = "開啟螢幕映象。";
 "Stops what is playing on the TV." = "停止電視上正在播放的內容。";
 "Starting…" = "正在啟動…";
 "Opening…" = "正在開啟…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "取消";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "貼上歌曲（MP3、M4A）或網路電臺流的地址。";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "請在 iPhone 設定 → Screen Mirror 中允許訪問\"媒體與 Apple Music\"。";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "請在 iPhone 設定 → TV Cast 中允許訪問\"媒體與 Apple Music\"。";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "有 %lld 首歌曲受 Apple Music 保護，無法傳送到電視。";
 "This doesn’t look like a link." = "這看起來不像連結。";
 "Opening %@ on the TV…" = "正在電視上開啟 %@…";

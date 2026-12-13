@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "ทีวีไม่ตอบกลับทันเวลา";
 "The TV could not open the player (%@)." = "ทีวีเปิดเครื่องเล่นไม่ได้ (%@)";
 "The TV could not play this (%@)." = "ทีวีเล่นรายการนี้ไม่ได้ (%@)";
-"Start Screen Mirroring" = "เริ่มสะท้อนหน้าจอ";
-"Opens Screen Mirroring so you can show your screen on the TV." = "เปิดการสะท้อนหน้าจอเพื่อแสดงหน้าจอบนทีวี";
+"Start TV Casting" = "เริ่มสะท้อนหน้าจอ";
+"Opens TV Casting so you can show your screen on the TV." = "เปิดการสะท้อนหน้าจอเพื่อแสดงหน้าจอบนทีวี";
 "Show Photos on TV" = "แสดงรูปภาพบนทีวี";
 "Start Photo Frame" = "เริ่มกรอบรูป";
 "Mirror Screen" = "สะท้อนหน้าจอ";
@@ -19,7 +19,7 @@
 "Dark" = "มืด";
 "Your iPhone is not connected to Wi-Fi." = "iPhone ไม่ได้เชื่อมต่อ Wi-Fi";
 "The TV could not open the stream." = "ทีวีเปิดสตรีมไม่ได้";
-"Screen Mirroring" = "การสะท้อนหน้าจอ";
+"TV Casting" = "การสะท้อนหน้าจอ";
 "Connect to a TV first." = "เชื่อมต่อกับทีวีก่อน";
 "Video" = "วิดีโอ";
 "iPhone Screen" = "หน้าจอ iPhone";
@@ -48,7 +48,7 @@
 "Microphone" = "ไมโครโฟน";
 "Show tips" = "แสดงเคล็ดลับ";
 "Allow Local Network access" = "อนุญาตการเข้าถึงเครือข่ายภายใน";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror ต้องใช้สิทธิ์นี้เพื่อค้นหาทีวี เปิดการตั้งค่าแล้วเปิดเครือข่ายภายใน";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast ต้องใช้สิทธิ์นี้เพื่อค้นหาทีวี เปิดการตั้งค่าแล้วเปิดเครือข่ายภายใน";
 "Open Settings" = "เปิดการตั้งค่า";
 "Looking for TVs on your Wi-Fi…" = "กำลังค้นหาทีวีใน Wi-Fi ของคุณ…";
 "TVs nearby" = "ทีวีใกล้เคียง";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "เครื่องหมายถูกสีเขียวหมายถึงเชื่อมต่อแล้ว ครั้งหน้าแอปจะเชื่อมต่อเอง";
 "Connect to a TV" = "เชื่อมต่อกับทีวี";
 "Choose your TV first." = "เลือกทีวีก่อน";
-"Open Screen Mirroring" = "เปิดการสะท้อนหน้าจอ";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "แตะการ์ดใหญ่ การสะท้อนหน้าจอ แล้วแตะ “เริ่มสะท้อน”";
+"Open TV Casting" = "เปิดการสะท้อนหน้าจอ";
+"Tap the big TV Casting card, then “Start Mirroring”." = "แตะการ์ดใหญ่ การสะท้อนหน้าจอ แล้วแตะ “เริ่มสะท้อน”";
 "Start Broadcast" = "เริ่มการถ่ายทอด";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS จะเปิดหน้าต่าง ตรวจสอบว่าเลือก Screen Mirror แล้วแตะ “เริ่มการถ่ายทอด”";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS จะเปิดหน้าต่าง ตรวจสอบว่าเลือก TV Cast แล้วแตะ “เริ่มการถ่ายทอด”";
 "Use any app" = "ใช้แอปใดก็ได้";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "ภายในไม่กี่วินาทีทีวีจะแสดงหน้าจอของคุณ เปิดแอปใดก็ได้ จะสะท้อนพร้อมเสียง";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "แตะตัวบ่งชี้สีแดงที่ด้านบนของหน้าจอ หรือ “หยุดสะท้อน” ในแอป";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "หยุดชั่วคราว ย้อนกลับ 10 วินาที หรือลากแถบเลื่อนไปที่ใดก็ได้";
 "Volume" = "ระดับเสียง";
 "Use the volume slider in the app to change the TV volume." = "ใช้แถบเลื่อนระดับเสียงในแอปเพื่อเปลี่ยนระดับเสียงทีวี";
-"How to use Screen Mirror" = "วิธีใช้ Screen Mirror";
+"How to use TV Cast" = "วิธีใช้ TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "ขั้นตอนสั้นและง่าย คุณจะได้ดูบนจอใหญ่ภายในหนึ่งนาที";
 "Same Wi-Fi" = "Wi-Fi เดียวกัน";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "ตรวจสอบว่า iPhone และทีวีใช้เครือข่าย Wi-Fi เดียวกัน เครือข่ายสำหรับแขกและเราเตอร์บางรุ่นทำให้อุปกรณ์มองไม่เห็นกัน";
 "Allow Local Network" = "อนุญาตเครือข่ายภายใน";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "เปิดการตั้งค่า iPhone → Screen Mirror แล้วเปิดเครือข่ายภายใน";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "เปิดการตั้งค่า iPhone → TV Cast แล้วเปิดเครือข่ายภายใน";
 "Restart the TV" = "รีสตาร์ททีวี";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "ปิดทีวีแล้วเปิดใหม่ ถอดปลั๊ก 10 วินาทีจะยิ่งช่วยได้";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "ทำไมทีวีช้ากว่าไม่กี่วินาที?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "การสะท้อนผ่าน Wi-Fi ใช้สตรีมวิดีโอสด ความหน่วง 2–4 วินาทีเป็นเรื่องปกติและไม่มีผลกับรูปภาพ วิดีโอ และงานนำเสนอ";
 "There is no sound on the TV" = "ไม่มีเสียงที่ทีวี";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "เปิด “เสียงจากแอป” ในการสะท้อนหน้าจอ บางแอป (เช่น บริการสตรีมมิ่ง) บล็อกการบันทึกหน้าจอ จึงแสดงจอดำหรือเล่นโดยไม่มีเสียง";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "เปิด “เสียงจากแอป” ในการสะท้อนหน้าจอ บางแอป (เช่น บริการสตรีมมิ่ง) บล็อกการบันทึกหน้าจอ จึงแสดงจอดำหรือเล่นโดยไม่มีเสียง";
 "Will people see my notifications?" = "คนอื่นจะเห็นการแจ้งเตือนของฉันไหม?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS แสดงการแจ้งเตือนในภาพที่สะท้อน เปิดห้ามรบกวนหรือโฟกัสก่อนสะท้อนเพื่อซ่อนการแจ้งเตือน";
 "Does it use mobile data?" = "ใช้ข้อมูลมือถือไหม?";
@@ -156,7 +156,7 @@
 "Remote" = "รีโมท";
 "For Android TV and Google TV" = "สำหรับ Android TV และ Google TV";
 "Clock and weather on TV" = "นาฬิกาและสภาพอากาศบนทีวี";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "เชื่อมต่อแล้ว";
 "Connecting to %@…" = "กำลังเชื่อมต่อกับ %@…";
 "Connection failed" = "เชื่อมต่อไม่สำเร็จ";
@@ -190,7 +190,7 @@
 "Something went wrong" = "เกิดข้อผิดพลาด";
 "TV: %@" = "ทีวี: %@";
 "Choose a TV to begin" = "เลือกทีวีเพื่อเริ่ม";
-"Pick Screen Mirror in the list and start." = "เลือก Screen Mirror ในรายการแล้วเริ่ม";
+"Pick TV Cast in the list and start." = "เลือก TV Cast ในรายการแล้วเริ่ม";
 "The TV will show your screen in a few seconds." = "ทีวีจะแสดงหน้าจอของคุณในไม่กี่วินาที";
 "Open any app. Everything on your screen is shown on the TV." = "เปิดแอปใดก็ได้ ทุกอย่างบนหน้าจอจะแสดงบนทีวี";
 "Off" = "ปิด";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "เริ่มสะท้อนหรือแคสต์รูปภาพและวิดีโอในแตะเดียว";
 "Tap to start" = "แตะเพื่อเริ่ม";
 "Mirror" = "สะท้อน";
-"Open Screen Mirroring." = "เปิดการสะท้อนหน้าจอ";
+"Open TV Casting." = "เปิดการสะท้อนหน้าจอ";
 "Stops what is playing on the TV." = "หยุดสิ่งที่กำลังเล่นบนทีวี";
 "Starting…" = "กำลังเริ่ม…";
 "Opening…" = "กำลังเปิด…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "ยกเลิก";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "วางที่อยู่ของเพลง (MP3, M4A) หรือสตรีมวิทยุอินเทอร์เน็ต";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "อนุญาตการเข้าถึงสื่อและ Apple Music ในการตั้งค่า iPhone → Screen Mirror";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "อนุญาตการเข้าถึงสื่อและ Apple Music ในการตั้งค่า iPhone → TV Cast";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "เพลงที่ได้รับการป้องกันโดย Apple Music: %lld ส่งไปที่ทีวีไม่ได้";
 "This doesn’t look like a link." = "นี่ดูไม่เหมือนลิงก์";
 "Opening %@ on the TV…" = "กำลังเปิด %@ บนทีวี…";

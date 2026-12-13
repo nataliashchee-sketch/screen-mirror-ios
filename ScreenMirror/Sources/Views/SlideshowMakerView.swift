@@ -137,7 +137,7 @@ struct SlideshowMakerView: View {
         MPMediaLibrary.requestAuthorization { status in
             Task { @MainActor in
                 if status == .authorized { showLibrary = true }
-                else { errorText = String(localized: "Allow access to Media & Apple Music in iPhone Settings → Screen Mirror.") }
+                else { errorText = String(localized: "Allow access to Media & Apple Music in iPhone Settings → TV Cast.") }
             }
         }
     }

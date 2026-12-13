@@ -48,7 +48,7 @@ Video trên trang này
 Micrô
 Hiện mẹo
 Cho phép truy cập mạng cục bộ
-Screen Mirror cần quyền này để tìm TV. Mở Cài đặt và bật Mạng cục bộ.
+TV Cast cần quyền này để tìm TV. Mở Cài đặt và bật Mạng cục bộ.
 Mở Cài đặt
 Đang tìm TV trong mạng Wi-Fi…
 TV ở gần
@@ -97,7 +97,7 @@ Hãy chọn TV trước.
 Mở Phản chiếu màn hình
 Chạm thẻ lớn Phản chiếu màn hình, rồi “Bắt đầu phản chiếu”.
 Bắt đầu phát sóng
-iOS mở một cửa sổ. Đảm bảo Screen Mirror được chọn và chạm “Bắt đầu phát sóng”.
+iOS mở một cửa sổ. Đảm bảo TV Cast được chọn và chạm “Bắt đầu phát sóng”.
 Dùng ứng dụng bất kỳ
 Vài giây sau TV hiện màn hình của bạn. Mở ứng dụng bất kỳ, nó được phản chiếu kèm âm thanh.
 Chạm chỉ báo màu đỏ ở đầu màn hình hoặc “Dừng phản chiếu” trong ứng dụng.
@@ -113,12 +113,12 @@ Chọn video
 Tạm dừng, tua lại 10 giây hoặc kéo thanh trượt đến bất kỳ đâu.
 Âm lượng
 Dùng thanh âm lượng trong ứng dụng để đổi âm lượng TV.
-Cách dùng Screen Mirror
+Cách dùng TV Cast
 Các bước ngắn, đơn giản. Chưa đến một phút bạn đã xem trên màn hình lớn.
 Cùng Wi-Fi
 Kiểm tra iPhone và TV dùng cùng một mạng Wi-Fi. Mạng khách và một số router chặn các thiết bị nhìn thấy nhau.
 Cho phép mạng cục bộ
-Mở Cài đặt iPhone → Screen Mirror và bật Mạng cục bộ.
+Mở Cài đặt iPhone → TV Cast và bật Mạng cục bộ.
 Khởi động lại TV
 Tắt TV rồi bật lại. Rút điện 10 giây còn hiệu quả hơn.
 Chromecast built-in
@@ -156,7 +156,7 @@ Khách gửi ảnh qua mã QR
 Điều khiển
 Cho Android TV và Google TV
 Đồng hồ và thời tiết trên TV
-Screen Mirror
+TV Cast
 Đã kết nối
 Đang kết nối với %@…
 Kết nối thất bại
@@ -190,7 +190,7 @@ Chạm “Bắt đầu phát sóng”
 Đã xảy ra lỗi
 TV: %@
 Chọn TV để bắt đầu
-Chọn Screen Mirror trong danh sách và bắt đầu.
+Chọn TV Cast trong danh sách và bắt đầu.
 Vài giây nữa TV sẽ hiện màn hình của bạn.
 Mở ứng dụng bất kỳ. Mọi thứ trên màn hình đều hiện trên TV.
 Tắt
@@ -332,7 +332,7 @@ Phát liên kết
 https://…
 Hủy
 Dán địa chỉ bài hát (MP3, M4A) hoặc luồng radio Internet.
-Cho phép truy cập Phương tiện & Apple Music trong Cài đặt iPhone → Screen Mirror.
+Cho phép truy cập Phương tiện & Apple Music trong Cài đặt iPhone → TV Cast.
 Bài hát được Apple Music bảo vệ: %lld. Không thể gửi lên TV.
 Đây có vẻ không phải là liên kết.
 Đang mở %@ trên TV…

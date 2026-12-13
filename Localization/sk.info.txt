@@ -1,4 +1,4 @@
-Screen Mirror hľadá televízory vo vašej sieti Wi-Fi, aby na nich mohol ukazovať fotky, videá a hudbu a fungovať ako ovládač.
+TV Cast hľadá televízory vo vašej sieti Wi-Fi, aby na nich mohol ukazovať fotky, videá a hudbu a fungovať ako ovládač.
 Vyberte fotky a videá, ktoré chcete ukázať na televízore.
 Zobraziť miestne počasie na fotorámiku televízora. Poloha sa použije raz a nikdy sa neukladá.
 Vyberajte skladby z hudobnej knižnice iPhonu a prehrávajte ich na televízore.

@@ -48,7 +48,7 @@ Videoclipuri pe această pagină
 Microfon
 Arată sfaturi
 Permite accesul la rețeaua locală
-Screen Mirror are nevoie de el ca să găsească televizoare. Deschide Setări și activează Rețea locală.
+TV Cast are nevoie de el ca să găsească televizoare. Deschide Setări și activează Rețea locală.
 Deschide Setări
 Căutăm televizoare în rețeaua ta Wi-Fi…
 Televizoare din apropiere
@@ -97,7 +97,7 @@ Alege mai întâi televizorul.
 Deschide Oglindirea ecranului
 Atinge cardul mare Oglindirea ecranului, apoi „Pornește oglindirea”.
 Pornește difuzarea
-iOS deschide o fereastră. Asigură-te că Screen Mirror este selectat și atinge „Pornește difuzarea”.
+iOS deschide o fereastră. Asigură-te că TV Cast este selectat și atinge „Pornește difuzarea”.
 Folosește orice aplicație
 În câteva secunde televizorul arată ecranul tău. Deschide orice aplicație, este oglindită cu sunet.
 Atinge indicatorul roșu din partea de sus a ecranului sau „Oprește oglindirea” în aplicație.
@@ -113,12 +113,12 @@ Controlează-l
 Pune pauză, derulează înapoi 10 secunde sau trage cursorul oriunde.
 Volum
 Folosește cursorul de volum din aplicație ca să schimbi volumul televizorului.
-Cum folosești Screen Mirror
+Cum folosești TV Cast
 Pași scurți și simpli. În mai puțin de un minut te uiți pe ecranul mare.
 Același Wi-Fi
 Verifică dacă iPhone-ul și televizorul folosesc aceeași rețea Wi-Fi. Rețelele pentru invitați și unele routere împiedică dispozitivele să se vadă între ele.
 Permite rețeaua locală
-Deschide Setările iPhone → Screen Mirror și activează Rețea locală.
+Deschide Setările iPhone → TV Cast și activează Rețea locală.
 Repornește televizorul
 Oprește televizorul și pornește-l din nou. Scos din priză 10 secunde ajută și mai mult.
 Chromecast built-in
@@ -156,7 +156,7 @@ Invitații trimit poze prin QR
 Telecomandă
 Pentru Android TV și Google TV
 Ceas și vreme pe TV
-Screen Mirror
+TV Cast
 Conectat
 Se conectează la %@…
 Conectarea a eșuat
@@ -190,7 +190,7 @@ Oglindirea e activă
 Ceva n-a mers bine
 TV: %@
 Alege un televizor ca să începi
-Alege Screen Mirror din listă și pornește.
+Alege TV Cast din listă și pornește.
 Televizorul îți va arăta ecranul în câteva secunde.
 Deschide orice aplicație. Tot ce e pe ecran apare pe televizor.
 Dezactivat
@@ -332,7 +332,7 @@ Redă un link
 https://…
 Anulează
 Lipește adresa unei melodii (MP3, M4A) sau a unui flux de radio pe internet.
-Permite accesul la Media și Apple Music în Setările iPhone → Screen Mirror.
+Permite accesul la Media și Apple Music în Setările iPhone → TV Cast.
 Melodii protejate de Apple Music: %lld. Nu pot fi trimise pe televizor.
 Nu pare a fi un link.
 Se deschide %@ pe televizor…

@@ -1,4 +1,4 @@
-Screen Mirror traži televizore na vašoj Wi-Fi mreži kako bi na njima prikazivao fotografije, videozapise i glazbu te radio kao daljinski upravljač.
+TV Cast traži televizore na vašoj Wi-Fi mreži kako bi na njima prikazivao fotografije, videozapise i glazbu te radio kao daljinski upravljač.
 Odaberite fotografije i videozapise za prikaz na televizoru.
 Prikaz lokalne vremenske prognoze na okviru za fotografije na televizoru. Lokacija se koristi jednom i nikada se ne sprema.
 Odaberite pjesme iz glazbene medijateke iPhonea za reprodukciju na televizoru.

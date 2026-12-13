@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV가 제시간에 응답하지 않았습니다.";
 "The TV could not open the player (%@)." = "TV에서 플레이어를 열 수 없습니다(%@).";
 "The TV could not play this (%@)." = "TV에서 이 항목을 재생할 수 없습니다(%@).";
-"Start Screen Mirroring" = "화면 미러링 시작";
-"Opens Screen Mirroring so you can show your screen on the TV." = "화면 미러링을 열어 TV에 화면을 보여줍니다.";
+"Start TV Casting" = "화면 미러링 시작";
+"Opens TV Casting so you can show your screen on the TV." = "화면 미러링을 열어 TV에 화면을 보여줍니다.";
 "Show Photos on TV" = "TV에 사진 보기";
 "Start Photo Frame" = "사진 액자 시작";
 "Mirror Screen" = "화면 미러링";
@@ -19,7 +19,7 @@
 "Dark" = "다크";
 "Your iPhone is not connected to Wi-Fi." = "iPhone이 Wi-Fi에 연결되어 있지 않습니다.";
 "The TV could not open the stream." = "TV에서 스트림을 열 수 없습니다.";
-"Screen Mirroring" = "화면 미러링";
+"TV Casting" = "화면 미러링";
 "Connect to a TV first." = "먼저 TV에 연결하세요.";
 "Video" = "비디오";
 "iPhone Screen" = "iPhone 화면";
@@ -48,7 +48,7 @@
 "Microphone" = "마이크";
 "Show tips" = "팁 보기";
 "Allow Local Network access" = "로컬 네트워크 접근 허용";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror가 TV를 찾으려면 필요합니다. 설정을 열고 로컬 네트워크를 켜세요.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast가 TV를 찾으려면 필요합니다. 설정을 열고 로컬 네트워크를 켜세요.";
 "Open Settings" = "설정 열기";
 "Looking for TVs on your Wi-Fi…" = "Wi-Fi에서 TV를 찾는 중…";
 "TVs nearby" = "근처의 TV";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "초록색 체크 표시는 연결되었다는 뜻입니다. 다음부터는 앱이 자동으로 연결합니다.";
 "Connect to a TV" = "TV에 연결";
 "Choose your TV first." = "먼저 TV를 선택하세요.";
-"Open Screen Mirroring" = "화면 미러링 열기";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "큰 화면 미러링 카드를 탭한 다음 “미러링 시작”을 탭하세요.";
+"Open TV Casting" = "화면 미러링 열기";
+"Tap the big TV Casting card, then “Start Mirroring”." = "큰 화면 미러링 카드를 탭한 다음 “미러링 시작”을 탭하세요.";
 "Start Broadcast" = "방송 시작";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS 창이 열립니다. Screen Mirror가 선택되어 있는지 확인하고 “방송 시작”을 탭하세요.";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS 창이 열립니다. TV Cast가 선택되어 있는지 확인하고 “방송 시작”을 탭하세요.";
 "Use any app" = "아무 앱이나 사용";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "몇 초 후 TV에 화면이 표시됩니다. 어떤 앱을 열어도 소리와 함께 미러링됩니다.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "화면 상단의 빨간색 표시나 앱의 “미러링 중지”를 탭하세요.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "일시정지하거나 10초 되감거나 슬라이더를 끌어 원하는 위치로 이동하세요.";
 "Volume" = "음량";
 "Use the volume slider in the app to change the TV volume." = "앱의 음량 슬라이더로 TV 음량을 조절하세요.";
-"How to use Screen Mirror" = "Screen Mirror 사용 방법";
+"How to use TV Cast" = "TV Cast 사용 방법";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "짧고 간단한 단계. 1분 안에 큰 화면으로 볼 수 있습니다.";
 "Same Wi-Fi" = "같은 Wi-Fi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "iPhone과 TV가 같은 Wi-Fi 네트워크를 사용하는지 확인하세요. 게스트 네트워크와 일부 공유기는 기기끼리 서로 보지 못하게 막습니다.";
 "Allow Local Network" = "로컬 네트워크 허용";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "iPhone 설정 → Screen Mirror를 열고 로컬 네트워크를 켜세요.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "iPhone 설정 → TV Cast를 열고 로컬 네트워크를 켜세요.";
 "Restart the TV" = "TV 재시작";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "TV를 껐다가 다시 켜세요. 전원 플러그를 10초 동안 뽑으면 더 효과적입니다.";
 "Chromecast built-in" = "Chromecast 내장";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "TV가 몇 초 늦는 이유는?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Wi-Fi 미러링은 실시간 동영상 스트림을 사용합니다. 2–4초의 지연은 정상이며 사진, 동영상, 프레젠테이션에는 문제가 되지 않습니다.";
 "There is no sound on the TV" = "TV에서 소리가 나지 않아요";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "화면 미러링에서 “앱 소리”를 켜세요. 일부 앱(예: 스트리밍 서비스)은 화면 녹화를 막아 검은 화면이 되거나 소리가 나지 않습니다.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "화면 미러링에서 “앱 소리”를 켜세요. 일부 앱(예: 스트리밍 서비스)은 화면 녹화를 막아 검은 화면이 되거나 소리가 나지 않습니다.";
 "Will people see my notifications?" = "다른 사람이 내 알림을 보게 되나요?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS는 미러링 화면에 알림을 표시합니다. 숨기려면 미러링 전에 방해 금지 모드나 집중 모드를 켜세요.";
 "Does it use mobile data?" = "모바일 데이터를 사용하나요?";
@@ -156,7 +156,7 @@
 "Remote" = "리모컨";
 "For Android TV and Google TV" = "Android TV 및 Google TV용";
 "Clock and weather on TV" = "TV에 시계와 날씨";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "연결됨";
 "Connecting to %@…" = "%@에 연결 중…";
 "Connection failed" = "연결 실패";
@@ -190,7 +190,7 @@
 "Something went wrong" = "문제가 발생했습니다";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "TV를 선택하여 시작하세요";
-"Pick Screen Mirror in the list and start." = "목록에서 Screen Mirror를 선택하고 시작하세요.";
+"Pick TV Cast in the list and start." = "목록에서 TV Cast를 선택하고 시작하세요.";
 "The TV will show your screen in a few seconds." = "몇 초 후 TV에 화면이 표시됩니다.";
 "Open any app. Everything on your screen is shown on the TV." = "아무 앱이나 여세요. 화면의 모든 것이 TV에 표시됩니다.";
 "Off" = "끔";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "한 번의 탭으로 미러링을 시작하거나 사진과 동영상을 캐스트하세요.";
 "Tap to start" = "탭하여 시작";
 "Mirror" = "미러링";
-"Open Screen Mirroring." = "화면 미러링을 엽니다.";
+"Open TV Casting." = "화면 미러링을 엽니다.";
 "Stops what is playing on the TV." = "TV에서 재생 중인 것을 중지합니다.";
 "Starting…" = "시작 중…";
 "Opening…" = "여는 중…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "취소";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "노래(MP3, M4A) 또는 인터넷 라디오 스트림 주소를 붙여 넣으세요.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "iPhone 설정 → Screen Mirror에서 '미디어 및 Apple Music' 접근을 허용하세요.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "iPhone 설정 → TV Cast에서 '미디어 및 Apple Music' 접근을 허용하세요.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld개의 노래는 Apple Music으로 보호되어 TV로 보낼 수 없습니다.";
 "This doesn’t look like a link." = "링크가 아닌 것 같습니다.";
 "Opening %@ on the TV…" = "TV에서 %@ 여는 중…";

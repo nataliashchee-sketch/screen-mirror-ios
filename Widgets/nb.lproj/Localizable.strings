@@ -6,8 +6,8 @@
 "The TV did not answer in time." = "TV-en svarte ikke i tide.";
 "The TV could not open the player (%@)." = "TV-en kunne ikke åpne avspilleren (%@).";
 "The TV could not play this (%@)." = "TV-en kunne ikke spille av dette (%@).";
-"Start Screen Mirroring" = "Start skjermdeling";
-"Opens Screen Mirroring so you can show your screen on the TV." = "Åpner skjermdeling så du kan vise skjermen på TV-en.";
+"Start TV Casting" = "Start skjermdeling";
+"Opens TV Casting so you can show your screen on the TV." = "Åpner skjermdeling så du kan vise skjermen på TV-en.";
 "Show Photos on TV" = "Vis bilder på TV";
 "Start Photo Frame" = "Start fotoramme";
 "Mirror Screen" = "Del skjerm";
@@ -19,7 +19,7 @@
 "Dark" = "Mørk";
 "Your iPhone is not connected to Wi-Fi." = "iPhonen er ikke koblet til wifi.";
 "The TV could not open the stream." = "TV-en kunne ikke åpne strømmen.";
-"Screen Mirroring" = "Skjermdeling";
+"TV Casting" = "Skjermdeling";
 "Connect to a TV first." = "Koble til en TV først.";
 "Video" = "Video";
 "iPhone Screen" = "iPhone-skjerm";
@@ -48,7 +48,7 @@
 "Microphone" = "Mikrofon";
 "Show tips" = "Vis tips";
 "Allow Local Network access" = "Tillat tilgang til lokalt nettverk";
-"Screen Mirror needs it to find TVs. Open Settings and turn on Local Network." = "Screen Mirror trenger det for å finne TV-er. Åpne Innstillinger og slå på Lokalt nettverk.";
+"TV Cast needs it to find TVs. Open Settings and turn on Local Network." = "TV Cast trenger det for å finne TV-er. Åpne Innstillinger og slå på Lokalt nettverk.";
 "Open Settings" = "Åpne Innstillinger";
 "Looking for TVs on your Wi-Fi…" = "Leter etter TV-er på wifi-en din…";
 "TVs nearby" = "TV-er i nærheten";
@@ -94,10 +94,10 @@
 "A green check means you are connected. Next time the app connects by itself." = "En grønn hake betyr at du er tilkoblet. Neste gang kobler appen til selv.";
 "Connect to a TV" = "Koble til en TV";
 "Choose your TV first." = "Velg TV-en først.";
-"Open Screen Mirroring" = "Åpne Skjermdeling";
-"Tap the big Screen Mirroring card, then “Start Mirroring”." = "Trykk på det store Skjermdeling-kortet og deretter «Start deling».";
+"Open TV Casting" = "Åpne Skjermdeling";
+"Tap the big TV Casting card, then “Start Mirroring”." = "Trykk på det store Skjermdeling-kortet og deretter «Start deling».";
 "Start Broadcast" = "Start sending";
-"iOS opens a window. Make sure Screen Mirror is selected and tap “Start Broadcast”." = "iOS åpner et vindu. Sørg for at Screen Mirror er valgt, og trykk på «Start sending».";
+"iOS opens a window. Make sure TV Cast is selected and tap “Start Broadcast”." = "iOS åpner et vindu. Sørg for at TV Cast er valgt, og trykk på «Start sending».";
 "Use any app" = "Bruk hvilken som helst app";
 "In a few seconds the TV shows your screen. Open any app, it is mirrored with sound." = "Etter noen sekunder viser TV-en skjermen din. Åpne en app, den deles med lyd.";
 "Tap the red indicator at the top of the screen, or “Stop Mirroring” in the app." = "Trykk på den røde indikatoren øverst på skjermen, eller «Stopp deling» i appen.";
@@ -113,12 +113,12 @@
 "Pause, rewind 10 seconds or drag the slider to jump anywhere." = "Sett på pause, spol 10 sekunder tilbake eller dra glidebryteren hvor du vil.";
 "Volume" = "Volum";
 "Use the volume slider in the app to change the TV volume." = "Bruk volumglidebryteren i appen for å endre TV-volumet.";
-"How to use Screen Mirror" = "Slik bruker du Screen Mirror";
+"How to use TV Cast" = "Slik bruker du TV Cast";
 "Short, simple steps. You’ll be watching on the big screen in under a minute." = "Korte, enkle trinn. Du ser på storskjermen på under ett minutt.";
 "Same Wi-Fi" = "Samme wifi";
 "Check that the iPhone and TV use the same Wi-Fi network. Guest networks and some routers block devices from seeing each other." = "Sjekk at iPhone og TV bruker samme wifi-nettverk. Gjestenettverk og noen rutere hindrer enheter i å se hverandre.";
 "Allow Local Network" = "Tillat lokalt nettverk";
-"Open iPhone Settings → Screen Mirror and turn on Local Network." = "Åpne iPhone-innstillinger → Screen Mirror og slå på Lokalt nettverk.";
+"Open iPhone Settings → TV Cast and turn on Local Network." = "Åpne iPhone-innstillinger → TV Cast og slå på Lokalt nettverk.";
 "Restart the TV" = "Start TV-en på nytt";
 "Turn the TV off and on again. Unplugging it for 10 seconds helps even more." = "Slå TV-en av og på igjen. Å trekke ut kontakten i 10 sekunder hjelper enda mer.";
 "Chromecast built-in" = "Chromecast built-in";
@@ -135,7 +135,7 @@
 "Why is the TV a few seconds behind?" = "Hvorfor ligger TV-en noen sekunder etter?";
 "Mirroring over Wi-Fi uses a live video stream. A 2–4 second delay is normal and doesn’t matter for photos, videos and presentations." = "Skjermdeling over wifi bruker en direktestrøm. 2–4 sekunders forsinkelse er normalt og spiller ingen rolle for bilder, videoer og presentasjoner.";
 "There is no sound on the TV" = "Det er ingen lyd på TV-en";
-"Turn on “Sound from apps” in Screen Mirroring. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Slå på «Lyd fra apper» i Skjermdeling. Noen apper (for eksempel strømmetjenester) blokkerer skjermopptak og viser derfor svart eller spiller uten lyd.";
+"Turn on “Sound from apps” in TV Casting. Some apps (for example, streaming services) block screen recording, so they show black or play without sound." = "Slå på «Lyd fra apper» i Skjermdeling. Noen apper (for eksempel strømmetjenester) blokkerer skjermopptak og viser derfor svart eller spiller uten lyd.";
 "Will people see my notifications?" = "Ser andre varslene mine?";
 "iOS shows notifications in the mirrored picture. Turn on Do Not Disturb or a Focus before mirroring to hide them." = "iOS viser varsler i det delte bildet. Slå på Ikke forstyrr eller et fokus før deling for å skjule dem.";
 "Does it use mobile data?" = "Bruker den mobildata?";
@@ -156,7 +156,7 @@
 "Remote" = "Fjernkontroll";
 "For Android TV and Google TV" = "For Android TV og Google TV";
 "Clock and weather on TV" = "Klokke og vær på TV";
-"Screen Mirror" = "Screen Mirror";
+"TV Cast" = "TV Cast";
 "Connected" = "Tilkoblet";
 "Connecting to %@…" = "Kobler til %@…";
 "Connection failed" = "Tilkoblingen mislyktes";
@@ -190,7 +190,7 @@
 "Something went wrong" = "Noe gikk galt";
 "TV: %@" = "TV: %@";
 "Choose a TV to begin" = "Velg en TV for å begynne";
-"Pick Screen Mirror in the list and start." = "Velg Screen Mirror i listen og start.";
+"Pick TV Cast in the list and start." = "Velg TV Cast i listen og start.";
 "The TV will show your screen in a few seconds." = "TV-en viser skjermen din om noen sekunder.";
 "Open any app. Everything on your screen is shown on the TV." = "Åpne en app. Alt på skjermen vises på TV-en.";
 "Off" = "Av";
@@ -286,7 +286,7 @@
 "Start mirroring or cast photos and videos in one tap." = "Start deling eller cast bilder og videoer med ett trykk.";
 "Tap to start" = "Trykk for å starte";
 "Mirror" = "Del";
-"Open Screen Mirroring." = "Åpne Skjermdeling.";
+"Open TV Casting." = "Åpne Skjermdeling.";
 "Stops what is playing on the TV." = "Stopper det som spilles på TV-en.";
 "Starting…" = "Starter…";
 "Opening…" = "Åpner…";
@@ -332,7 +332,7 @@
 "https://…" = "https://…";
 "Cancel" = "Avbryt";
 "Paste the address of a song (MP3, M4A) or an internet radio stream." = "Lim inn adressen til en sang (MP3, M4A) eller en nettradiostrøm.";
-"Allow access to Media & Apple Music in iPhone Settings → Screen Mirror." = "Tillat tilgang til Medier og Apple Music i iPhone-innstillinger → Screen Mirror.";
+"Allow access to Media & Apple Music in iPhone Settings → TV Cast." = "Tillat tilgang til Medier og Apple Music i iPhone-innstillinger → TV Cast.";
 "%lld songs are protected by Apple Music and can’t be sent to the TV." = "%lld sanger er beskyttet av Apple Music og kan ikke sendes til TV-en.";
 "This doesn’t look like a link." = "Dette ser ikke ut som en lenke.";
 "Opening %@ on the TV…" = "Åpner %@ på TV-en…";
