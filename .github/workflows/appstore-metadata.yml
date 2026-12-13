@@ -1,8 +1,15 @@
 name: Fill in App Store texts
 
-# Runs only when started by hand. Writes appstore/metadata.json to App Store Connect.
+# Writes appstore/metadata.json to App Store Connect when the texts change
+# on v1-dev, or when started by hand.
 on:
   workflow_dispatch:
+  push:
+    branches: [v1-dev]
+    paths:
+      - appstore/**
+      - scripts/asc_metadata.py
+      - .github/workflows/appstore-metadata.yml
 
 env:
   BUNDLE_ID: com.brightcast.screenmirror
