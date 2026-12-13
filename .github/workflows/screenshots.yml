@@ -10,6 +10,9 @@ on:
       - .github/workflows/screenshots.yml
       - ScreenMirrorUITests/ScreenshotTests.swift
 
+permissions:
+  contents: write
+
 jobs:
   screenshots:
     runs-on: macos-26-intel
@@ -52,33 +55,27 @@ jobs:
               || (grep -E "error:" build-pad.log | head -50; exit 1)
           fi
 
-      - name: Take screenshots
-        run: |
-          mkdir -p "$PWD/shots"
-          for target in "iphone:$PHONE_UDID" "ipad:$PAD_UDID"; do
-            prefix="${target%%:*}"; udid="${target#*:}"
-            [ -z "$udid" ] && continue
-            xcrun simctl boot "$udid" || true
-            xcrun simctl bootstatus "$udid" -b
-            xcrun simctl status_bar "$udid" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4 || true
-            for lang in en uk ru; do
-              TEST_RUNNER_SCREENSHOT_DIR="$PWD/shots" TEST_RUNNER_SCREENSHOT_LANG="$lang" TEST_RUNNER_SCREENSHOT_PREFIX="$prefix" \
-              xcodebuild test-without-building -project ScreenMirror.xcodeproj -scheme ScreenMirror \
-                -destination "id=$udid" -derivedDataPath DD \
-                -only-testing:ScreenMirrorUITests/ScreenshotTests CODE_SIGNING_ALLOWED=NO > "test-$prefix-$lang.log" 2>&1 || true
-              grep -E "error:|passed|failed" "test-$prefix-$lang.log" | tail -5
-            done
-          done
-          find shots -name "*.png" | sort
-          python3 -c "
-          import struct,glob
-          for f in sorted(glob.glob('shots/*/*.png')):
-              w,h=struct.unpack('>II',open(f,'rb').read()[16:24]); print(f,w,h)"
+      - name: Take iPhone screenshots
+        timeout-minutes: 40
+        run: python3 scripts/take_screenshots.py iphone "$PHONE_UDID"
+
+      - name: Save iPhone screenshots to the repository
+        if: always()
+        run: scripts/commit_screenshots.sh
+
+      - name: Take iPad screenshots
+        if: env.PAD_UDID != ''
+        timeout-minutes: 40
+        run: python3 scripts/take_screenshots.py ipad "$PAD_UDID"
+
+      - name: Save iPad screenshots to the repository
+        if: always()
+        run: scripts/commit_screenshots.sh
 
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: screenshots
           path: |
-            shots
+            appstore/screenshots
             *.log
