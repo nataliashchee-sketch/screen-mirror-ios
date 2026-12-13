@@ -79,9 +79,19 @@ final class CastManager {
 
     func startDiscovery() {
         // UI tests run without network discovery (no permission prompts).
+        if AppSettings.isScreenshotMode { showDemoTV(); return }
         guard !AppSettings.isUITesting else { return }
         discovery.start()
         scheduleAutoReconnect()
+    }
+
+    /// A pretend connected TV for App Store screenshots.
+    private func showDemoTV() {
+        let names = ["uk": "Телевізор у вітальні", "ru": "Телевизор в гостиной"]
+        let name = names[Locale.current.language.languageCode?.identifier ?? ""] ?? "Living Room TV"
+        device = TVDevice(id: "demo", name: name, model: "Google TV", kind: .chromecast, endpoint: nil, controlURL: nil)
+        connection = .connected
+        AndroidTVRemote.shared.showDemo(name: name)
     }
 
     func connect(to device: TVDevice) async {

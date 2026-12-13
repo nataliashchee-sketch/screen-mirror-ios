@@ -50,6 +50,8 @@ final class AppSettings {
     private let defaults: UserDefaults
 
     static let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+    /// App Store screenshots: shows a connected demo TV instead of searching.
+    static let isScreenshotMode = ProcessInfo.processInfo.arguments.contains("-screenshots")
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults

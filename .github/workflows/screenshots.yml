@@ -1,0 +1,84 @@
+name: App Store screenshots
+
+# Takes screenshots on an iPhone and an iPad simulator in English, Ukrainian
+# and Russian, and saves them as a downloadable artifact.
+on:
+  workflow_dispatch:
+  push:
+    branches: [v1-dev]
+    paths:
+      - .github/workflows/screenshots.yml
+      - ScreenMirrorUITests/ScreenshotTests.swift
+
+jobs:
+  screenshots:
+    runs-on: macos-26-intel
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate Xcode project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Pick simulators
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_ENV"
+          import json, subprocess
+          d = json.loads(subprocess.check_output(["xcrun", "simctl", "list", "devices", "available", "-j"]))["devices"]
+          ios = sorted([(k, v) for k, v in d.items() if "iOS" in k],
+                       key=lambda kv: [int(x) for x in kv[0].split("iOS-")[-1].split("-")])
+          def find(test):
+              for _, devs in reversed(ios):
+                  for dev in devs:
+                      if test(dev["name"]):
+                          return dev
+          phone = find(lambda n: n.startswith("iPhone") and "Pro Max" in n) or find(lambda n: "Plus" in n)
+          pad = find(lambda n: n.startswith("iPad Pro") and "13" in n)
+          print(f"PHONE_UDID={phone['udid']}")
+          print(f"PAD_UDID={pad['udid'] if pad else ''}")
+          EOF
+          cat "$GITHUB_ENV"
+
+      - name: Build once for testing
+        run: |
+          xcodebuild build-for-testing -project ScreenMirror.xcodeproj -scheme ScreenMirror \
+            -destination "id=$PHONE_UDID" -derivedDataPath DD CODE_SIGNING_ALLOWED=NO > build.log 2>&1 \
+            || (grep -E "error:" build.log | head -50; exit 1)
+          if [ -n "$PAD_UDID" ]; then
+            xcodebuild build-for-testing -project ScreenMirror.xcodeproj -scheme ScreenMirror \
+              -destination "id=$PAD_UDID" -derivedDataPath DD CODE_SIGNING_ALLOWED=NO > build-pad.log 2>&1 \
+              || (grep -E "error:" build-pad.log | head -50; exit 1)
+          fi
+
+      - name: Take screenshots
+        run: |
+          mkdir -p "$PWD/shots"
+          for target in "iphone:$PHONE_UDID" "ipad:$PAD_UDID"; do
+            prefix="${target%%:*}"; udid="${target#*:}"
+            [ -z "$udid" ] && continue
+            xcrun simctl boot "$udid" || true
+            xcrun simctl bootstatus "$udid" -b
+            xcrun simctl status_bar "$udid" override --time 9:41 --batteryState charged --batteryLevel 100 --wifiBars 3 --cellularBars 4 || true
+            for lang in en uk ru; do
+              TEST_RUNNER_SCREENSHOT_DIR="$PWD/shots" TEST_RUNNER_SCREENSHOT_LANG="$lang" TEST_RUNNER_SCREENSHOT_PREFIX="$prefix" \
+              xcodebuild test-without-building -project ScreenMirror.xcodeproj -scheme ScreenMirror \
+                -destination "id=$udid" -derivedDataPath DD \
+                -only-testing:ScreenMirrorUITests/ScreenshotTests CODE_SIGNING_ALLOWED=NO > "test-$prefix-$lang.log" 2>&1 || true
+              grep -E "error:|passed|failed" "test-$prefix-$lang.log" | tail -5
+            done
+          done
+          find shots -name "*.png" | sort
+          python3 -c "
+          import struct,glob
+          for f in sorted(glob.glob('shots/*/*.png')):
+              w,h=struct.unpack('>II',open(f,'rb').read()[16:24]); print(f,w,h)"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: screenshots
+          path: |
+            shots
+            *.log

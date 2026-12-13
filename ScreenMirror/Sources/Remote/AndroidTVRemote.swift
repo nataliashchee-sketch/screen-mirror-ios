@@ -46,6 +46,12 @@ final class AndroidTVRemote {
 
     static let pairedKey = "atvPairedTVs"
 
+    /// A pretend connected remote for App Store screenshots.
+    func showDemo(name: String) {
+        tvName = name
+        phase = .connected
+    }
+
     static func isPaired(_ name: String) -> Bool {
         (UserDefaults.standard.stringArray(forKey: pairedKey) ?? []).contains(name)
     }
