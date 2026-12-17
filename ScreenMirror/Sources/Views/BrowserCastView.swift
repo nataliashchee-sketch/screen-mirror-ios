@@ -4,11 +4,14 @@ import WebKit
 /// A small web browser that finds videos on pages and sends them to the TV.
 struct BrowserCastView: View {
     @Environment(CastManager.self) private var cast
+    @Environment(AppSettings.self) private var settings
     @State private var model = BrowserModel()
     @State private var address = ""
     @State private var showVideos = false
     @State private var showDevices = false
     @State private var showLibrary = false
+    /// The video on the TV, to send again at the new quality.
+    @State private var castedVideo: BrowserModel.WebVideo?
     @FocusState private var addressFocused: Bool
     private var library: BrowserLibrary { .shared }
 
@@ -57,37 +60,64 @@ struct BrowserCastView: View {
                 }
         }
         .safeAreaInset(edge: .bottom) {
-            HStack(spacing: 18) {
-                Button { model.webView?.goBack() } label: { Image(systemName: "chevron.left") }.disabled(!model.canGoBack)
-                Button { model.webView?.goForward() } label: { Image(systemName: "chevron.right") }.disabled(!model.canGoForward)
-                Button { model.webView?.reload() } label: { Image(systemName: "arrow.clockwise") }
-                Button { showLibrary = true } label: { Image(systemName: "book") }
-                    .accessibilityLabel(Text("Bookmarks and History"))
-                    .accessibilityIdentifier("button.browserLibrary")
-                Spacer()
-                Button {
-                    guard cast.isConnected else { showDevices = true; return }
-                    // One clear main video: send it right away. Otherwise let the person choose.
-                    if let best = model.mainVideo {
-                        Task { await castVideo(best) }
-                    } else {
-                        showVideos = true
-                    }
-                } label: {
-                    Label(model.videos.isEmpty ? String(localized: "No video yet") : String(localized: "Play on TV"), systemImage: "tv")
-                        .font(.headline)
+            VStack(spacing: 0) {
+                if case .web = cast.activity {
+                    // Pause, rewind and volume for the video on the TV.
+                    NowPlayingCard()
+                        .padding(.horizontal)
+                        .padding(.vertical, 8)
+                        .transition(.move(edge: .bottom).combined(with: .opacity))
                 }
-                .buttonStyle(.borderedProminent)
-                .disabled(model.videos.isEmpty)
-                .symbolEffect(.bounce, value: model.videos.count)
+                HStack(spacing: 18) {
+                    Button { model.webView?.goBack() } label: { Image(systemName: "chevron.left") }.disabled(!model.canGoBack)
+                    Button { model.webView?.goForward() } label: { Image(systemName: "chevron.right") }.disabled(!model.canGoForward)
+                    Button { model.webView?.reload() } label: { Image(systemName: "arrow.clockwise") }
+                    Button { showLibrary = true } label: { Image(systemName: "book") }
+                        .accessibilityLabel(Text("Bookmarks and History"))
+                        .accessibilityIdentifier("button.browserLibrary")
+                    Menu {
+                        Picker("Quality", selection: Binding(get: { settings.webVideoMaxHeight }, set: { settings.webVideoMaxHeight = $0 })) {
+                            ForEach(AppSettings.webVideoHeights, id: \.self) { height in
+                                if height == 0 { Text("Automatic").tag(0) } else { Text(verbatim: "\(height)p").tag(height) }
+                            }
+                        }
+                    } label: {
+                        Image(systemName: "dial.medium")
+                    }
+                    .accessibilityLabel(Text("Quality"))
+                    .accessibilityIdentifier("button.webQuality")
+                    Spacer()
+                    Button {
+                        guard cast.isConnected else { showDevices = true; return }
+                        // One clear main video: send it right away. Otherwise let the person choose.
+                        if let best = model.mainVideo {
+                            Task { await castVideo(best) }
+                        } else {
+                            showVideos = true
+                        }
+                    } label: {
+                        Label(model.videos.isEmpty ? String(localized: "No video yet") : String(localized: "Play on TV"), systemImage: "tv")
+                            .font(.headline)
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .disabled(model.videos.isEmpty)
+                    .symbolEffect(.bounce, value: model.videos.count)
+                }
+                .font(.title3)
+                .padding(.horizontal)
+                .padding(.vertical, 10)
+                .background(.bar)
             }
-            .font(.title3)
-            .padding(.horizontal)
-            .padding(.vertical, 10)
-            .background(.bar)
+            .animation(.default, value: cast.activity)
         }
         .navigationTitle("Browser")
         .navigationBarTitleDisplayMode(.inline)
+        .onChange(of: settings.webVideoMaxHeight) { _, _ in
+            // Quality changed while a playlist is on the TV: send it again from the same moment.
+            guard case .web = cast.activity, let video = castedVideo, video.isHLS else { return }
+            let position = cast.playback.duration > 0 ? cast.playback.currentTime : 0
+            Task { await castVideo(video, from: position) }
+        }
         .onChange(of: model.currentURL) { _, url in
             if !addressFocused { address = url?.host() ?? "" }
         }
@@ -108,7 +138,7 @@ struct BrowserCastView: View {
         }
     }
 
-    private func castVideo(_ video: BrowserModel.WebVideo) async {
+    private func castVideo(_ video: BrowserModel.WebVideo, from position: Double = 0) async {
         let url = video.url
         let isHLS = video.isHLS
         let title = model.title.isEmpty ? (url.host() ?? String(localized: "Video")) : model.title
@@ -117,12 +147,14 @@ struct BrowserCastView: View {
             // Playlists go through the iPhone with the page's cookies; many sites need that.
             let cookies = await WKWebsiteDataStore.default().httpCookieStore.allCookies()
             let agent = try? await model.webView?.evaluateJavaScript("navigator.userAgent") as? String
-            WebVideoProxy.shared.prepare(cookies: cookies, referer: video.referer, userAgent: agent)
+            WebVideoProxy.shared.prepare(cookies: cookies, referer: video.referer, userAgent: agent, maxHeight: settings.webVideoMaxHeight)
             target = WebVideoProxy.shared.proxiedURL(for: url, base: base)
         }
         DiagnosticsLog.shared.add("web: cast \(isHLS ? "hls" : "file") duration=\(Int(video.duration))")
-        let media = CastMedia(url: target, contentType: isHLS ? "application/x-mpegURL" : "video/mp4", title: title)
+        var media = CastMedia(url: target, contentType: isHLS ? "application/x-mpegURL" : "video/mp4", title: title)
+        media.startTime = position
         if await cast.cast(media, as: .web(title)) {
+            castedVideo = video
             _ = try? await model.webView?.evaluateJavaScript("document.querySelectorAll('video').forEach(v=>v.pause());0")
             AppAnalytics.log("web_video_cast")
         }

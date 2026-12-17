@@ -39,6 +39,7 @@ struct ScreenMirrorApp: App {
                 .onChange(of: scenePhase) { _, phase in
                     if phase == .active {
                         cast.startDiscovery()
+                        cast.reconnectIfNeeded()
                     }
                     UIApplication.shared.isIdleTimerDisabled = phase == .active && settings.keepScreenAwake && cast.activity != .none
                 }

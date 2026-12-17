@@ -104,6 +104,21 @@ final class ChromecastPlayer: TVPlayer {
         channel.close()
     }
 
+    func resume() async -> Bool {
+        do {
+            try await connect()
+            let receiver = try await request(destination: "receiver-0", namespace: CastNamespace.receiver, payload: ["type": "GET_STATUS"], timeout: 8)
+            guard let transport = adopt(receiverStatus: receiver) else { return false }
+            // The answer goes through handle(), which picks up the media session.
+            _ = try await request(destination: transport, namespace: CastNamespace.media, payload: ["type": "GET_STATUS"], timeout: 8)
+            lock.lock(); let media = mediaSessionId; lock.unlock()
+            return media != nil && !status.hasEnded
+        } catch {
+            DiagnosticsLog.shared.add("resume failed: \(error.localizedDescription)")
+            return false
+        }
+    }
+
     // MARK: - Private
 
     private func nextRequestId() -> Int {

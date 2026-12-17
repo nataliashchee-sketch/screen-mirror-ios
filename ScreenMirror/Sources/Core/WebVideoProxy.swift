@@ -10,6 +10,7 @@ final class WebVideoProxy {
     private var referer: String?
     private var userAgent: String?
     private var cookies: [HTTPCookie] = []
+    private var maxHeight = 0
     private lazy var session: URLSession = {
         let config = URLSessionConfiguration.ephemeral
         config.httpShouldSetCookies = false
@@ -17,8 +18,9 @@ final class WebVideoProxy {
         return URLSession(configuration: config)
     }()
 
-    func prepare(cookies: [HTTPCookie], referer: String?, userAgent: String?) {
+    func prepare(cookies: [HTTPCookie], referer: String?, userAgent: String?, maxHeight: Int = 0) {
         lock.lock()
+        self.maxHeight = maxHeight
         self.cookies = cookies
         self.referer = referer
         self.userAgent = userAgent
@@ -50,6 +52,45 @@ final class WebVideoProxy {
         return (name.isEmpty || !allowed) ? "media" : name
     }
 
+    /// Keeps only the picture sizes up to `maxHeight` in a master playlist, so
+    /// the TV can't pick a size the Wi-Fi or internet can't keep up with.
+    /// If no size is small enough, keeps the smallest one.
+    static func limitQuality(_ text: String, maxHeight: Int) -> String {
+        guard maxHeight > 0, text.contains("#EXT-X-STREAM-INF") else { return text }
+        let lines = text.components(separatedBy: .newlines)
+        struct Variant { let info: Int; let uri: Int; let height: Int? }
+        var variants: [Variant] = []
+        var index = 0
+        while index < lines.count {
+            let line = lines[index].trimmingCharacters(in: .whitespaces)
+            if line.hasPrefix("#EXT-X-STREAM-INF") {
+                var uri = index + 1
+                while uri < lines.count, lines[uri].trimmingCharacters(in: .whitespaces).isEmpty || lines[uri].hasPrefix("#") { uri += 1 }
+                if uri < lines.count {
+                    variants.append(Variant(info: index, uri: uri, height: Self.height(in: line)))
+                    index = uri
+                }
+            }
+            index += 1
+        }
+        let sized = variants.filter { $0.height != nil }
+        guard !sized.isEmpty else { return text }
+        var keep = sized.filter { $0.height! <= maxHeight }
+        if keep.isEmpty, let smallest = sized.min(by: { $0.height! < $1.height! }) { keep = [smallest] }
+        let keptLines = Set(keep.flatMap { [$0.info, $0.uri] })
+        let dropped = Set(variants.flatMap { [$0.info, $0.uri] }).subtracting(keptLines)
+        return lines.enumerated().filter { !dropped.contains($0.offset) }.map(\.element).joined(separator: "\n")
+    }
+
+    /// The shorter side of RESOLUTION=1920x1080 (so portrait videos count the same).
+    private static func height(in line: String) -> Int? {
+        guard let range = line.range(of: "RESOLUTION=") else { return nil }
+        let value = line[range.upperBound...].prefix { $0.isNumber || $0 == "x" || $0 == "X" }
+        let parts = value.lowercased().split(separator: "x").compactMap { Int($0) }
+        guard parts.count == 2 else { return nil }
+        return min(parts[0], parts[1])
+    }
+
     /// Rewrites every address in an HLS playlist so the TV fetches it through the proxy.
     static func rewritePlaylist(_ text: String, source: URL, base: URL) -> String {
         func proxied(_ value: String) -> String {
@@ -79,6 +120,7 @@ final class WebVideoProxy {
             upstream.setValue(origin, forHTTPHeaderField: "Origin")
         }
         if let userAgent { upstream.setValue(userAgent, forHTTPHeaderField: "User-Agent") }
+        let maxHeight = self.maxHeight
         let host = url.host() ?? ""
         let matching = cookies.filter { cookie in
             let domain = cookie.domain.hasPrefix(".") ? String(cookie.domain.dropFirst()) : cookie.domain
@@ -99,7 +141,8 @@ final class WebVideoProxy {
                 if http.statusCode >= 400 { DiagnosticsLog.shared.add("proxy: HTTP \(http.statusCode)") }
                 if let text = String(data: data.prefix(7), encoding: .utf8), text == "#EXTM3U",
                    let playlist = String(data: data, encoding: .utf8) {
-                    let rewritten = WebVideoProxy.rewritePlaylist(playlist, source: http.url ?? url, base: base)
+                    let limited = WebVideoProxy.limitQuality(playlist, maxHeight: maxHeight)
+                    let rewritten = WebVideoProxy.rewritePlaylist(limited, source: http.url ?? url, base: base)
                     done(.text(rewritten, contentType: "application/vnd.apple.mpegurl"))
                     return
                 }

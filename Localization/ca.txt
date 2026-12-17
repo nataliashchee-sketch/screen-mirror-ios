@@ -411,3 +411,4 @@ Fes servir els botons de YouTube, Netflix i altres per obrir-les al televisor.
 Mostra fotos, vídeos, música i documents al televisor i fes servir l'iPhone com a comandament. Gratuït i sense anuncis.
 Reproducció
 El televisor ha deixat de respondre.
+S’està tornant a connectar…

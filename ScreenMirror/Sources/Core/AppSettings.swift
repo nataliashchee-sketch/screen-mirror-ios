@@ -78,7 +78,12 @@ final class AppSettings {
         frameShowWeather = defaults.object(forKey: "frameShowWeather") as? Bool ?? true
         celsius = defaults.object(forKey: "celsius") as? Bool ?? (Locale.current.measurementSystem != .us)
         videoCompatibility = defaults.object(forKey: "videoCompatibility") as? Bool ?? false
+        webVideoMaxHeight = defaults.object(forKey: "webVideoMaxHeight") as? Int ?? 0
     }
+
+    /// Highest picture height for web videos (1080, 720, 480), or 0 to let the TV choose.
+    var webVideoMaxHeight: Int { didSet { defaults.set(webVideoMaxHeight, forKey: "webVideoMaxHeight") } }
+    static let webVideoHeights = [0, 1080, 720, 480]
 
     var videoCompatibility: Bool { didSet { defaults.set(videoCompatibility, forKey: "videoCompatibility") } }
 
@@ -110,7 +115,7 @@ final class AppSettings {
     func resetAll() {
         for key in ["appearance", "accent", "haptics", "sounds", "autoReconnect", "keepScreenAwake",
                     "slideshowInterval", "slideshowShuffle", "slideshowLoop", "defaultSleepMinutes",
-                    "showTips", "analytics", "reduceMotion", "photoMaxSize", "frameShowClock", "frameShowWeather", "celsius", "videoCompatibility"] {
+                    "showTips", "analytics", "reduceMotion", "photoMaxSize", "frameShowClock", "frameShowWeather", "celsius", "videoCompatibility", "webVideoMaxHeight"] {
             defaults.removeObject(forKey: key)
         }
         let fresh = AppSettings(defaults: defaults)

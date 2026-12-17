@@ -46,6 +46,7 @@ final class CastManager {
     private var player: TVPlayer?
     private var sleepTask: Task<Void, Never>?
     private var autoReconnectTask: Task<Void, Never>?
+    private var reconnectTask: Task<Void, Never>?
     private var lastMedia: CastMedia?
 
     var isConnected: Bool { connection == .connected }
@@ -100,36 +101,100 @@ final class CastManager {
         self.device = device
         connection = .connecting(device.name)
         DiagnosticsLog.shared.add("connect: \(device.kind.rawValue)")
+        if let error = await openPlayer(for: device, restoring: false) {
+            guard self.device == device, player == nil else { return }
+            DiagnosticsLog.shared.add("connect failed: \(error)")
+            connection = .failed(error)
+            Feedback.error()
+            return
+        }
+        AppSettings.shared.lastDeviceID = device.id
+        UserDefaults.standard.set(device.name, forKey: "lastDeviceName")
+        Feedback.success()
+        AppAnalytics.log("tv_connected", ["kind": device.kind.rawValue])
+    }
+
+    /// Opens a connection to the TV. Returns an error message, or nil when connected.
+    /// With `restoring`, picks up what the TV is still playing after a dropped connection.
+    private func openPlayer(for device: TVDevice, restoring: Bool) async -> String? {
         let player: TVPlayer = device.kind == .chromecast ? ChromecastPlayer(device: device) : DLNAPlayer(device: device)
-        player.onStatus = { [weak self] status in
-            self?.playback = status
-            self?.endActivityIfFinished(status)
+        player.onStatus = { [weak self, weak player] status in
+            guard let self, let player, self.player === player else { return }
+            self.playback = status
+            self.endActivityIfFinished(status)
         }
         player.onDisconnect = { [weak self, weak player] reason in
             guard let self, let player, self.player === player else { return }
-            self.connection = reason == nil ? .disconnected : .failed(reason ?? "")
             self.player = nil
-            // Nothing can be on the TV any more: clear the Lock Screen too.
+            // The Wi-Fi dropped for a moment or the iPhone slept: stay with
+            // this TV and keep the controls, and quietly connect again.
+            if let device = self.device {
+                self.recover(device: device, reason: reason)
+            } else {
+                self.connection = .disconnected
+                self.activity = .none
+                self.playback = PlaybackStatus()
+            }
+        }
+        do {
+            try await player.connect()
+        } catch {
+            player.disconnect()
+            return error.localizedDescription
+        }
+        guard self.device == device, self.player == nil else {
+            // The person picked another TV or disconnected meanwhile.
+            player.disconnect()
+            return String(localized: "The TV is not connected.")
+        }
+        self.player = player
+        connection = .connected
+        if restoring, activity != .none {
+            let stillPlaying = await player.resume()
+            DiagnosticsLog.shared.add("reconnected, still playing: \(stillPlaying)")
+            if !stillPlaying, self.player === player {
+                activity = .none
+                playback = PlaybackStatus()
+            }
+        }
+        return nil
+    }
+
+    /// Keeps trying to get back to the TV for about two minutes.
+    private func recover(device: TVDevice, reason: String?) {
+        reconnectTask?.cancel()
+        connection = .connecting(device.name)
+        DiagnosticsLog.shared.add("connection lost: \(reason ?? "closed"), reconnecting")
+        reconnectTask = Task { [weak self] in
+            let delays: [Double] = [0.5, 1, 2, 3, 4, 5, 5, 8, 8, 10, 10, 15, 15, 20, 20]
+            for delay in delays {
+                try? await Task.sleep(for: .seconds(delay))
+                guard let self, !Task.isCancelled, self.device == device, self.player == nil else { return }
+                let current = self.discovery.device(withID: device.id) ?? device
+                if await self.openPlayer(for: current, restoring: true) == nil { return }
+            }
+            guard let self, !Task.isCancelled, self.device == device, self.player == nil else { return }
+            DiagnosticsLog.shared.add("reconnect gave up")
+            self.connection = .failed(reason ?? String(localized: "The TV is not connected."))
             self.activity = .none
             self.playback = PlaybackStatus()
         }
-        self.player = player
-        do {
-            try await player.connect()
-            connection = .connected
-            AppSettings.shared.lastDeviceID = device.id
-            UserDefaults.standard.set(device.name, forKey: "lastDeviceName")
-            Feedback.success()
-            AppAnalytics.log("tv_connected", ["kind": device.kind.rawValue])
-        } catch {
-            DiagnosticsLog.shared.add("connect failed: \(error.localizedDescription)")
-            connection = .failed(error.localizedDescription)
-            self.player = nil
-            Feedback.error()
-        }
+    }
+
+    /// Back in the app: connect to the TV again if the connection dropped meanwhile.
+    func reconnectIfNeeded() {
+        guard let device, player == nil, !AppSettings.isScreenshotMode else { return }
+        if case .failed = connection { recover(device: device, reason: nil) }
+    }
+
+    var isReconnecting: Bool {
+        if case .connecting = connection, player == nil, reconnectTask != nil, activity != .none { return true }
+        return false
     }
 
     func disconnect(stopTV: Bool = true) {
+        reconnectTask?.cancel()
+        reconnectTask = nil
         if stopTV { player?.stopPlayback() }
         player?.disconnect()
         player = nil

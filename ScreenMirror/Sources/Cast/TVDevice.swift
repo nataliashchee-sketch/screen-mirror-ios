@@ -109,4 +109,11 @@ protocol TVPlayer: AnyObject {
     func setVolume(_ level: Double)
     func stopPlayback()
     func disconnect()
+    /// After a reconnect: finds what the TV is still playing so the
+    /// controls work again. Returns false if nothing is playing any more.
+    func resume() async -> Bool
+}
+
+extension TVPlayer {
+    func resume() async -> Bool { true }
 }

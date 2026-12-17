@@ -163,3 +163,38 @@ final class SettingsTests: XCTestCase {
         XCTAssertEqual(settings.accent, .blue)
     }
 }
+
+final class WebVideoQualityTests: XCTestCase {
+    let master = """
+    #EXTM3U
+    #EXT-X-STREAM-INF:BANDWIDTH=6000000,RESOLUTION=1920x1080
+    hd/index.m3u8
+    #EXT-X-STREAM-INF:BANDWIDTH=3000000,RESOLUTION=1280x720
+    mid/index.m3u8
+    #EXT-X-STREAM-INF:BANDWIDTH=1000000,RESOLUTION=854x480
+    low/index.m3u8
+    """
+
+    func testAutomaticKeepsEverything() {
+        XCTAssertEqual(WebVideoProxy.limitQuality(master, maxHeight: 0), master)
+    }
+
+    func testLimitsTo720() {
+        let result = WebVideoProxy.limitQuality(master, maxHeight: 720)
+        XCTAssertFalse(result.contains("hd/index.m3u8"))
+        XCTAssertFalse(result.contains("1920x1080"))
+        XCTAssertTrue(result.contains("mid/index.m3u8"))
+        XCTAssertTrue(result.contains("low/index.m3u8"))
+    }
+
+    func testKeepsSmallestWhenNothingFits() {
+        let result = WebVideoProxy.limitQuality(master, maxHeight: 360)
+        XCTAssertEqual(result.components(separatedBy: "#EXT-X-STREAM-INF").count, 2)
+        XCTAssertTrue(result.contains("low/index.m3u8"))
+    }
+
+    func testMediaPlaylistUnchanged() {
+        let media = "#EXTM3U\n#EXTINF:4,\nseg1.ts\n#EXTINF:4,\nseg2.ts"
+        XCTAssertEqual(WebVideoProxy.limitQuality(media, maxHeight: 480), media)
+    }
+}

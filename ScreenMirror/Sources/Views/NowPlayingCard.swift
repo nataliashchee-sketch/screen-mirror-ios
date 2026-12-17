@@ -13,6 +13,11 @@ struct NowPlayingCard: View {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Now on TV").font(.caption).foregroundStyle(.secondary).textCase(.uppercase)
                         Text(title).font(.headline).lineLimit(1)
+                        if cast.isReconnecting {
+                            Label("Reconnecting…", systemImage: "arrow.triangle.2.circlepath")
+                                .font(.caption)
+                                .foregroundStyle(.orange)
+                        }
                     }
                     Spacer()
                     if let end = cast.sleepTimerEnd {
@@ -27,11 +32,13 @@ struct NowPlayingCard: View {
                     Button {
                         cast.stopCasting()
                     } label: {
-                        Image(systemName: "stop.circle.fill")
+                        // A cross, so it isn't mistaken for pause: this ends casting.
+                        Image(systemName: "xmark.circle.fill")
                             .font(.title)
                             .symbolRenderingMode(.hierarchical)
                     }
-                    .accessibilityLabel(Text("Stop"))
+                    .accessibilityLabel(Text("Stop Casting"))
+                    .accessibilityIdentifier("button.stopCasting")
                 }
 
                 if showsSeek, cast.playback.duration > 0 {
@@ -66,7 +73,7 @@ struct NowPlayingCard: View {
 
     private var hasTransport: Bool {
         switch cast.activity {
-        case .video, .audio: return true
+        case .video, .audio, .web: return true
         default: return false
         }
     }

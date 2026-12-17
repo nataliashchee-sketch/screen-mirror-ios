@@ -411,3 +411,4 @@ Bruk knappene for YouTube, Netflix og andre for å åpne dem på TV-en.
 Vis bilder, videoer, musikk og dokumenter på TV-en, og bruk iPhonen som fjernkontroll. Gratis, uten reklame.
 Avspilling
 TV-en sluttet å svare.
+Kobler til på nytt…
