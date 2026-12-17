@@ -3,6 +3,7 @@ import SwiftUI
 /// Compact remote for whatever is playing on the TV.
 struct NowPlayingCard: View {
     @Environment(CastManager.self) private var cast
+    @Environment(AppSettings.self) private var settings
     var showsSeek = true
 
     var body: some View {
@@ -61,6 +62,9 @@ struct NowPlayingCard: View {
                         }
                         Spacer()
                     }
+                    .overlay(alignment: .trailing) {
+                        if case .web = cast.activity { qualityMenu }
+                    }
                     .font(.title2)
                     .buttonStyle(.plain)
                     .foregroundStyle(.primary)
@@ -69,6 +73,27 @@ struct NowPlayingCard: View {
                 VolumeRow()
             }
         }
+    }
+
+    /// Picture quality for web videos. The browser sends the video again when it changes.
+    private var qualityMenu: some View {
+        Menu {
+            Picker("Quality", selection: Binding(get: { settings.webVideoMaxHeight }, set: { settings.webVideoMaxHeight = $0 })) {
+                ForEach(AppSettings.webVideoHeights, id: \.self) { height in
+                    if height == 0 { Text("Automatic").tag(0) } else { Text(verbatim: "\(height)p").tag(height) }
+                }
+            }
+        } label: {
+            Group {
+                if settings.webVideoMaxHeight == 0 { Text("Quality") } else { Text(verbatim: "\(settings.webVideoMaxHeight)p") }
+            }
+                .font(.caption.bold().monospacedDigit())
+                .padding(.horizontal, 8)
+                .padding(.vertical, 4)
+                .overlay(Capsule().stroke(.secondary))
+        }
+        .accessibilityLabel(Text("Quality"))
+        .accessibilityIdentifier("button.webQuality")
     }
 
     private var hasTransport: Bool {

@@ -75,17 +75,6 @@ struct BrowserCastView: View {
                     Button { showLibrary = true } label: { Image(systemName: "book") }
                         .accessibilityLabel(Text("Bookmarks and History"))
                         .accessibilityIdentifier("button.browserLibrary")
-                    Menu {
-                        Picker("Quality", selection: Binding(get: { settings.webVideoMaxHeight }, set: { settings.webVideoMaxHeight = $0 })) {
-                            ForEach(AppSettings.webVideoHeights, id: \.self) { height in
-                                if height == 0 { Text("Automatic").tag(0) } else { Text(verbatim: "\(height)p").tag(height) }
-                            }
-                        }
-                    } label: {
-                        Image(systemName: "dial.medium")
-                    }
-                    .accessibilityLabel(Text("Quality"))
-                    .accessibilityIdentifier("button.webQuality")
                     Spacer()
                     Button {
                         guard cast.isConnected else { showDevices = true; return }
